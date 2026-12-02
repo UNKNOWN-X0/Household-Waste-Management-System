@@ -1,0 +1,103 @@
+<!doctype html>
+<!--
+  Source of the share preview card (og:image), rendered at 1200 × 630 to
+  assets/og-image.png. Regenerate with `node assets/og/render.mjs` after
+  changing it. Colours are the site's stream colours from style.css.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Share card</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&family=IBM+Plex+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #f9f8f5;
+        color: #1a1a18;
+        font-family: "Sarabun", sans-serif;
+      }
+      .card {
+        box-sizing: border-box;
+        width: 1200px;
+        height: 630px;
+        padding: 64px 72px 60px;
+        display: flex;
+        flex-direction: column;
+        border-top: 14px solid #3b6d11;
+      }
+      .eyebrow {
+        font: 500 22px "IBM Plex Mono", monospace;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #ba7517;
+      }
+      h1 {
+        margin: 20px 0 0;
+        font-size: 80px;
+        font-weight: 700;
+        line-height: 1.02;
+        letter-spacing: -0.02em;
+      }
+      h1 span {
+        color: #3b6d11;
+      }
+      .tagline {
+        margin: 22px 0 0;
+        max-width: 980px;
+        font-size: 29px;
+        line-height: 1.4;
+        color: #5f5e5a;
+      }
+      .bins {
+        margin-top: auto;
+        display: flex;
+        gap: 18px;
+      }
+      .bin {
+        flex: 1;
+        padding: 18px 20px 16px;
+        border-radius: 10px;
+        color: #fff;
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 1.2;
+      }
+      .bin small {
+        display: block;
+        margin-top: 4px;
+        font-size: 21px;
+        font-weight: 400;
+        opacity: 0.92;
+      }
+      .green { background: #3b6d11; }
+      .amber { background: #ba7517; }
+      .yellow { background: #ef9f27; color: #1a1a18; }
+      .blue { background: #185fa5; }
+      .red { background: #a32d2d; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="eyebrow">German discipline · Thai pragmatism</div>
+      <h1>Home Waste Management<br /><span>for Thai households</span></h1>
+      <p class="tagline">
+        Germany's sorting model, adapted to Thai bin colours, salengs, and the
+        tropical climate: sorting guides, Bokashi, and printable labels.
+      </p>
+      <div class="bins">
+        <div class="bin green">Organic<small lang="th">ขยะเปียก</small></div>
+        <div class="bin amber">Paper<small lang="th">กระดาษ</small></div>
+        <div class="bin yellow">Recyclables<small lang="th">ขยะรีไซเคิล</small></div>
+        <div class="bin blue">Residual<small lang="th">ขยะทั่วไป</small></div>
+        <div class="bin red">Hazardous<small lang="th">ขยะอันตราย</small></div>
+      </div>
+    </div>
+  </body>
+</html>
