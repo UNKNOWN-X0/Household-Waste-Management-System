@@ -51,17 +51,39 @@
   });
 
   // ── Checklist persistence (localStorage) ───────────────────
+  // One namespaced key for this site (all of unknown-x0.github.io shares
+  // one localStorage), keyed by each step's data-key, not its position.
+  const STORE = "hwms.checklist.v1";
   const checkboxes = document.querySelectorAll(
     '.check-item input[type="checkbox"]',
   );
 
-  checkboxes.forEach((cb, i) => {
-    const key = "check_" + i;
-    // Restore saved state
-    if (localStorage.getItem(key) === "true") cb.checked = true;
+  function readChecklist() {
+    try {
+      return JSON.parse(localStorage.getItem(STORE)) || {};
+    } catch {
+      return {};
+    }
+  }
 
+  let saved = readChecklist();
+  // One-time migration from the old position-based keys check_0 … check_5.
+  checkboxes.forEach((cb, i) => {
+    const old = localStorage.getItem("check_" + i);
+    if (old !== null) {
+      if (old === "true") saved[cb.dataset.key] = true;
+      localStorage.removeItem("check_" + i);
+    }
+  });
+  localStorage.setItem(STORE, JSON.stringify(saved));
+
+  checkboxes.forEach((cb) => {
+    if (saved[cb.dataset.key]) cb.checked = true;
     cb.addEventListener("change", () => {
-      localStorage.setItem(key, cb.checked);
+      saved = readChecklist();
+      if (cb.checked) saved[cb.dataset.key] = true;
+      else delete saved[cb.dataset.key];
+      localStorage.setItem(STORE, JSON.stringify(saved));
     });
   });
 
@@ -123,23 +145,37 @@
     }
   });
 
-  // ── Stream card expand / collapse on mobile ─────────────────
-  const streamCards = document.querySelectorAll(".stream-card");
+  // ── Stream card yes/no lists: closed on phones, open on wider screens ──
+  const yesNoLists = document.querySelectorAll(".yn-details");
+  const phone = window.matchMedia("(max-width: 600px)");
+  function syncYesNo() {
+    yesNoLists.forEach((d) => (d.open = !phone.matches));
+  }
+  phone.addEventListener("change", syncYesNo);
+  syncYesNo();
 
-  streamCards.forEach((card) => {
-    const yesNo = card.querySelector(".yes-no");
-    if (!yesNo) return;
+  // Printing shows every list and every card, whatever was on screen.
+  window.addEventListener("beforeprint", () => {
+    yesNoLists.forEach((d) => (d.open = true));
+    document
+      .querySelectorAll(".reveal")
+      .forEach((el) => el.classList.add("revealed"));
+  });
+  window.addEventListener("afterprint", () => {
+    syncYesNo();
+    document.body.classList.remove("print-only");
+    document
+      .querySelectorAll(".print-target")
+      .forEach((p) => p.classList.remove("print-target"));
+  });
 
-    // On small screens, collapse yes-no by default
-    if (window.innerWidth <= 600) {
-      yesNo.classList.add("collapsed");
-      card.classList.add("expandable");
-
-      card.addEventListener("click", () => {
-        yesNo.classList.toggle("collapsed");
-        card.classList.toggle("expanded");
-      });
-    }
+  // A [data-print] button prints only the panel it sits in.
+  document.querySelectorAll("[data-print]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      btn.closest(".panel").classList.add("print-target");
+      document.body.classList.add("print-only");
+      window.print();
+    });
   });
 
   // ── Progress tracker for roadmap checklists ─────────────────
@@ -154,8 +190,8 @@
       bar.className = "progress-bar-wrap";
       bar.innerHTML = `
         <div class="progress-bar-inner">
-          <span class="progress-label" id="progressLabel"></span>
-          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          <span class="progress-label" id="progressLabel" aria-live="polite"></span>
+          <div class="progress-track" id="progressTrack" role="progressbar" aria-labelledby="progressLabel" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill" id="progressFill"></div></div>
         </div>
       `;
       const penaltyPanel = document.getElementById("panel-penalty");
@@ -168,6 +204,8 @@
       const fill = document.getElementById("progressFill");
       const label = document.getElementById("progressLabel");
       if (fill) fill.style.width = pct + "%";
+      const track = document.getElementById("progressTrack");
+      if (track) track.setAttribute("aria-valuenow", pct);
       if (label)
         label.textContent = `Onboarding: ${checked} / ${total} steps done`;
     }

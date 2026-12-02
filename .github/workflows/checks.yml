@@ -30,6 +30,14 @@ jobs:
           node-version: 24
       - name: Script syntax
         run: node --check app.js
+      - name: No requests outside the site
+        # Privacy (README): the page loads only its own files, fonts included.
+        # Share-card tags hold absolute URLs that link previews read; the page never requests them.
+        run: |
+          if grep -nE "https?://|url\\([\"']?//|(src|href)=[\"']//" index.html style.css app.js fonts/fonts.css | grep -vE 'property="og:|name="twitter:'; then
+            echo "::error::The page must not load anything from outside the site (README, Privacy)."
+            exit 1
+          fi
       - name: Local files the page links to exist
         run: |
           missing=0
