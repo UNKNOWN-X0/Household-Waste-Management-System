@@ -62,6 +62,10 @@ The onboarding checklist remembers its ticks in the browser's local storage. Not
 | Primary | `#3B6D11` green · `#BA7517` amber |
 | Stream colours | Thailand national bin colour standard |
 
+### Deploy
+
+`.github/workflows/checks.yml` checks every pull request (workflow lint, script syntax, every local file the page links to exists). On `main` it then publishes the site to GitHub Pages straight from the workflow, with no Jekyll build. Only the page and its assets ship; docs, `graphify-out/`, `assets/og/`, and dot-folders stay out.
+
 ## Tests
 
 No project suite yet. The workspace BrowserTests smoke suite checks that the page loads, Thai text is marked `lang="th"`, and the share-card tags and icons point at files that load.

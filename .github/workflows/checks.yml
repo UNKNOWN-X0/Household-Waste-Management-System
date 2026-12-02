@@ -1,0 +1,70 @@
+name: Checks
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Workflow lint (actionlint, pinned and checksum-verified)
+        env:
+          ACTIONLINT: "1.7.12"
+        run: |
+          base="https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT}"
+          file="actionlint_${ACTIONLINT}_linux_amd64.tar.gz"
+          curl -fsSLO "$base/$file"
+          curl -fsSL "$base/actionlint_${ACTIONLINT}_checksums.txt" | grep " $file\$" | sha256sum -c -
+          tar xzf "$file" actionlint
+          ./actionlint -color
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Script syntax
+        run: node --check app.js
+      - name: Local files the page links to exist
+        run: |
+          missing=0
+          while read -r ref; do
+            [ -e "$ref" ] || { echo "::error file=index.html::missing $ref"; missing=1; }
+          done < <(grep -oE '(src|href)="[^"#:]+"' index.html | sed -E 's/^[a-z]+="//; s/"$//' | sort -u)
+          exit "$missing"
+
+  # Publishes the site with GitHub Pages' own workflow deploy (no Jekyll),
+  # only after the checks pass on main.
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: checks
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+      - name: Stage the site (tracked files minus tooling, docs, card source and agent data)
+        run: |
+          mkdir -p _site
+          git ls-files -z \
+            | grep -zvE '^(\.|graphify-out/|assets/og/)|^[^/]+\.md$' \
+            | xargs -0 cp --parents -t _site
+          find _site -type f | sort
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5
