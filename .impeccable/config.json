@@ -20,6 +20,15 @@
         ],
         "createdAt": "2026-11-19T08:25:30.156Z",
         "reason": "Claude: generated Graphify viewer (graphify update), not product UI; rewritten on every refresh"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "assets/og/card.html"
+        ],
+        "createdAt": "2026-12-02T09:08:27.238Z",
+        "reason": "Claude: og:image card source, rendered to a 1200x630 PNG that platforms shrink to a thumbnail; a large title is what keeps it legible"
       }
     ]
   }
