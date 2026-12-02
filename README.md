@@ -17,8 +17,8 @@ The page has two tabs. Every view has its own link: `#bins` for Phase 1, `#overv
 
 - **Where does it go?** Type an item in Thai or English to find its bin.
 - **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
-- **Set-up, rhythm, the Bangkok fee** (20 baht for sorting households, not 60), **the truck question, condos**, a saved starter checklist, and why four bins work, compared with Germany, Taiwan, Korea, and Japan.
-- **Print this guide** prints the bin cards, set-up, and rhythm only, in colour.
+- **Living with it:** set-up, emptying rhythm, the Bangkok fee (20 baht for sorting households, not 60), whether the truck mixes it again, condos, a saved starter checklist, and why four bins work, compared with Germany, Taiwan, Korea, and Japan.
+- **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour.
 
 **Phase 2 · 5 Streams**, as sub-tabs:
 
