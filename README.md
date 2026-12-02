@@ -68,7 +68,7 @@ The onboarding checklist remembers its ticks in the browser's local storage. Not
 
 ## Tests
 
-No project suite yet. The workspace BrowserTests smoke suite checks that the page loads, Thai text is marked `lang="th"`, and the share-card tags and icons point at files that load.
+No automated tests yet. The workspace BrowserTests smoke suite checks that the page loads, Thai text is marked `lang="th"`, and the share-card tags and icons point at files that load.
 
 ## Project structure
 
