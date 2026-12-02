@@ -15,7 +15,7 @@ The page has two tabs. Every view has its own link: `#bins` for Phase 1, `#overv
 
 **Phase 1 · 4 Bins** (`#bins`, the landing page), a working guide built from the owner's four-bin system and the research in `research/reports/German and Thai waste sorting culture.md` (workspace):
 
-- **Where does it go?** Type an item in Thai or English to find its bin.
+- **Item finder:** type an item in Thai or English to find its bin.
 - **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
 - **Living with it:** set-up, emptying rhythm, the Bangkok fee (20 baht for sorting households, not 60), whether the truck mixes it again, condos, a saved starter checklist, and why four bins work, compared with Germany, Taiwan, Korea, and Japan.
 - **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour.
