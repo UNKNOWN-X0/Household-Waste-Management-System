@@ -3,52 +3,77 @@
 (function () {
   "use strict";
 
-  // ── Tab navigation ──────────────────────────────────────────
-  const navTabs = document.querySelectorAll(".nav-tab");
-  const panels = document.querySelectorAll(".panel");
+  // ── Phase tabs and Phase 2 sub-tabs (WAI-ARIA tabs pattern) ──
+  // Every view has its own URL: #bins for Phase 1, #overview … #labels for
+  // the Phase 2 sections, so links, reload, and Back/Forward all work.
+  const topTabs = Array.from(document.querySelectorAll("#navTabs [role=tab]"));
+  const subTabs = Array.from(document.querySelectorAll("#subTabs [role=tab]"));
+  const subIds = subTabs.map((t) => t.dataset.sub);
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const motion = () => (reduceMotion.matches ? "auto" : "smooth");
+  let lastSub = "overview";
 
-  function showPanel(id) {
-    panels.forEach((p) => p.classList.remove("active"));
-    navTabs.forEach((t) => t.classList.remove("active"));
-
-    const target = document.getElementById("panel-" + id);
-    if (target) target.classList.add("active");
-
-    const activeTab = document.querySelector(`.nav-tab[data-panel="${id}"]`);
-    if (activeTab) {
-      activeTab.classList.add("active");
-      activeTab.scrollIntoView({
-        behavior: "smooth",
-        inline: "center",
-        block: "nearest",
-      });
-    }
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
-
-    // Close mobile menu if open
-    const navTabsEl = document.getElementById("navTabs");
-    navTabsEl.classList.remove("open");
+  function select(tabs, current) {
+    tabs.forEach((tab) => {
+      const on = tab === current;
+      tab.setAttribute("aria-selected", on);
+      tab.tabIndex = on ? 0 : -1;
+      document.getElementById(tab.getAttribute("aria-controls")).hidden = !on;
+    });
   }
 
-  navTabs.forEach((tab) => {
-    tab.addEventListener("click", () => showPanel(tab.dataset.panel));
-  });
-
-  // ── Mobile burger menu ──────────────────────────────────────
-  const burger = document.getElementById("navBurger");
-  const navTabsEl = document.getElementById("navTabs");
-
-  burger.addEventListener("click", (e) => {
-    e.stopPropagation();
-    navTabsEl.classList.toggle("open");
-  });
-
-  document.addEventListener("click", (e) => {
-    if (!navTabsEl.contains(e.target) && e.target !== burger) {
-      navTabsEl.classList.remove("open");
+  function show(route, { push = true, scroll = true } = {}) {
+    if (route !== "bins" && !subIds.includes(route)) route = "bins";
+    const top = topTabs.find(
+      (t) => t.dataset.panel === (route === "bins" ? "bins" : "plan"),
+    );
+    select(topTabs, top);
+    if (route !== "bins") {
+      lastSub = route;
+      const sub = subTabs.find((t) => t.dataset.sub === route);
+      select(subTabs, sub);
+      sub.scrollIntoView({ behavior: motion(), inline: "nearest", block: "nearest" });
     }
-  });
+    if (push && location.hash.slice(1) !== route) {
+      history.pushState(null, "", "#" + route);
+    }
+    if (scroll) window.scrollTo({ top: 0, behavior: motion() });
+  }
+
+  topTabs.forEach((tab) =>
+    tab.addEventListener("click", () =>
+      show(tab.dataset.panel === "bins" ? "bins" : lastSub),
+    ),
+  );
+  subTabs.forEach((tab) =>
+    tab.addEventListener("click", () => show(tab.dataset.sub)),
+  );
+
+  // Arrow keys, Home and End move between tabs in the focused tab list only,
+  // and never with a modifier held (Alt/Cmd + arrows are browser Back/Forward).
+  function arrowKeys(tabs, routeOf) {
+    tabs.forEach((tab, i) => {
+      tab.addEventListener("keydown", (e) => {
+        if (e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
+        const next = {
+          ArrowRight: (i + 1) % tabs.length,
+          ArrowLeft: (i - 1 + tabs.length) % tabs.length,
+          Home: 0,
+          End: tabs.length - 1,
+        }[e.key];
+        if (next === undefined) return;
+        e.preventDefault();
+        show(routeOf(tabs[next]), { scroll: false });
+        tabs[next].focus();
+      });
+    });
+  }
+  arrowKeys(topTabs, (t) => (t.dataset.panel === "bins" ? "bins" : lastSub));
+  arrowKeys(subTabs, (t) => t.dataset.sub);
+
+  window.addEventListener("popstate", () =>
+    show(location.hash.slice(1), { push: false, scroll: false }),
+  );
 
   // ── Checklist persistence (localStorage) ───────────────────
   // One namespaced key for this site (all of unknown-x0.github.io shares
@@ -113,38 +138,6 @@
 
   observeRevealTargets();
 
-  // Re-observe when panels switch (cards may not exist yet in DOM scan)
-  navTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      requestAnimationFrame(() => observeRevealTargets());
-    });
-  });
-
-  // ── Keyboard navigation ─────────────────────────────────────
-  const panelOrder = [
-    "overview",
-    "streams",
-    "organic",
-    "outbound",
-    "penalty",
-    "roadmap",
-    "labels",
-  ];
-
-  document.addEventListener("keydown", (e) => {
-    if (e.target.tagName === "INPUT") return;
-
-    const activeTab = document.querySelector(".nav-tab.active");
-    if (!activeTab) return;
-    const current = panelOrder.indexOf(activeTab.dataset.panel);
-
-    if (e.key === "ArrowRight" && current < panelOrder.length - 1) {
-      showPanel(panelOrder[current + 1]);
-    } else if (e.key === "ArrowLeft" && current > 0) {
-      showPanel(panelOrder[current - 1]);
-    }
-  });
-
   // ── Stream card yes/no lists: closed on phones, open on wider screens ──
   const yesNoLists = document.querySelectorAll(".yn-details");
   const phone = window.matchMedia("(max-width: 600px)");
@@ -173,6 +166,8 @@
   document.querySelectorAll("[data-print]").forEach((btn) => {
     btn.addEventListener("click", () => {
       btn.closest(".panel").classList.add("print-target");
+      const sub = btn.closest(".subpanel");
+      if (sub) sub.classList.add("print-target");
       document.body.classList.add("print-only");
       window.print();
     });
@@ -194,7 +189,7 @@
           <div class="progress-track" id="progressTrack" role="progressbar" aria-labelledby="progressLabel" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill" id="progressFill"></div></div>
         </div>
       `;
-      const penaltyPanel = document.getElementById("panel-penalty");
+      const penaltyPanel = document.getElementById("sub-rules");
       const checklistEl = penaltyPanel.querySelector(".checklist");
       if (checklistEl) checklistEl.before(bar);
     }
@@ -215,5 +210,5 @@
   updateProgress();
 
   // ── Init ────────────────────────────────────────────────────
-  showPanel("overview");
+  show(location.hash.slice(1), { push: false, scroll: false });
 })();

@@ -19,6 +19,20 @@ BOUNDARY_NODES = [
     {'id': 'static_stylesheet', 'label': 'Local stylesheet (style.css)', 'norm_label': 'local stylesheet style.css', 'source_file': 'style.css', 'source_location': 'L1', 'evidence': '/* ─── Reset & Base ─── */', 'file_type': 'code', 'community': 7, 'community_name': 'Site Content and External Resources'},
 ]
 
+
+
+def locate(path, line, text):
+    """Line holding text: the pinned line if it still matches, else the one line that does.
+    Pins are hints, so inserting content above them no longer breaks the refresh;
+    the text itself is still checked, and must appear exactly once if it moved."""
+    lines = (ROOT / path).read_text(encoding="utf-8").splitlines()
+    if 0 < line <= len(lines) and text in lines[line - 1]:
+        return line
+    hits = [i + 1 for i, current in enumerate(lines) if text in current]
+    assert len(hits) == 1, f"{path}: expected one line containing {text!r}, found {len(hits)}"
+    return hits[0]
+
+
 graph = json.loads(GRAPH.read_text(encoding="utf-8"))
 # Curated nodes that no longer exist in the source (fonts became self-hosted on 2026-12-02).
 RETIRED = {"external_google_fonts"}
@@ -30,7 +44,8 @@ assert all(source in node_ids and target in node_ids for source, target, *_ in L
 for node in BOUNDARY_NODES:
     source_lines = (ROOT / node["source_file"]).read_text(encoding="utf-8").splitlines()
     start, end = (int(part[1:]) for part in node["source_location"].split("-")) if "-" in node["source_location"] else (int(node["source_location"][1:]), int(node["source_location"][1:]))
-    assert node["evidence"] in "\n".join(source_lines[start - 1 : end]), f"{node['source_file']}:{node['source_location']} missing {node['evidence']}"
+    if node["evidence"] not in "\n".join(source_lines[start - 1 : end]):
+        node["source_location"] = f"L{locate(node['source_file'], start, node['evidence'])}"
     if node["id"] in node_ids:
         # keep curated locations current when the source moves
         for existing_node in graph["nodes"]:
@@ -59,11 +74,12 @@ existing = {
 }
 added = 0
 for source, target, source_file, source_line, source_text, target_file, target_line, target_text in LINKS:
-    assert source_text in (ROOT / source_file).read_text(encoding="utf-8").splitlines()[source_line - 1]
-    assert target_text in (ROOT / target_file).read_text(encoding="utf-8").splitlines()[target_line - 1]
+    source_line = locate(source_file, source_line, source_text)
+    target_line = locate(target_file, target_line, target_text)
     pair = (source, target)
     if pair in existing:
         assert existing[pair].get("relation") == "implements"
+        existing[pair]["source_location"] = f"L{source_line}"
         continue
     edge = {
         "source": source,
@@ -90,11 +106,14 @@ BOUNDARY_LINKS = [
 ]
 for source, target, relation, graph_source, location, evidence_file, evidence_line, evidence, context in BOUNDARY_LINKS:
     assert source in node_ids and target in node_ids
-    assert evidence in (ROOT / evidence_file).read_text(encoding="utf-8").splitlines()[evidence_line - 1]
+    found = locate(evidence_file, evidence_line, evidence)
+    if graph_source == evidence_file and location == f"L{evidence_line}":
+        location = f"L{found}"
     pair = (source, target)
     if pair in existing:
         edge = existing[pair]
         assert edge.get("relation") == relation, f"boundary pair collides with {edge.get('relation')}: {source} -> {target}"
+        edge["source_location"] = location
         continue
     edge = {
         "source": source,
