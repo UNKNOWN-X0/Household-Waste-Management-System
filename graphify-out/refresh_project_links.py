@@ -7,19 +7,23 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GRAPH = Path(__file__).with_name("graph.json")
 LINKS = [
-    ('index_html_separate_outbound_waste_routes', 'readme_saleng_recycling_routes', 'index.html', 521, 'Outbound routes by stream', 'README.md', 17, 'Outbound Flow'),
-    ('index_html_compliance_checklist_and_rewards', 'readme_household_compliance_and_rewards', 'index.html', 639, 'Household compliance system', 'README.md', 18, 'Rules & Penalties'),
-    ('index_html_four_week_implementation_roadmap', 'readme_four_week_rollout', 'index.html', 775, '4-week implementation roadmap', 'README.md', 19, '4-Week Roadmap'),
+    ('index_html_separate_outbound_waste_routes', 'readme_saleng_recycling_routes', 'index.html', 459, 'Outbound routes by stream', 'README.md', 17, 'Outbound Flow'),
+    ('index_html_compliance_checklist_and_rewards', 'readme_household_compliance_and_rewards', 'index.html', 577, 'Household compliance system', 'README.md', 18, 'Rules & Penalties'),
+    ('index_html_four_week_implementation_roadmap', 'readme_four_week_rollout', 'index.html', 713, '4-week implementation roadmap', 'README.md', 19, '4-Week Roadmap'),
 ]
 
 BOUNDARY_NODES = [
     {'id': 'external_github_pages', 'label': 'GitHub Pages live site', 'norm_label': 'github pages live site', 'source_file': 'README.md', 'source_location': 'L8', 'evidence': 'https://unknown-x0.github.io/Household-Waste-Management-System/', 'file_type': 'document', 'community': 0, 'community_name': 'Page Interaction and Checklist'},
-    {'id': 'external_google_fonts', 'label': 'Google Fonts', 'norm_label': 'google fonts', 'source_file': 'index.html', 'source_location': 'L24-L30', 'evidence': 'fonts.googleapis.com', 'file_type': 'document', 'community': 1, 'community_name': 'GitHub Pages Workflow'},
-    {'id': 'browser_localstorage_checklist_state', 'label': 'Browser localStorage checklist state', 'norm_label': 'browser localstorage checklist state', 'source_file': 'app.js', 'source_location': 'L61-L65', 'evidence': 'localStorage.getItem(key)', 'file_type': 'document', 'community': 0, 'community_name': 'Page Interaction and Checklist'},
+    {'id': 'self_hosted_fonts', 'label': 'Self-hosted fonts (fonts/fonts.css)', 'norm_label': 'self hosted fonts fonts fonts css', 'source_file': 'index.html', 'source_location': 'L24', 'evidence': 'href="fonts/fonts.css"', 'file_type': 'document', 'community': 1, 'community_name': 'GitHub Pages Workflow'},
+    {'id': 'browser_localstorage_checklist_state', 'label': 'Browser localStorage checklist state', 'norm_label': 'browser localstorage checklist state', 'source_file': 'app.js', 'source_location': 'L63', 'evidence': 'localStorage.getItem(STORE)', 'file_type': 'document', 'community': 0, 'community_name': 'Page Interaction and Checklist'},
     {'id': 'static_stylesheet', 'label': 'Local stylesheet (style.css)', 'norm_label': 'local stylesheet style.css', 'source_file': 'style.css', 'source_location': 'L1', 'evidence': '/* ─── Reset & Base ─── */', 'file_type': 'code', 'community': 7, 'community_name': 'Site Content and External Resources'},
 ]
 
 graph = json.loads(GRAPH.read_text(encoding="utf-8"))
+# Curated nodes that no longer exist in the source (fonts became self-hosted on 2026-12-02).
+RETIRED = {"external_google_fonts"}
+graph["nodes"] = [n for n in graph["nodes"] if n["id"] not in RETIRED]
+graph["links"] = [e for e in graph["links"] if e["source"] not in RETIRED and e["target"] not in RETIRED]
 node_ids = {node["id"] for node in graph["nodes"]}
 assert all(source in node_ids and target in node_ids for source, target, *_ in LINKS)
 
@@ -27,7 +31,12 @@ for node in BOUNDARY_NODES:
     source_lines = (ROOT / node["source_file"]).read_text(encoding="utf-8").splitlines()
     start, end = (int(part[1:]) for part in node["source_location"].split("-")) if "-" in node["source_location"] else (int(node["source_location"][1:]), int(node["source_location"][1:]))
     assert node["evidence"] in "\n".join(source_lines[start - 1 : end]), f"{node['source_file']}:{node['source_location']} missing {node['evidence']}"
-    if node["id"] not in node_ids:
+    if node["id"] in node_ids:
+        # keep curated locations current when the source moves
+        for existing_node in graph["nodes"]:
+            if existing_node["id"] == node["id"]:
+                existing_node["source_location"] = node["source_location"]
+    else:
         graph["nodes"].append({
             "id": node["id"],
             "label": node["label"],
@@ -74,10 +83,10 @@ for source, target, source_file, source_line, source_text, target_file, target_l
 
 BOUNDARY_LINKS = [
     ('readme_household_waste_management_system', 'external_github_pages', 'links_to', 'README.md', 'L6', 'README.md', 8, 'https://unknown-x0.github.io/Household-Waste-Management-System/', 'README links to the published GitHub Pages site'),
-    ('index_html_home_waste_management_page', 'external_google_fonts', 'requests', 'index.html', 'L24-L30', 'index.html', 27, 'fonts.googleapis.com', 'page loads Sarabun and IBM Plex Mono from Google Fonts'),
-    ('app', 'browser_localstorage_checklist_state', 'uses', 'app.js', 'L61-L65', 'app.js', 61, 'localStorage.getItem(key)', 'restores and saves onboarding checkbox values in browser localStorage'),
-    ('index_html_home_waste_management_page', 'app', 'loads', 'index.html', 'L1012', 'index.html', 1012, '<script src="app.js"></script>', 'loads the client interaction script when the page starts'),
-    ('index_html_home_waste_management_page', 'static_stylesheet', 'loads', 'index.html', 'L30', 'index.html', 30, 'href="style.css"', 'loads the local stylesheet'),
+    ('index_html_home_waste_management_page', 'self_hosted_fonts', 'loads', 'index.html', 'L24', 'index.html', 24, 'href="fonts/fonts.css"', 'page loads Sarabun and IBM Plex Mono from the site itself'),
+    ('app', 'browser_localstorage_checklist_state', 'uses', 'app.js', 'L63', 'app.js', 63, 'localStorage.getItem(STORE)', 'restores and saves onboarding checkbox values under one namespaced localStorage key'),
+    ('index_html_home_waste_management_page', 'app', 'loads', 'index.html', 'L953', 'index.html', 953, '<script src="app.js"></script>', 'loads the client interaction script when the page starts'),
+    ('index_html_home_waste_management_page', 'static_stylesheet', 'loads', 'index.html', 'L25', 'index.html', 25, 'href="style.css"', 'loads the local stylesheet'),
 ]
 for source, target, relation, graph_source, location, evidence_file, evidence_line, evidence, context in BOUNDARY_LINKS:
     assert source in node_ids and target in node_ids

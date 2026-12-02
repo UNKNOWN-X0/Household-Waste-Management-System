@@ -21,12 +21,7 @@
     <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
     <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="fonts/fonts.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -82,7 +77,7 @@
           <h2 class="section-title">What this system does</h2>
           <div class="card-grid cols-3">
             <div class="card">
-              <div class="card-icon icon-green">&#9850;</div>
+              <div aria-hidden="true" class="card-icon icon-green">&#9850;</div>
               <h3>Stops the mix-back problem</h3>
               <p>
                 High-value streams (paper, recyclables, organic) never enter the
@@ -91,7 +86,7 @@
               </p>
             </div>
             <div class="card">
-              <div class="card-icon icon-amber">&#9775;</div>
+              <div aria-hidden="true" class="card-icon icon-amber">&#9775;</div>
               <h3>Turns waste into income</h3>
               <p>
                 Sorted aluminium, PET, paper, and cardboard are assets. A
@@ -100,7 +95,7 @@
               </p>
             </div>
             <div class="card">
-              <div class="card-icon icon-blue">&#9672;</div>
+              <div aria-hidden="true" class="card-icon icon-blue">&#9672;</div>
               <h3>Works in Thailand's climate</h3>
               <p>
                 Bokashi fermentation replaces German brown-bin composting — it
@@ -113,58 +108,17 @@
 
         <div class="section">
           <h2 class="section-title">Germany → Thailand mapping</h2>
-          <div class="mapping-table">
-            <div class="mapping-header">
-              <span>German stream</span>
-              <span>Thai equivalent</span>
-              <span>Bag colour</span>
-              <span>Destination</span>
-            </div>
-            <div class="mapping-row">
-              <span class="mono">Bioabfall</span>
-              <span><span lang="th">ขยะเปียก</span> Organic</span>
-              <span
-                ><span class="dot" style="background: #3b6d11"></span
-                >Green</span
-              >
-              <span>Bokashi / home compost</span>
-            </div>
-            <div class="mapping-row">
-              <span class="mono">Papier</span>
-              <span><span lang="th">กระดาษ</span> Paper</span>
-              <span
-                ><span class="dot" style="background: #ba7517"></span>Amber
-                bundle</span
-              >
-              <span>Saleng / waste bank</span>
-            </div>
-            <div class="mapping-row">
-              <span class="mono">Wertstoff</span>
-              <span><span lang="th">ขยะรีไซเคิล</span> Recyclables</span>
-              <span
-                ><span class="dot" style="background: #ef9f27"></span
-                >Yellow</span
-              >
-              <span>Saleng / GEPP app</span>
-            </div>
-            <div class="mapping-row">
-              <span class="mono">Restmüll</span>
-              <span><span lang="th">ขยะทั่วไป</span> Residual</span>
-              <span
-                ><span class="dot" style="background: #185fa5"></span>Blue</span
-              >
-              <span>Municipal truck only</span>
-            </div>
-            <div class="mapping-row">
-              <span class="mono">Sondermüll</span>
-              <span><span lang="th">ขยะอันตราย</span> Hazardous</span>
-              <span
-                ><span class="dot" style="background: #a32d2d"></span>Red
-                sealed</span
-              >
-              <span>Monthly drop-off</span>
-            </div>
-          </div>
+          <table class="data-table mapping-table" role="table">
+            <caption class="sr-only">Germany to Thailand stream mapping</caption>
+            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">German stream</th><th scope="col" role="columnheader">Thai equivalent</th><th scope="col" role="columnheader">Bag colour</th><th scope="col" role="columnheader">Destination</th></tr></thead>
+            <tbody role="rowgroup">
+              <tr role="row"><td role="cell" data-label="German stream" class="mono">Bioabfall</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะเปียก</span> Organic</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #3b6d11"></span>Green</td><td role="cell" data-label="Destination">Bokashi / home compost</td></tr>
+              <tr role="row"><td role="cell" data-label="German stream" class="mono">Papier</td><td role="cell" data-label="Thai equivalent"><span lang="th">กระดาษ</span> Paper</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #ba7517"></span>Amber bundle</td><td role="cell" data-label="Destination">Saleng / waste bank</td></tr>
+              <tr role="row"><td role="cell" data-label="German stream" class="mono">Wertstoff</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะรีไซเคิล</span> Recyclables</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #ef9f27"></span>Yellow</td><td role="cell" data-label="Destination">Saleng / GEPP app</td></tr>
+              <tr role="row"><td role="cell" data-label="German stream" class="mono">Restmüll</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะทั่วไป</span> Residual</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #185fa5"></span>Blue</td><td role="cell" data-label="Destination">Municipal truck only</td></tr>
+              <tr role="row"><td role="cell" data-label="German stream" class="mono">Sondermüll</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะอันตราย</span> Hazardous</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #c55a11"></span>Orange sealed</td><td role="cell" data-label="Destination">Monthly drop-off</td></tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
@@ -181,7 +135,7 @@
             <div class="stream-card" data-color="green">
               <div class="stream-swatch sw-green">
                 <div class="sw-lid swl-green"></div>
-                <span class="sw-icon">&#127807;</span>
+                <span class="sw-icon" aria-hidden="true">&#127807;</span>
               </div>
               <div class="stream-body">
                 <div class="stream-name">Organic · <span lang="th">ขยะเปียก</span></div>
@@ -191,29 +145,32 @@
                   biodegradable bag
                 </div>
                 <div class="stream-size">15–20 L · kitchen, lidded</div>
-                <div class="yes-no">
-                  <div class="yes">
-                    <div class="yn-head">Yes</div>
-                    Fruit/veg peels, cores<br />
-                    Eggshells, coffee grounds<br />
-                    Plain rice, noodles, bread<br />
-                    Leaves, garden trimmings
+                <details class="yn-details" open>
+                  <summary>What goes in, what stays out</summary>
+                  <div class="yes-no">
+                    <div class="yes">
+                      <div class="yn-head">Yes</div>
+                      Food scraps, rice, leftovers<br />
+                      Fruit/veg peels, cores<br />
+                      Eggshells, bones, coffee, tea<br />
+                      Leaves, twigs, offering flowers
+                    </div>
+                    <div class="no">
+                      <div class="yn-head">No</div>
+                      Soup, curry liquid (drain first)<br />
+                      Used cooking oil → bottle, sell to an oil buyer<br />
+                      Plastic bags, wrappers<br />
+                      Plastic stickers on fruit
+                    </div>
                   </div>
-                  <div class="no">
-                    <div class="yn-head">No</div>
-                    Oily curries, sauces<br />
-                    Meat, fish, bones<br />
-                    Dairy, cooking oil<br />
-                    Plastic stickers on fruit
-                  </div>
-                </div>
+                </details>
               </div>
             </div>
 
             <div class="stream-card" data-color="amber">
               <div class="stream-swatch sw-amber">
                 <div class="sw-lid swl-amber"></div>
-                <span class="sw-icon">&#128196;</span>
+                <span class="sw-icon" aria-hidden="true">&#128196;</span>
               </div>
               <div class="stream-body">
                 <div class="stream-name">Paper · <span lang="th">กระดาษ</span></div>
@@ -223,29 +180,32 @@
                   — tie with string
                 </div>
                 <div class="stream-size">25–30 L basket · dry area</div>
-                <div class="yes-no">
-                  <div class="yes">
-                    <div class="yn-head">Yes</div>
-                    Newspapers, magazines<br />
-                    Office paper, envelopes<br />
-                    Cardboard (flattened)<br />
-                    Paper bags, egg cartons
+                <details class="yn-details" open>
+                  <summary>What goes in, what stays out</summary>
+                  <div class="yes-no">
+                    <div class="yes">
+                      <div class="yn-head">Yes</div>
+                      Newspapers, magazines<br />
+                      Office paper, envelopes<br />
+                      Cardboard (flattened)<br />
+                      Paper bags, egg cartons
+                    </div>
+                    <div class="no">
+                      <div class="yn-head">No</div>
+                      Waxed / laminated paper<br />
+                      Greasy or wet paper<br />
+                      Coated coffee cups → blue bin<br />
+                      Milk cartons → yellow bin
+                    </div>
                   </div>
-                  <div class="no">
-                    <div class="yn-head">No</div>
-                    Waxed / laminated paper<br />
-                    Greasy or wet paper<br />
-                    Coffee cups (plastic-lined)<br />
-                    Milk cartons → yellow bin
-                  </div>
-                </div>
+                </details>
               </div>
             </div>
 
             <div class="stream-card" data-color="yellow">
               <div class="stream-swatch sw-yellow">
                 <div class="sw-lid swl-yellow"></div>
-                <span class="sw-icon">&#9851;</span>
+                <span class="sw-icon" aria-hidden="true">&#9851;</span>
               </div>
               <div class="stream-body">
                 <div class="stream-name">Recyclables · <span lang="th">ขยะรีไซเคิล</span></div>
@@ -255,29 +215,32 @@
                   translucent bag
                 </div>
                 <div class="stream-size">40–60 L · kitchen or balcony</div>
-                <div class="yes-no">
-                  <div class="yes">
-                    <div class="yn-head">Yes</div>
-                    PET/HDPE bottles (crushed)<br />
-                    Aluminium cans, tins<br />
-                    Glass bottles (rinsed)<br />
-                    UHT cartons, plastic #1 #2 #5
+                <details class="yn-details" open>
+                  <summary>What goes in, what stays out</summary>
+                  <div class="yes-no">
+                    <div class="yes">
+                      <div class="yn-head">Yes</div>
+                      PET/HDPE bottles (crushed)<br />
+                      Aluminium cans, tins<br />
+                      Glass bottles (rinsed)<br />
+                      UHT cartons, plastic #1 #2 #5
+                    </div>
+                    <div class="no">
+                      <div class="yn-head">No</div>
+                      Styrofoam / foam trays<br />
+                      Chip bags, sachets<br />
+                      Dirty/oily containers<br />
+                      Straws, thin single-use bags
+                    </div>
                   </div>
-                  <div class="no">
-                    <div class="yn-head">No</div>
-                    Styrofoam / foam trays<br />
-                    Chip bags, sachets<br />
-                    Dirty/oily containers<br />
-                    Straws, thin single-use bags
-                  </div>
-                </div>
+                </details>
               </div>
             </div>
 
             <div class="stream-card" data-color="blue">
               <div class="stream-swatch sw-blue">
                 <div class="sw-lid swl-blue"></div>
-                <span class="sw-icon">&#128465;</span>
+                <span class="sw-icon" aria-hidden="true">&#128465;</span>
               </div>
               <div class="stream-body">
                 <div class="stream-name">Residual · <span lang="th">ขยะทั่วไป</span></div>
@@ -287,58 +250,65 @@
                   opaque bag
                 </div>
                 <div class="stream-size">30–40 L · kitchen, beside organic</div>
-                <div class="yes-no">
-                  <div class="yes">
-                    <div class="yn-head">Yes</div>
-                    Tissues, wet wipes, diapers<br />
-                    Styrofoam, foam trays<br />
-                    Broken ceramics, Pyrex<br />
-                    Chip bags, candy wrappers<br />
-                    Toothbrush, razor, cat litter
+                <details class="yn-details" open>
+                  <summary>What goes in, what stays out</summary>
+                  <div class="yes-no">
+                    <div class="yes">
+                      <div class="yn-head">Yes</div>
+                      Tissues, wet wipes, diapers<br />
+                      Styrofoam, foam trays<br />
+                      Broken ceramics, Pyrex<br />
+                      Chip bags, candy wrappers<br />
+                      Coated paper cups<br />
+                      Toothbrush, razor, cat litter
+                    </div>
+                    <div class="no">
+                      <div class="yn-head">No</div>
+                      Batteries → orange box<br />
+                      Light bulbs → orange box<br />
+                      Medicines → orange box<br />
+                      Recyclables → yellow bag
+                    </div>
                   </div>
-                  <div class="no">
-                    <div class="yn-head">No</div>
-                    Batteries → red box<br />
-                    Light bulbs → red box<br />
-                    Medicines → red box<br />
-                    Recyclables → yellow bag
-                  </div>
-                </div>
+                </details>
               </div>
             </div>
 
             <div class="stream-card" data-color="red">
               <div class="stream-swatch sw-red">
                 <div class="sw-lid swl-red"></div>
-                <span class="sw-icon">&#9888;</span>
+                <span class="sw-icon" aria-hidden="true">&#9888;</span>
               </div>
               <div class="stream-body">
                 <div class="stream-name">Hazardous · <span lang="th">ขยะอันตราย</span></div>
                 <div class="stream-german">Sondermüll equivalent</div>
                 <div class="stream-bag">
-                  <span class="dot-sm" style="background: #a32d2d"></span>Red
+                  <span class="dot-sm" style="background: #c55a11"></span>Orange
                   sealed bag / small box
                 </div>
                 <div class="stream-size">
                   5–10 L box · utility shelf, child-proof
                 </div>
-                <div class="yes-no">
-                  <div class="yes">
-                    <div class="yn-head">Yes</div>
-                    Batteries (tape terminals)<br />
-                    CFL/LED bulbs, tubes<br />
-                    Expired medicines<br />
-                    Paint, solvents, pesticide<br />
-                    Cooking oil (separate)
+                <details class="yn-details" open>
+                  <summary>What goes in, what stays out</summary>
+                  <div class="yes-no">
+                    <div class="yes">
+                      <div class="yn-head">Yes</div>
+                      Batteries (tape terminals)<br />
+                      CFL/LED bulbs, tubes<br />
+                      Expired medicines<br />
+                      Paint, solvents, pesticide<br />
+                      Spray cans, small electronics
+                    </div>
+                    <div class="no">
+                      <div class="yn-head">Drop-off points</div>
+                      Big C, HomePro<br />
+                      Community hospitals<br />
+                      <span lang="th">อบต</span>. hazardous days<br />
+                      → Take monthly, never daily
+                    </div>
                   </div>
-                  <div class="no">
-                    <div class="yn-head">Drop-off points</div>
-                    Big C, HomePro<br />
-                    Community hospitals<br />
-                    <span lang="th">อบต</span>. hazardous days<br />
-                    → Take monthly, never daily
-                  </div>
-                </div>
+                </details>
               </div>
             </div>
           </div>
@@ -386,9 +356,9 @@
             <h3>Bokashi composting · <span lang="th">โบกาฉิ</span></h3>
             <p>
               Anaerobic fermentation in a sealed bucket with inoculated bran.
-              Unlike a compost pile, Bokashi handles all food waste including
-              cooked food and small amounts of meat and fish — the dominant
-              waste types in a Thai kitchen.
+              Unlike a compost pile, Bokashi handles cooked food, leftovers,
+              and small amounts of meat, fish, and bones, the main waste in a
+              Thai kitchen. Drain liquids first.
             </p>
             <div class="bokashi-steps">
               <div class="bstep">
@@ -425,50 +395,18 @@
 
         <div class="section">
           <h2 class="section-title">Bokashi vs alternatives</h2>
-          <div class="compare-table">
-            <div class="compare-header">
-              <span>Feature</span>
-              <span class="c-bokashi">Bokashi</span>
-              <span class="c-compost">Compost pile</span>
-              <span class="c-worm">Worm farm</span>
-            </div>
-            <div class="compare-row">
-              <span>Accepts cooked food &amp; meat</span>
-              <span class="yes-cell">Yes</span>
-              <span class="no-cell">No</span>
-              <span class="no-cell">No</span>
-            </div>
-            <div class="compare-row">
-              <span>Flies and odour</span>
-              <span class="yes-cell">None</span>
-              <span class="no-cell">Possible</span>
-              <span class="warn-cell">Managed</span>
-            </div>
-            <div class="compare-row">
-              <span>Space needed</span>
-              <span class="yes-cell">2 small buckets</span>
-              <span class="warn-cell">Outdoor bin</span>
-              <span class="warn-cell">Shaded box</span>
-            </div>
-            <div class="compare-row">
-              <span>Liquid fertiliser output</span>
-              <span class="yes-cell">Yes</span>
-              <span class="no-cell">No</span>
-              <span class="yes-cell">Yes</span>
-            </div>
-            <div class="compare-row">
-              <span>Condo / no-garden friendly</span>
-              <span class="yes-cell">Yes</span>
-              <span class="no-cell">No</span>
-              <span class="warn-cell">Balcony ok</span>
-            </div>
-            <div class="compare-row">
-              <span>Needs burial / second step</span>
-              <span class="warn-cell">Yes</span>
-              <span class="no-cell">No</span>
-              <span class="yes-cell">No</span>
-            </div>
-          </div>
+          <table class="data-table compare-table" role="table">
+            <caption class="sr-only">Bokashi compared with a compost pile and a worm farm</caption>
+            <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Feature</th><th scope="col" role="columnheader" class="c-bokashi">Bokashi</th><th scope="col" role="columnheader" class="c-compost">Compost pile</th><th scope="col" role="columnheader" class="c-worm">Worm farm</th></tr></thead>
+            <tbody role="rowgroup">
+              <tr role="row"><td role="cell" data-label="Feature">Accepts cooked food &amp; meat</td><td role="cell" data-label="Bokashi" class="yes-cell">Yes</td><td role="cell" data-label="Compost pile" class="no-cell">No</td><td role="cell" data-label="Worm farm" class="no-cell">No</td></tr>
+              <tr role="row"><td role="cell" data-label="Feature">Flies and odour</td><td role="cell" data-label="Bokashi" class="yes-cell">None</td><td role="cell" data-label="Compost pile" class="no-cell">Possible</td><td role="cell" data-label="Worm farm" class="warn-cell">Managed</td></tr>
+              <tr role="row"><td role="cell" data-label="Feature">Space needed</td><td role="cell" data-label="Bokashi" class="yes-cell">2 small buckets</td><td role="cell" data-label="Compost pile" class="warn-cell">Outdoor bin</td><td role="cell" data-label="Worm farm" class="warn-cell">Shaded box</td></tr>
+              <tr role="row"><td role="cell" data-label="Feature">Liquid fertiliser output</td><td role="cell" data-label="Bokashi" class="yes-cell">Yes</td><td role="cell" data-label="Compost pile" class="no-cell">No</td><td role="cell" data-label="Worm farm" class="yes-cell">Yes</td></tr>
+              <tr role="row"><td role="cell" data-label="Feature">Condo / no-garden friendly</td><td role="cell" data-label="Bokashi" class="yes-cell">Yes</td><td role="cell" data-label="Compost pile" class="no-cell">No</td><td role="cell" data-label="Worm farm" class="warn-cell">Balcony ok</td></tr>
+              <tr role="row"><td role="cell" data-label="Feature">Needs burial / second step</td><td role="cell" data-label="Bokashi" class="warn-cell">Yes</td><td role="cell" data-label="Compost pile" class="no-cell">No</td><td role="cell" data-label="Worm farm" class="yes-cell">No</td></tr>
+            </tbody>
+          </table>
         </div>
 
         <div class="section">
@@ -523,35 +461,35 @@
             <div class="route-row">
               <span class="dot" style="background: #3b6d11"></span>
               <span class="route-stream">Organic</span>
-              <span class="route-arrow">→</span>
+              <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Bokashi bucket or home compost</span>
               <span class="badge-success">Zero municipal contact</span>
             </div>
             <div class="route-row">
               <span class="dot" style="background: #ba7517"></span>
               <span class="route-stream">Paper</span>
-              <span class="route-arrow">→</span>
+              <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Saleng / <span lang="th">ธนาคารขยะ</span></span>
               <span class="badge-success">Sells for 3–8 ฿/kg</span>
             </div>
             <div class="route-row">
               <span class="dot" style="background: #ef9f27"></span>
               <span class="route-stream">Recyclables</span>
-              <span class="route-arrow">→</span>
+              <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Saleng / GEPP / WONGPANit</span>
               <span class="badge-success">Aluminium 30–50 ฿/kg</span>
             </div>
             <div class="route-row">
               <span class="dot" style="background: #185fa5"></span>
               <span class="route-stream">Residual</span>
-              <span class="route-arrow">→</span>
+              <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Municipal truck (blue bag only)</span>
               <span class="badge-neutral">True non-recyclables only</span>
             </div>
             <div class="route-row">
-              <span class="dot" style="background: #a32d2d"></span>
+              <span class="dot" style="background: #c55a11"></span>
               <span class="route-stream">Hazardous</span>
-              <span class="route-arrow">→</span>
+              <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Big C / HomePro / <span lang="th">อบต</span>. day</span>
               <span class="badge-warn">Monthly drop-off</span>
             </div>
@@ -647,7 +585,7 @@
           <h2 class="section-title">Violation rules</h2>
           <div class="penalty-table">
             <div class="pen-row">
-              <span class="pen-icon warn">!</span>
+              <span class="pen-icon warn" aria-hidden="true">!</span><span class="sr-only">Warning: </span>
               <div class="pen-info">
                 <div class="pen-name">Wrong bin — first offence</div>
                 <div class="pen-eg">e.g. plastic bottle in blue bag</div>
@@ -655,7 +593,7 @@
               <span class="badge-warn">20 ฿ fine</span>
             </div>
             <div class="pen-row">
-              <span class="pen-icon warn">!!</span>
+              <span class="pen-icon warn" aria-hidden="true">!!</span><span class="sr-only">Warning: </span>
               <div class="pen-info">
                 <div class="pen-name">Repeated wrong bin</div>
                 <div class="pen-eg">Same person, same mistake again</div>
@@ -663,7 +601,7 @@
               <span class="badge-warn">20 ฿ + wash that bin for 1 week</span>
             </div>
             <div class="pen-row">
-              <span class="pen-icon warn">~</span>
+              <span class="pen-icon warn" aria-hidden="true">~</span><span class="sr-only">Warning: </span>
               <div class="pen-info">
                 <div class="pen-name">Oily container in yellow bag</div>
                 <div class="pen-eg">
@@ -673,7 +611,7 @@
               <span class="badge-warn">20 ฿ fine</span>
             </div>
             <div class="pen-row">
-              <span class="pen-icon danger">X</span>
+              <span class="pen-icon danger" aria-hidden="true">X</span><span class="sr-only">Serious: </span>
               <div class="pen-info">
                 <div class="pen-name">No bag colour coding at all</div>
                 <div class="pen-eg">Bag refused at collection point</div>
@@ -681,7 +619,7 @@
               <span class="badge-danger">Bag not collected</span>
             </div>
             <div class="pen-row">
-              <span class="pen-icon danger">฿</span>
+              <span class="pen-icon danger" aria-hidden="true">฿</span><span class="sr-only">Serious: </span>
               <div class="pen-info">
                 <div class="pen-name">Dumping outside bin day</div>
                 <div class="pen-eg">Thai municipal law applies</div>
@@ -702,26 +640,26 @@
           <h2 class="section-title">Reward system</h2>
           <div class="reward-grid">
             <div class="reward-card">
-              <div class="reward-star">&#9733;</div>
+              <div class="reward-star" aria-hidden="true">&#9733;</div>
               <div class="reward-cond">Zero violations in a week</div>
               <div class="reward-prize">1 star on fridge chart</div>
             </div>
             <div class="reward-card">
-              <div class="reward-star">&#9733;&#9733;&#9733;&#9733;</div>
+              <div class="reward-star" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;</div>
               <div class="reward-cond">4 consecutive stars</div>
               <div class="reward-prize">
                 Choose weekend activity or skip a chore
               </div>
             </div>
             <div class="reward-card">
-              <div class="reward-star">฿</div>
+              <div class="reward-star" aria-hidden="true">฿</div>
               <div class="reward-cond">Recyclables sold to saleng</div>
               <div class="reward-prize">
                 50–200 ฿/month household treat fund
               </div>
             </div>
             <div class="reward-card">
-              <div class="reward-star">&#127873;</div>
+              <div class="reward-star" aria-hidden="true">&#127873;</div>
               <div class="reward-cond">Children: sticker per correct day</div>
               <div class="reward-prize">Small book or toy at milestone</div>
             </div>
@@ -732,35 +670,35 @@
           <h2 class="section-title">Onboarding checklist</h2>
           <div class="checklist">
             <label class="check-item"
-              ><input type="checkbox" /><span
+              ><input type="checkbox" data-key="family-meeting" /><span
                 >Hold 30-minute family meeting — walk through all 5 bins
                 together</span
               ></label
             >
             <label class="check-item"
-              ><input type="checkbox" /><span
+              ><input type="checkbox" data-key="practice-sort" /><span
                 >Practice-sort a sample bag of mixed trash to test
                 understanding</span
               ></label
             >
             <label class="check-item"
-              ><input type="checkbox" /><span
+              ><input type="checkbox" data-key="post-poster" /><span
                 >Post Thai sorting poster above bins</span
               ></label
             >
             <label class="check-item"
-              ><input type="checkbox" /><span
+              ><input type="checkbox" data-key="train-helpers" /><span
                 >Train household helpers — add poster in their language if
                 needed</span
               ></label
             >
             <label class="check-item"
-              ><input type="checkbox" /><span
+              ><input type="checkbox" data-key="warning-week" /><span
                 >Run one warning-only week before fines start</span
               ></label
             >
             <label class="check-item"
-              ><input type="checkbox" /><span
+              ><input type="checkbox" data-key="recycling-jar" /><span
                 >Place Recycling Jar on kitchen counter, visible to
                 everyone</span
               ></label
@@ -774,8 +712,9 @@
         <div class="section">
           <h2 class="section-title">4-week implementation roadmap</h2>
           <p class="section-sub">
-            Start simple: organic + recyclables + residual is enough in week
-            one. Add paper separation once the household is comfortable.
+            Start simple: organic, recyclables, residual, and the hazardous box
+            in week one. Bundle paper separately from week two, once the
+            household is comfortable.
           </p>
         </div>
 
@@ -784,7 +723,7 @@
             <div class="week-label">Week 1</div>
             <div class="week-title">Setup &amp; purchase</div>
             <ul class="week-list">
-              <li>Buy 5 bins + coloured bags</li>
+              <li>Buy 4 bins + coloured bags (paper basket later)</li>
               <li>Print and laminate sorting poster</li>
               <li>Call <span lang="th">เทศบาล</span> re: collection days</li>
               <li>Find nearest saleng / waste bank</li>
@@ -814,7 +753,7 @@
               <li>Contact saleng for first pickup</li>
               <li>Evening bin checks begin</li>
               <li>First blue bag out on collection day</li>
-              <li>First Bokashi bucket full → bury</li>
+              <li>First Bokashi bucket full → seal, ferment 2 weeks</li>
               <li>Hazardous box: begin filling</li>
               <li>Jar on counter, visible to all</li>
             </ul>
@@ -827,6 +766,7 @@
               <li>Adjust bin sizes if needed</li>
               <li>Count saleng income earned</li>
               <li>First hazardous drop-off visit</li>
+              <li>Start second Bokashi bucket</li>
               <li>Update poster for any confusion</li>
               <li>Celebrate first reward if earned</li>
               <li>Share system with one neighbour</li>
@@ -852,7 +792,7 @@
               <ul class="week-list">
                 <li>Estimate residual bag volume — aim to reduce each month</li>
                 <li>Log saleng / app income in household journal</li>
-                <li>Bokashi compost → garden or potted plants</li>
+                <li>Bury fermented Bokashi (2 weeks after sealing) in soil or a large pot</li>
                 <li>Hazardous drop-off at Big C / HomePro / <span lang="th">อบต</span>.</li>
                 <li>Review reward chart, pay out stars</li>
               </ul>
@@ -885,6 +825,7 @@
             Print, laminate, and attach above each bin. Bilingual — Thai
             household members and helpers can both read them.
           </p>
+          <button class="print-btn" type="button" data-print>Print the labels and bag tags</button>
         </div>
 
         <div class="label-poster">
@@ -900,10 +841,10 @@
                 <span class="lr-en">Green bin · Organic</span>
               </div>
               <div class="lr-yes">
-                ✅ <span lang="th">เศษผัก ผลไม้ เปลือกไข่ กากกาแฟ ใบไม้ เศษหญ้า</span>
+                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">เศษอาหาร ข้าว กับข้าว เปลือกผลไม้ เศษผัก กากกาแฟ เปลือกไข่ กระดูก ใบไม้</span>
               </div>
               <div class="lr-no">
-                ❌ <span lang="th">ห้าม</span>: <span lang="th">อาหารมัน กระดูก เนื้อสัตว์ พลาสติก</span>
+                <span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">น้ำแกง น้ำมัน ถุงพลาสติก</span> (<span lang="th">เทน้ำออกก่อน</span>)
               </div>
             </div>
           </div>
@@ -916,9 +857,9 @@
                 <span class="lr-en">Paper basket · Paper &amp; cardboard</span>
               </div>
               <div class="lr-yes">
-                ✅ <span lang="th">หนังสือพิมพ์ กล่องกระดาษ ลัง กระดาษเขียน กระดาษห่อ</span>
+                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">หนังสือพิมพ์ กล่องกระดาษ ลัง กระดาษเขียน กระดาษห่อ</span>
               </div>
-              <div class="lr-no">❌ <span lang="th">ห้าม</span>: <span lang="th">กระดาษเปียก กระดาษเคลือบ กล่องนม</span></div>
+              <div class="lr-no"><span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">กระดาษเปียก กระดาษเคลือบ กล่องนม</span></div>
             </div>
           </div>
 
@@ -930,10 +871,10 @@
                 <span class="lr-en">Yellow bin · Recyclables</span>
               </div>
               <div class="lr-yes">
-                ✅ <span lang="th">ขวดพลาสติก กระป๋อง ขวดแก้ว กล่องนม ล้างแล้ว ตากแห้ง</span>
+                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">ขวดพลาสติก กระป๋อง ขวดแก้ว กล่องนม ล้างแล้ว ตากแห้ง</span>
               </div>
               <div class="lr-no">
-                ❌ <span lang="th">ห้าม</span>: <span lang="th">โฟม หลอด ถุงขนม บรรจุภัณฑ์หลายชั้น</span>
+                <span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">โฟม หลอด ถุงขนม บรรจุภัณฑ์หลายชั้น</span>
               </div>
             </div>
           </div>
@@ -946,21 +887,21 @@
                 <span class="lr-en">Blue bin · Residual waste</span>
               </div>
               <div class="lr-yes">
-                ✅ <span lang="th">ทิชชู่ ผ้าอ้อม ถุงขนม โฟม ซากเซรามิก ฝุ่น ขี้แมว</span>
+                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">ทิชชู่ ผ้าอ้อม ถุงขนม โฟม ซากเซรามิก ฝุ่น ขี้แมว</span>
               </div>
-              <div class="lr-no">❌ <span lang="th">ห้าม</span>: <span lang="th">ขยะอันตราย ขยะรีไซเคิล</span></div>
+              <div class="lr-no"><span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">ขยะอันตราย ขยะรีไซเคิล</span></div>
             </div>
           </div>
 
-          <div class="label-row-item" style="--accent: #a32d2d">
-            <div class="lr-swatch" style="background: #a32d2d"></div>
+          <div class="label-row-item" style="--accent: #c55a11">
+            <div class="lr-swatch" style="background: #c55a11"></div>
             <div class="lr-body">
               <div class="lr-title">
-                <span lang="th">กล่องแดง</span> — <span lang="th">ขยะอันตราย</span>
-                <span class="lr-en">Red box · Hazardous</span>
+                <span lang="th">กล่องสีส้ม</span> — <span lang="th">ขยะอันตราย</span>
+                <span class="lr-en">Orange box · Hazardous</span>
               </div>
               <div class="lr-yes">
-                ✅ <span lang="th">ถ่านไฟฉาย หลอดไฟ ยาหมดอายุ สีทา สารเคมี น้ำมันพืชใช้แล้ว</span>
+                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">ถ่านไฟฉาย หลอดไฟ กระป๋องสเปรย์ ยาหมดอายุ สีทา สารเคมี</span>
               </div>
               <div class="lr-no">
                 → <span lang="th">นำไปทิ้งที่จุดรับขยะอันตราย</span> (Big C / HomePro / <span lang="th">อบต</span>.)
@@ -1004,8 +945,8 @@
 
     <footer class="footer">
       <span
-        >Household Waste Management System · Adapted from German 4-stream model
-        · Thailand 2025</span
+        >Household Waste Management System · Germany's four streams plus
+        hazardous waste, adapted for Thailand · 2025</span
       >
     </footer>
 

@@ -50,7 +50,7 @@ open Household-Waste-Management-System/index.html
 
 ## Privacy
 
-The onboarding checklist remembers its ticks in the browser's local storage. Nothing else is stored, and the page sends nothing anywhere.
+The onboarding checklist remembers its ticks in the browser's local storage, under the single key `hwms.checklist.v1`. Nothing else is stored, and the page sends nothing anywhere: the fonts are served from the site itself (`fonts/`, SIL Open Font License), and CI fails if the page links to anything outside the site.
 
 ## Development
 
@@ -58,7 +58,7 @@ The onboarding checklist remembers its ticks in the browser's local storage. Not
 
 | Element | Choice |
 | --- | --- |
-| Fonts | Sarabun (Thai + Latin) · IBM Plex Mono (labels) |
+| Fonts | Sarabun (Thai + Latin) · IBM Plex Mono (labels), self-hosted in `fonts/` |
 | Primary | `#3B6D11` green · `#BA7517` amber |
 | Stream colours | Thailand national bin colour standard |
 
@@ -77,6 +77,7 @@ index.html          Content and structure (the page is mostly content)
 style.css           Design system and responsive layout
 app.js              Tab navigation, animations, checklist persistence (a small script)
 assets/preview.png  Screenshot for this README
+fonts/              Self-hosted Sarabun and IBM Plex Mono (woff2), fonts.css, and their OFL licences
 assets/og-image.png Share preview card (1200 × 630) for og:image
 assets/icon.svg     Site icon; favicon-32.png and apple-touch-icon.png are rendered from it
 assets/og/          Card source (card.html) and render.mjs, which re-renders the PNGs
