@@ -1,13 +1,7 @@
 {
   "communities": {
     "0": [
-      "app",
-      "app_observerevealtargets",
-      "app_readchecklist",
-      "app_showpanel",
-      "app_syncyesno",
       "app_updateprogress",
-      "browser_localstorage_checklist_state",
       "external_github_pages",
       "index_html_compliance_checklist_and_rewards",
       "index_html_four_week_implementation_roadmap",
@@ -107,10 +101,20 @@
       "github_workflows_checks_steps_with",
       "github_workflows_checks_with_node_version",
       "github_workflows_checks_with_path"
+    ],
+    "10": [
+      "app",
+      "app_arrowkeys",
+      "app_observerevealtargets",
+      "app_readchecklist",
+      "app_select",
+      "app_show",
+      "app_syncyesno",
+      "browser_localstorage_checklist_state"
     ]
   },
   "cohesion": {
-    "0": 0.1523809523809524,
+    "0": 0.25,
     "1": 0.22727272727272727,
     "2": 0.15384615384615385,
     "3": 0.15384615384615385,
@@ -119,13 +123,14 @@
     "6": 1.0,
     "7": 0.2222222222222222,
     "8": 0.3333333333333333,
-    "9": 0.23636363636363636
+    "9": 0.23636363636363636,
+    "10": 0.32142857142857145
   },
   "gods": [
     {
       "id": "index_html_home_waste_management_page",
       "label": "Home waste management presentation page",
-      "degree": 11
+      "degree": 10
     },
     {
       "id": "github_workflows_checks_jobs_deploy",
@@ -175,17 +180,6 @@
   ],
   "surprises": [
     {
-      "source": "Home waste management presentation page",
-      "target": "showPanel()",
-      "source_files": [
-        "index.html",
-        "app.js"
-      ],
-      "confidence": "EXTRACTED",
-      "relation": "implements",
-      "why": "crosses file types (code ↔ doc); bridges separate communities; peripheral node `showPanel()` unexpectedly reaches hub `Home waste management presentation page`"
-    },
-    {
       "source": "Household compliance checklist, fines, and rewards",
       "target": "updateProgress()",
       "source_files": [
@@ -228,28 +222,39 @@
       "confidence": "INFERRED",
       "relation": "implements",
       "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "Four-week implementation roadmap and maintenance schedule",
+      "target": "Four-week household rollout and maintenance plan",
+      "source_files": [
+        "index.html",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "implements",
+      "why": "inferred connection - not explicitly stated in source"
     }
   ],
   "questions": [
     {
       "type": "bridge_node",
       "question": "Why does `deploy` connect `Jekyll Build Steps` to `steps`, `GitHub Actions Triggers`?",
-      "why": "High betweenness centrality (0.107) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.102) - this node is a cross-community bridge."
     },
     {
       "type": "isolated_nodes",
-      "question": "What connects `Local stylesheet (style.css)`, `Browser localStorage checklist state`, `GitHub Pages live site` to the rest of the system?",
+      "question": "What connects `GitHub Pages live site`, `Local stylesheet (style.css)`, `Self-hosted fonts (fonts/fonts.css)` to the rest of the system?",
       "why": "10 weakly-connected nodes found - possible documentation gaps or missing edges."
     },
     {
       "type": "bridge_node",
       "question": "Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?",
-      "why": "High betweenness centrality (0.079) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.075) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `steps` connect `steps` to `Jekyll Build Steps`?",
-      "why": "High betweenness centrality (0.049) - this node is a cross-community bridge."
+      "question": "Why does `Home waste management presentation page` connect `Home waste management presentation page` to `Household Waste Management System README`, `app.js`?",
+      "why": "High betweenness centrality (0.048) - this node is a cross-community bridge."
     }
   ]
 }

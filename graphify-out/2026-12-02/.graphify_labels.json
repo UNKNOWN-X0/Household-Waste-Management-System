@@ -1,5 +1,4 @@
 {
-  "0": "Household Waste Management System README",
   "1": "Home waste management presentation page",
   "2": "GitHub Actions Triggers",
   "3": "Jekyll Build Steps",
@@ -8,5 +7,6 @@
   "6": "Graphify Index Guidance",
   "7": "render.mjs",
   "8": "Roadmap",
-  "9": "steps"
+  "9": "steps",
+  "10": "app.js"
 }
