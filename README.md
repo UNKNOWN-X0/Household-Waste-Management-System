@@ -64,7 +64,7 @@ The onboarding checklist remembers its ticks in the browser's local storage. Not
 
 ## Tests
 
-No automated tests yet.
+No project suite yet. The workspace BrowserTests smoke suite checks that the page loads, Thai text is marked `lang="th"`, and the share-card tags and icons point at files that load.
 
 ## Project structure
 
@@ -73,7 +73,12 @@ index.html          Content and structure (the page is mostly content)
 style.css           Design system and responsive layout
 app.js              Tab navigation, animations, checklist persistence (a small script)
 assets/preview.png  Screenshot for this README
+assets/og-image.png Share preview card (1200 × 630) for og:image
+assets/icon.svg     Site icon; favicon-32.png and apple-touch-icon.png are rendered from it
+assets/og/          Card source (card.html) and render.mjs, which re-renders the PNGs
 ```
+
+After changing the card or icon, run `node assets/og/render.mjs` (it uses the workspace BrowserTests Playwright install). The `og:url` and `og:image` tags hold absolute GitHub Pages URLs; update them if the site moves.
 
 Keep content, behaviour, and styles separate; add script modules only when the interactive code grows.
 
