@@ -29,6 +29,15 @@
         ],
         "createdAt": "2026-12-02T09:08:27.238Z",
         "reason": "Claude: og:image card source, rendered to a 1200x630 PNG that platforms shrink to a thumbnail; a large title is what keeps it legible"
+      },
+      {
+        "rule": "aphoristic-cadence",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T17:15:33.535Z",
+        "reason": "Claude: the Phase 1 bin tips are the owner's own guide copy (Waste Sorting Guide PDF, 2026-12-02), kept word for word"
       }
     ]
   }
