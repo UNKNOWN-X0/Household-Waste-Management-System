@@ -33,9 +33,9 @@ jobs:
       - name: Local files the page links to exist
         run: |
           missing=0
-          for ref in $(grep -oE '(src|href)="[^"#:]+"' index.html | sed -E 's/^[a-z]+="//; s/"$//' | sort -u); do
+          while read -r ref; do
             [ -e "$ref" ] || { echo "::error file=index.html::missing $ref"; missing=1; }
-          done
+          done < <(grep -oE '(src|href)="[^"#:]+"' index.html | sed -E 's/^[a-z]+="//; s/"$//' | sort -u)
           exit "$missing"
 
   # Publishes the site with GitHub Pages' own workflow deploy (no Jekyll),
