@@ -7,65 +7,6 @@
   },
   "nodes": [
     {
-      "id": "app_observerevealtargets",
-      "label": "observeRevealTargets()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "observe",
-            "receiver_type": "IntersectionObserver",
-            "lang": "typescript",
-            "line": "L110",
-            "file": "app.js"
-          }
-        ]
-      },
-      "norm_label": "observerevealtargets()",
-      "source_file": "app.js",
-      "source_location": "L103"
-    },
-    {
-      "id": "app_readchecklist",
-      "label": "readChecklist()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "file_type": "code",
-      "norm_label": "readchecklist()",
-      "source_file": "app.js",
-      "source_location": "L61"
-    },
-    {
-      "id": "app_showpanel",
-      "label": "showPanel()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "file_type": "code",
-      "norm_label": "showpanel()",
-      "source_file": "app.js",
-      "source_location": "L10"
-    },
-    {
-      "id": "app_syncyesno",
-      "label": "syncYesNo()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "file_type": "code",
-      "norm_label": "syncyesno()",
-      "source_file": "app.js",
-      "source_location": "L151"
-    },
-    {
       "id": "app_updateprogress",
       "label": "updateProgress()",
       "_callable": true,
@@ -75,14 +16,97 @@
       "file_type": "code",
       "norm_label": "updateprogress()",
       "source_file": "app.js",
-      "source_location": "L182"
+      "source_location": "L177"
+    },
+    {
+      "id": "app_arrowkeys",
+      "label": "arrowKeys()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "arrowkeys()",
+      "source_file": "app.js",
+      "source_location": "L54"
+    },
+    {
+      "id": "app_observerevealtargets",
+      "label": "observeRevealTargets()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "observe",
+            "receiver_type": "IntersectionObserver",
+            "lang": "typescript",
+            "line": "L135",
+            "file": "app.js"
+          }
+        ]
+      },
+      "norm_label": "observerevealtargets()",
+      "source_file": "app.js",
+      "source_location": "L128"
+    },
+    {
+      "id": "app_readchecklist",
+      "label": "readChecklist()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "readchecklist()",
+      "source_file": "app.js",
+      "source_location": "L86"
+    },
+    {
+      "id": "app_select",
+      "label": "select()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "select()",
+      "source_file": "app.js",
+      "source_location": "L16"
+    },
+    {
+      "id": "app_show",
+      "label": "show()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "show()",
+      "source_file": "app.js",
+      "source_location": "L25"
+    },
+    {
+      "id": "app_syncyesno",
+      "label": "syncYesNo()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "syncyesno()",
+      "source_file": "app.js",
+      "source_location": "L144"
     },
     {
       "id": "app",
       "label": "app.js",
       "_origin": "ast",
-      "community": 0,
-      "community_name": "Household Waste Management System README",
+      "community": 10,
+      "community_name": "app.js",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -90,7 +114,7 @@
             "callee": "unobserve",
             "receiver_type": "IntersectionObserver",
             "lang": "typescript",
-            "line": "L96",
+            "line": "L121",
             "file": "app.js"
           }
         ]
@@ -510,7 +534,7 @@
       "node_kind": "heading",
       "norm_label": "later",
       "source_file": "ROADMAP.md",
-      "source_location": "L13"
+      "source_location": "L15"
     },
     {
       "id": "roadmap_not_planned",
@@ -522,7 +546,7 @@
       "node_kind": "heading",
       "norm_label": "not planned",
       "source_file": "ROADMAP.md",
-      "source_location": "L17"
+      "source_location": "L19"
     },
     {
       "id": "roadmap_now",
@@ -534,7 +558,7 @@
       "node_kind": "heading",
       "norm_label": "now",
       "source_file": "ROADMAP.md",
-      "source_location": "L9"
+      "source_location": "L11"
     },
     {
       "id": "roadmap_roadmap",
@@ -670,36 +694,6 @@
       "source_location": "L76"
     },
     {
-      "id": "static_stylesheet",
-      "label": "Local stylesheet (style.css)",
-      "_origin": "curated",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "code",
-      "norm_label": "local stylesheet (style.css)",
-      "source_file": "style.css",
-      "source_location": "L1",
-      "source_url": null
-    },
-    {
-      "id": "browser_localstorage_checklist_state",
-      "label": "Browser localStorage checklist state",
-      "_origin": "curated",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "document",
-      "norm_label": "browser localstorage checklist state",
-      "source_file": "app.js",
-      "source_location": "L63",
-      "source_url": null
-    },
-    {
       "id": "external_github_pages",
       "label": "GitHub Pages live site",
       "_origin": "curated",
@@ -712,6 +706,51 @@
       "norm_label": "github pages live site",
       "source_file": "README.md",
       "source_location": "L8",
+      "source_url": null
+    },
+    {
+      "id": "static_stylesheet",
+      "label": "Local stylesheet (style.css)",
+      "_origin": "curated",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "code",
+      "norm_label": "local stylesheet (style.css)",
+      "source_file": "style.css",
+      "source_location": "L1",
+      "source_url": null
+    },
+    {
+      "id": "self_hosted_fonts",
+      "label": "Self-hosted fonts (fonts/fonts.css)",
+      "_origin": "curated",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "document",
+      "norm_label": "self-hosted fonts (fonts/fonts.css)",
+      "source_file": "index.html",
+      "source_location": "L24",
+      "source_url": null
+    },
+    {
+      "id": "browser_localstorage_checklist_state",
+      "label": "Browser localStorage checklist state",
+      "_origin": "curated",
+      "author": null,
+      "captured_at": null,
+      "community": 10,
+      "community_name": "app.js",
+      "contributor": null,
+      "file_type": "document",
+      "norm_label": "browser localstorage checklist state",
+      "source_file": "app.js",
+      "source_location": "L88",
       "source_url": null
     },
     {
@@ -801,21 +840,6 @@
       "file_type": "concept",
       "norm_label": "household sorting penalties and rewards",
       "source_file": "README.md",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "index_html_home_waste_management_page",
-      "label": "Home waste management presentation page",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "document",
-      "norm_label": "home waste management presentation page",
-      "source_file": "index.html",
       "source_location": null,
       "source_url": null
     },
@@ -936,6 +960,21 @@
       "file_type": "concept",
       "norm_label": "adapt german waste streams to thai infrastructure and climate",
       "source_file": "README.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "index_html_home_waste_management_page",
+      "label": "Home waste management presentation page",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "document",
+      "norm_label": "home waste management presentation page",
+      "source_file": "index.html",
       "source_location": null,
       "source_url": null
     },
@@ -1102,21 +1141,6 @@
       "norm_label": "ref_playwright_test",
       "source_file": "",
       "type": "external"
-    },
-    {
-      "id": "self_hosted_fonts",
-      "label": "Self-hosted fonts (fonts/fonts.css)",
-      "_origin": "curated",
-      "author": null,
-      "captured_at": null,
-      "community": 1,
-      "community_name": "GitHub Pages Workflow",
-      "contributor": null,
-      "file_type": "document",
-      "norm_label": "self hosted fonts fonts fonts css",
-      "source_file": "index.html",
-      "source_location": "L24",
-      "source_url": null
     }
   ],
   "links": [
@@ -1223,15 +1247,27 @@
       "weight": 1.0
     },
     {
-      "source": "app",
-      "target": "app_showpanel",
-      "relation": "contains",
+      "source": "app_arrowkeys",
+      "target": "app_show",
+      "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L10",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "app_show",
+      "target": "app_select",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app.js",
+      "source_location": "L30",
       "weight": 1.0
     },
     {
@@ -1243,7 +1279,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L103",
+      "source_location": "L128",
       "weight": 1.0
     },
     {
@@ -1255,7 +1291,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L182",
+      "source_location": "L177",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_show",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app.js",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_arrowkeys",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app.js",
+      "source_location": "L54",
       "weight": 1.0
     },
     {
@@ -1267,7 +1327,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L61",
+      "source_location": "L86",
       "weight": 1.0
     },
     {
@@ -1338,6 +1398,17 @@
       "confidence_score": 1.0,
       "source_file": "AGENTS.md",
       "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_select",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -1793,13 +1864,24 @@
     },
     {
       "source": "roadmap_roadmap",
+      "target": "roadmap_now",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "ROADMAP.md",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "roadmap_roadmap",
       "target": "roadmap_later",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "ROADMAP.md",
-      "source_location": "L13",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -1810,7 +1892,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "ROADMAP.md",
-      "source_location": "L17",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -1825,17 +1907,6 @@
       "weight": 1.0
     },
     {
-      "source": "roadmap_roadmap",
-      "target": "roadmap_now",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "ROADMAP.md",
-      "source_location": "L9",
-      "weight": 1.0
-    },
-    {
       "source": "app",
       "target": "app_syncyesno",
       "relation": "indirect_call",
@@ -1844,7 +1915,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "app.js",
-      "source_location": "L154",
+      "source_location": "L147",
       "weight": 1.0
     },
     {
@@ -1868,7 +1939,7 @@
       "confidence_score": 1.0,
       "context": "loads the client interaction script when the page starts",
       "source_file": "index.html",
-      "source_location": "L995",
+      "source_location": "L1078",
       "weight": 1.0
     },
     {
@@ -1880,7 +1951,19 @@
       "confidence_score": 1.0,
       "context": "loads the local stylesheet",
       "source_file": "index.html",
-      "source_location": "L13",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "index_html_home_waste_management_page",
+      "target": "self_hosted_fonts",
+      "relation": "loads",
+      "_origin": "curated",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "page loads Sarabun and IBM Plex Mono from the site itself",
+      "source_file": "index.html",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -1892,7 +1975,7 @@
       "confidence_score": 1.0,
       "context": "restores and saves onboarding checkbox values in browser localStorage",
       "source_file": "app.js",
-      "source_location": "L61-L65",
+      "source_location": "L88",
       "weight": 1.0
     },
     {
@@ -1904,7 +1987,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L622",
+      "source_location": "L701",
       "weight": 1.0
     },
     {
@@ -1916,7 +1999,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L758",
+      "source_location": "L837",
       "weight": 1.0
     },
     {
@@ -1928,7 +2011,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L504",
+      "source_location": "L583",
       "weight": 1.0
     },
     {
@@ -1978,17 +2061,6 @@
     {
       "source": "index_html_germany_thailand_stream_mapping",
       "target": "readme_thailand_adaptations",
-      "relation": "implements",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "index.html",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "index_html_home_waste_management_page",
-      "target": "app_showpanel",
       "relation": "implements",
       "_origin": "semantic",
       "confidence": "EXTRACTED",
@@ -2238,20 +2310,8 @@
       "source_file": "README.md",
       "source_location": null,
       "weight": 1.0
-    },
-    {
-      "source": "index_html_home_waste_management_page",
-      "target": "self_hosted_fonts",
-      "relation": "loads",
-      "_origin": "curated",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "page loads Sarabun and IBM Plex Mono from the site itself",
-      "source_file": "index.html",
-      "source_location": "L24",
-      "weight": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "53b6b43e7acc52055ec9c8d471fb2d9ec7d99a06"
+  "built_at_commit": "96895a00f82401bb8a6363b81d52c2fd6db6205d"
 }

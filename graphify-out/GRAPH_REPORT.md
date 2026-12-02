@@ -4,12 +4,12 @@
 - cluster-only mode — file stats not available
 
 ## Summary
-- 88 nodes · 96 edges · 10 communities (8 shown, 2 thin omitted)
+- 90 nodes · 99 edges · 11 communities (9 shown, 2 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 4 edges (avg confidence: 0.92)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `53b6b43e`
+- Built from commit: `96895a00`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -24,9 +24,10 @@
 - render.mjs
 - Roadmap
 - steps
+- app.js
 
 ## God Nodes (most connected - your core abstractions)
-1. `Home waste management presentation page` - 11 edges
+1. `Home waste management presentation page` - 10 edges
 2. `deploy` - 8 edges
 3. `Household Waste Management System README` - 7 edges
 4. `steps` - 6 edges
@@ -38,8 +39,6 @@
 10. `with` - 4 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Home waste management presentation page` --implements--> `showPanel()`  [EXTRACTED]
-  index.html → app.js
 - `Household compliance checklist, fines, and rewards` --implements--> `updateProgress()`  [EXTRACTED]
   index.html → app.js
 - `Household Waste Management System README` --references--> `updateProgress()`  [EXTRACTED]
@@ -48,15 +47,17 @@
   index.html → style.css
 - `Household compliance checklist, fines, and rewards` --implements--> `Household sorting penalties and rewards`  [INFERRED]
   index.html → README.md
+- `Four-week implementation roadmap and maintenance schedule` --implements--> `Four-week household rollout and maintenance plan`  [INFERRED]
+  index.html → README.md
 
 ## Import Cycles
 - None detected.
 
-## Communities (10 total, 2 thin omitted)
+## Communities (11 total, 2 thin omitted)
 
 ### Community 0 - "Household Waste Management System README"
-Cohesion: 0.15
-Nodes (11): showPanel(), updateProgress(), Browser localStorage checklist state, GitHub Pages live site, Household compliance checklist, fines, and rewards, Four-week implementation roadmap and maintenance schedule, Printable Thai bin labels and collection-day bag tags, Printable bilingual Thai waste labels and bag tags (+3 more)
+Cohesion: 0.25
+Nodes (9): updateProgress(), GitHub Pages live site, Household compliance checklist, fines, and rewards, Four-week implementation roadmap and maintenance schedule, Printable Thai bin labels and collection-day bag tags, Printable bilingual Thai waste labels and bag tags, Four-week household rollout and maintenance plan, Household sorting penalties and rewards (+1 more)
 
 ### Community 1 - "Home waste management presentation page"
 Cohesion: 0.23
@@ -86,8 +87,12 @@ Nodes (5): Direction, Later, Not planned, Now, Roadmap
 Cohesion: 0.24
 Nodes (11): steps, steps, ACTIONLINT, env, id, name, run, uses (+3 more)
 
+### Community 10 - "app.js"
+Cohesion: 0.32
+Nodes (4): arrowKeys(), select(), show(), Browser localStorage checklist state
+
 ## Knowledge Gaps
-- **10 isolated node(s):** `Local stylesheet (style.css)`, `Browser localStorage checklist state`, `GitHub Pages live site`, `Project AGENTS Standard`, `Workspace Add-on Inventory` (+5 more)
+- **10 isolated node(s):** `GitHub Pages live site`, `Local stylesheet (style.css)`, `Self-hosted fonts (fonts/fonts.css)`, `Browser localStorage checklist state`, `Project AGENTS Standard` (+5 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 47 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -95,10 +100,10 @@ Nodes (11): steps, steps, ACTIONLINT, env, id, name, run, uses (+3 more)
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `deploy` connect `Jekyll Build Steps` to `steps`, `GitHub Actions Triggers`?**
-  _High betweenness centrality (0.107) - this node is a cross-community bridge._
-- **What connects `Local stylesheet (style.css)`, `Browser localStorage checklist state`, `GitHub Pages live site` to the rest of the system?**
+  _High betweenness centrality (0.102) - this node is a cross-community bridge._
+- **What connects `GitHub Pages live site`, `Local stylesheet (style.css)`, `Self-hosted fonts (fonts/fonts.css)` to the rest of the system?**
   _10 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?**
-  _High betweenness centrality (0.079) - this node is a cross-community bridge._
-- **Why does `steps` connect `steps` to `Jekyll Build Steps`?**
-  _High betweenness centrality (0.049) - this node is a cross-community bridge._
+  _High betweenness centrality (0.075) - this node is a cross-community bridge._
+- **Why does `Home waste management presentation page` connect `Home waste management presentation page` to `Household Waste Management System README`, `app.js`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._

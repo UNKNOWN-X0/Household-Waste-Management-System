@@ -3,31 +3,33 @@
     "0": [
       "app",
       "app_observerevealtargets",
+      "app_readchecklist",
       "app_showpanel",
+      "app_syncyesno",
       "app_updateprogress",
       "browser_localstorage_checklist_state",
       "external_github_pages",
-      "external_google_fonts",
       "index_html_compliance_checklist_and_rewards",
       "index_html_four_week_implementation_roadmap",
-      "index_html_home_waste_management_page",
       "index_html_printable_thai_labels",
       "readme_bilingual_sorting_labels",
       "readme_four_week_rollout",
       "readme_household_compliance_and_rewards",
-      "readme_household_waste_management_system",
-      "static_stylesheet"
+      "readme_household_waste_management_system"
     ],
     "1": [
       "index_html_bokashi_composting_guide",
       "index_html_five_color_coded_waste_streams",
       "index_html_germany_thailand_stream_mapping",
+      "index_html_home_waste_management_page",
       "index_html_separate_outbound_waste_routes",
       "readme_bokashi_processing",
       "readme_five_stream_sorting_plan",
       "readme_keep_valuable_streams_out_of_municipal_truck",
       "readme_saleng_recycling_routes",
-      "readme_thailand_adaptations"
+      "readme_thailand_adaptations",
+      "self_hosted_fonts",
+      "static_stylesheet"
     ],
     "2": [
       "github_workflows_checks",
@@ -91,7 +93,6 @@
       "roadmap_later",
       "roadmap_not_planned",
       "roadmap_now",
-      "roadmap_phases",
       "roadmap_roadmap"
     ],
     "9": [
@@ -109,15 +110,15 @@
     ]
   },
   "cohesion": {
-    "0": 0.175,
-    "1": 0.25,
+    "0": 0.1523809523809524,
+    "1": 0.22727272727272727,
     "2": 0.15384615384615385,
     "3": 0.15384615384615385,
     "4": 0.4,
     "5": 1.0,
     "6": 1.0,
     "7": 0.2222222222222222,
-    "8": 0.2857142857142857,
+    "8": 0.3333333333333333,
     "9": 0.23636363636363636
   },
   "gods": [
@@ -137,11 +138,6 @@
       "degree": 7
     },
     {
-      "id": "roadmap_roadmap",
-      "label": "Roadmap",
-      "degree": 6
-    },
-    {
       "id": "github_workflows_checks_checks_steps",
       "label": "steps",
       "degree": 6
@@ -150,6 +146,11 @@
       "id": "github_workflows_checks_deploy_steps",
       "label": "steps",
       "degree": 6
+    },
+    {
+      "id": "roadmap_roadmap",
+      "label": "Roadmap",
+      "degree": 5
     },
     {
       "id": "readme_five_stream_sorting_plan",
@@ -182,7 +183,7 @@
       ],
       "confidence": "EXTRACTED",
       "relation": "implements",
-      "why": "crosses file types (code ↔ doc); peripheral node `showPanel()` unexpectedly reaches hub `Home waste management presentation page`"
+      "why": "crosses file types (code ↔ doc); bridges separate communities; peripheral node `showPanel()` unexpectedly reaches hub `Home waste management presentation page`"
     },
     {
       "source": "Household compliance checklist, fines, and rewards",
@@ -232,8 +233,8 @@
   "questions": [
     {
       "type": "bridge_node",
-      "question": "Why does `deploy` connect `deploy` to `steps`, `checks.yml`?",
-      "why": "High betweenness centrality (0.110) - this node is a cross-community bridge."
+      "question": "Why does `deploy` connect `Jekyll Build Steps` to `steps`, `GitHub Actions Triggers`?",
+      "why": "High betweenness centrality (0.107) - this node is a cross-community bridge."
     },
     {
       "type": "isolated_nodes",
@@ -242,13 +243,13 @@
     },
     {
       "type": "bridge_node",
-      "question": "Why does `jobs` connect `checks.yml` to `deploy`?",
-      "why": "High betweenness centrality (0.081) - this node is a cross-community bridge."
+      "question": "Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?",
+      "why": "High betweenness centrality (0.079) - this node is a cross-community bridge."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `steps` connect `steps` to `deploy`?",
-      "why": "High betweenness centrality (0.050) - this node is a cross-community bridge."
+      "question": "Why does `steps` connect `steps` to `Jekyll Build Steps`?",
+      "why": "High betweenness centrality (0.049) - this node is a cross-community bridge."
     }
   ]
 }

@@ -4,18 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home Waste Management System — Thailand</title>
-    <meta name="description" content="Germany's household waste-sorting model adapted to Thai homes: five streams in Thai bin colours, saleng routes, Bokashi composting, a four-week rollout, and printable Thai labels." />
+    <meta name="description" content="A household waste guide for Thai homes. Phase 1: four bins in the Pollution Control Department colours, printable. Phase 2: Germany's five-stream plan with salengs, Bokashi, and Thai labels." />
     <meta name="theme-color" content="#3b6d11" />
     <!-- share preview card: read by link previews, never loaded by the page; source in assets/og/ -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Home Waste Management System" />
     <meta property="og:title" content="Home Waste Management System — Thailand" />
-    <meta property="og:description" content="Germany's household waste-sorting model adapted to Thai homes: five streams in Thai bin colours, saleng routes, Bokashi composting, and printable Thai labels." />
+    <meta property="og:description" content="Phase 1: four bins in the Pollution Control Department colours, printable in Thai and English. Phase 2: Germany's five-stream plan, adapted to salengs, Bokashi, and the tropical climate." />
     <meta property="og:url" content="https://unknown-x0.github.io/Household-Waste-Management-System/" />
     <meta property="og:image" content="https://unknown-x0.github.io/Household-Waste-Management-System/assets/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="A card reading Home Waste Management for Thai households, with five coloured bins: Organic, Paper, Recyclables, Residual, Hazardous." />
+    <meta property="og:image:alt" content="A card reading แยกก่อนทิ้ง, Sort before you throw, with four coloured bins: Hazardous, Organic, Recyclables, General." />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
@@ -29,31 +29,155 @@
     <nav class="nav" id="nav">
       <div class="nav-inner">
         <span class="nav-logo"><span lang="th">บ้านนี้แยกขยะ</span></span>
-        <div class="nav-tabs" id="navTabs">
-          <button class="nav-tab active" data-panel="overview">Overview</button>
-          <button class="nav-tab" data-panel="streams">5 Streams</button>
-          <button class="nav-tab" data-panel="organic">Organic</button>
-          <button class="nav-tab" data-panel="outbound">Outbound</button>
-          <button class="nav-tab" data-panel="penalty">Rules</button>
-          <button class="nav-tab" data-panel="roadmap">Roadmap</button>
-          <button class="nav-tab" data-panel="labels">Labels</button>
+        <div class="nav-tabs" id="navTabs" role="tablist" aria-label="Phases">
+          <button class="nav-tab" id="tab-bins" role="tab" data-panel="bins" aria-controls="panel-bins" aria-selected="true">
+            <span class="tab-phase">Phase 1</span> 4 Bins
+          </button>
+          <button class="nav-tab" id="tab-plan" role="tab" data-panel="plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">
+            <span class="tab-phase">Phase 2</span> 5 Streams
+          </button>
         </div>
-        <button class="nav-burger" id="navBurger" aria-label="Menu">
-          &#9776;
-        </button>
       </div>
     </nav>
 
     <main class="main">
+      <!-- ══════════════════ 4 BINS (PHASE 1) ══════════════════ -->
+      <section class="panel" id="panel-bins" role="tabpanel" aria-labelledby="tab-bins" tabindex="-1">
+        <div class="section bins-intro">
+          <div class="phase-tag">Phase 1 · in use now</div>
+          <h2 class="section-title bins-title"><span lang="th">แยกก่อนทิ้ง</span> <span class="bins-title-en">Sort before you throw</span></h2>
+          <p class="section-sub">
+            Four bins, sized by how much each one fills. This is the part of the
+            plan that has been tried at home and works within weeks. Phase 2,
+            the full five-stream plan, comes once these four are a habit.
+          </p>
+          <ol class="bins-steps">
+            <li><span lang="th">เท</span><small>Empty</small></li>
+            <li><span lang="th">ล้าง</span><small>Rinse</small></li>
+            <li><span lang="th">แยก</span><small>Sort</small></li>
+          </ol>
+          <button class="print-btn" type="button" data-print>Print this guide</button>
+        </div>
+
+        <div class="bin-grid">
+          <article class="bin-card bin-hazard">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 13l4 8h-8z M16 16v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <div>
+                <div class="bin-size"><span lang="th">ถังเล็ก</span> · Small bin</div>
+                <h3><span lang="th">ขยะอันตราย</span><span class="bin-en">Hazardous waste</span></h3>
+              </div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="bin-list">
+                <li><span lang="th">ถ่านไฟฉาย แบตเตอรี่</span><small>Batteries</small></li>
+                <li><span lang="th">หลอดไฟ หลอดฟลูออเรสเซนต์</span><small>Light bulbs, fluorescent tubes</small></li>
+                <li><span lang="th">กระป๋องสเปรย์</span><small>Spray cans</small></li>
+                <li><span lang="th">ภาชนะสารเคมี สี ทินเนอร์</span><small>Chemical, paint &amp; thinner containers</small></li>
+                <li><span lang="th">ยาหมดอายุ</span><small>Expired medicine</small></li>
+                <li><span lang="th">อุปกรณ์ไฟฟ้าชิ้นเล็ก สายชาร์จ</span><small>Small electronics, chargers</small></li>
+              </ul>
+              <p class="bin-tip"><strong lang="th">ห้ามทุบหลอดไฟ · พันเทปขั้วแบตเตอรี่</strong>Don’t break bulbs. Tape battery terminals.</p>
+            </div>
+          </article>
+          <article class="bin-card bin-organic">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 22c0-5 3-8 8-8 0 5-3 8-8 8zm0 0l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div>
+                <div class="bin-size"><span lang="th">ถังกลาง</span> · Medium bin</div>
+                <h3><span lang="th">ขยะอินทรีย์</span><span class="bin-en">Organic / food waste</span></h3>
+              </div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="bin-list">
+                <li><span lang="th">เศษอาหาร ข้าว กับข้าว</span><small>Food scraps, leftovers</small></li>
+                <li><span lang="th">เปลือกผลไม้ เศษผัก</span><small>Fruit peels, vegetable scraps</small></li>
+                <li><span lang="th">กากกาแฟ ใบชา</span><small>Coffee grounds, tea leaves</small></li>
+                <li><span lang="th">เปลือกไข่ กระดูก</span><small>Eggshells, bones</small></li>
+                <li><span lang="th">ใบไม้ กิ่งไม้เล็ก</span><small>Leaves, small twigs</small></li>
+                <li><span lang="th">พวงมาลัย ดอกไม้ไหว้พระ</span><small>Garlands, offering flowers</small></li>
+              </ul>
+              <p class="bin-tip"><strong lang="th">เทน้ำออกก่อน · ไม่ใส่ถุงพลาสติก</strong>Drain liquids first. No plastic bags or wrappers.</p>
+            </div>
+          </article>
+          <article class="bin-card bin-recycle">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 20a3.5 3.5 0 1 1 6 0M19 20l-1.5-1.5M19 20l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div>
+                <div class="bin-size"><span lang="th">ถังใหญ่ 1</span> · Large bin 1</div>
+                <h3><span lang="th">ขยะรีไซเคิล</span><span class="bin-en">Recyclables</span></h3>
+              </div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="bin-list">
+                <li><span lang="th">ขวดพลาสติก ขวดน้ำ</span><small>Plastic bottles</small></li>
+                <li><span lang="th">ขวดแก้ว</span><small>Glass bottles &amp; jars</small></li>
+                <li><span lang="th">กระป๋องอลูมิเนียม</span><small>Aluminium &amp; metal cans</small></li>
+                <li><span lang="th">กระดาษ กล่องกระดาษ</span><small>Paper, cardboard boxes</small></li>
+                <li><span lang="th">กล่องนม กล่องเครื่องดื่ม</span><small>Milk &amp; drink cartons</small></li>
+                <li><span lang="th">ถุงพลาสติกที่สะอาด</span><small>Clean plastic bags</small></li>
+              </ul>
+              <p class="bin-tip"><strong lang="th">เท · ล้าง · บีบให้แบน</strong>Empty, rinse and flatten. Clean &amp; dry only.</p>
+            </div>
+          </article>
+          <article class="bin-card bin-general">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 15l6 8M19 15l-6 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div>
+                <div class="bin-size"><span lang="th">ถังใหญ่ 2</span> · Large bin 2</div>
+                <h3><span lang="th">ขยะทั่วไป</span><span class="bin-en">General waste</span></h3>
+              </div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="bin-list">
+                <li><span lang="th">ซองขนม ซองบะหมี่กึ่งสำเร็จรูป</span><small>Snack &amp; instant-noodle packets</small></li>
+                <li><span lang="th">กล่องโฟม</span><small>Foam boxes</small></li>
+                <li><span lang="th">ทิชชู่ ผ้าเปียก</span><small>Tissues, wet wipes</small></li>
+                <li><span lang="th">ถุงพลาสติกเปื้อนอาหาร</span><small>Dirty plastic bags</small></li>
+                <li><span lang="th">หลอดดูด ช้อนส้อมพลาสติก</span><small>Straws, plastic cutlery</small></li>
+                <li><span lang="th">แก้วกาแฟกระดาษเคลือบ</span><small>Coated paper cups</small></li>
+              </ul>
+              <p class="bin-tip"><strong lang="th">เปื้อน รีไซเคิลไม่ได้ ไม่แน่ใจ → ถังนี้</strong>Dirty, non-recyclable or unsure? It goes here.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="bins-note">
+          <span lang="th">สีถังตามแนวทางกรมควบคุมมลพิษ: เขียว อินทรีย์ · เหลือง รีไซเคิล · ส้ม อันตราย · น้ำเงิน ทั่วไป</span><br />
+          Bin colours follow Thailand’s Pollution Control Department 4-bin guideline.
+        </p>
+      </section>
+
+
+      <!-- ══════════════════ PHASE 2: FIVE STREAMS ══════════════════ -->
+      <div class="panel" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" tabindex="-1" hidden>
+        <div class="subnav">
+          <div class="phase-tag">Phase 2 · once the four bins are a habit</div>
+          <div class="sub-tabs" id="subTabs" role="tablist" aria-label="Phase 2 sections">
+            <button class="sub-tab" id="subtab-overview" role="tab" data-sub="overview" aria-controls="sub-overview" aria-selected="true">Overview</button>
+            <button class="sub-tab" id="subtab-streams" role="tab" data-sub="streams" aria-controls="sub-streams" aria-selected="false" tabindex="-1">Streams</button>
+            <button class="sub-tab" id="subtab-organic" role="tab" data-sub="organic" aria-controls="sub-organic" aria-selected="false" tabindex="-1">Organic</button>
+            <button class="sub-tab" id="subtab-outbound" role="tab" data-sub="outbound" aria-controls="sub-outbound" aria-selected="false" tabindex="-1">Outbound</button>
+            <button class="sub-tab" id="subtab-rules" role="tab" data-sub="rules" aria-controls="sub-rules" aria-selected="false" tabindex="-1">Rules</button>
+            <button class="sub-tab" id="subtab-roadmap" role="tab" data-sub="roadmap" aria-controls="sub-roadmap" aria-selected="false" tabindex="-1">Roadmap</button>
+            <button class="sub-tab" id="subtab-labels" role="tab" data-sub="labels" aria-controls="sub-labels" aria-selected="false" tabindex="-1">Labels</button>
+          </div>
+        </div>
+
       <!-- ══════════════════ OVERVIEW ══════════════════ -->
-      <section class="panel active" id="panel-overview">
+      <section class="subpanel" id="sub-overview" role="tabpanel" aria-labelledby="subtab-overview" tabindex="-1">
         <div class="hero">
-          <div class="hero-eyebrow">German discipline · Thai pragmatism</div>
+          <div class="hero-eyebrow">Phase 2 · German discipline · Thai pragmatism</div>
           <h1 class="hero-title">Home Waste<br />Management System</h1>
           <p class="hero-sub">
-            A five-stream household waste plan adapted from Germany's Bioabfall
-            / Papier / Wertstoff / Restmüll model — fully mapped to Thailand's
-            colour standards, saleng economy, and tropical climate.
+            The next step after the four bins: a five-stream household plan
+            adapted from Germany's Bioabfall / Papier / Wertstoff / Restmüll
+            model, mapped to Thailand's bin colours, saleng economy, and
+            tropical climate.
           </p>
           <div class="hero-stats">
             <div class="stat">
@@ -116,14 +240,14 @@
               <tr role="row"><td role="cell" data-label="German stream" class="mono">Papier</td><td role="cell" data-label="Thai equivalent"><span lang="th">กระดาษ</span> Paper</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #ba7517"></span>Amber bundle</td><td role="cell" data-label="Destination">Saleng / waste bank</td></tr>
               <tr role="row"><td role="cell" data-label="German stream" class="mono">Wertstoff</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะรีไซเคิล</span> Recyclables</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #ef9f27"></span>Yellow</td><td role="cell" data-label="Destination">Saleng / GEPP app</td></tr>
               <tr role="row"><td role="cell" data-label="German stream" class="mono">Restmüll</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะทั่วไป</span> Residual</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #185fa5"></span>Blue</td><td role="cell" data-label="Destination">Municipal truck only</td></tr>
-              <tr role="row"><td role="cell" data-label="German stream" class="mono">Sondermüll</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะอันตราย</span> Hazardous</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #c55a11"></span>Orange sealed</td><td role="cell" data-label="Destination">Monthly drop-off</td></tr>
+              <tr role="row"><td role="cell" data-label="German stream" class="mono">Sondermüll</td><td role="cell" data-label="Thai equivalent"><span lang="th">ขยะอันตราย</span> Hazardous</td><td role="cell" data-label="Bag colour"><span class="dot" style="background: #b4520e"></span>Orange sealed</td><td role="cell" data-label="Destination">Monthly drop-off</td></tr>
             </tbody>
           </table>
         </div>
       </section>
 
       <!-- ══════════════════ STREAMS ══════════════════ -->
-      <section class="panel" id="panel-streams">
+      <section class="subpanel" id="sub-streams" role="tabpanel" aria-labelledby="subtab-streams" tabindex="-1" hidden>
         <div class="section">
           <h2 class="section-title">The five streams</h2>
           <p class="section-sub">
@@ -283,7 +407,7 @@
                 <div class="stream-name">Hazardous · <span lang="th">ขยะอันตราย</span></div>
                 <div class="stream-german">Sondermüll equivalent</div>
                 <div class="stream-bag">
-                  <span class="dot-sm" style="background: #c55a11"></span>Orange
+                  <span class="dot-sm" style="background: #b4520e"></span>Orange
                   sealed bag / small box
                 </div>
                 <div class="stream-size">
@@ -340,7 +464,7 @@
       </section>
 
       <!-- ══════════════════ ORGANIC ══════════════════ -->
-      <section class="panel" id="panel-organic">
+      <section class="subpanel" id="sub-organic" role="tabpanel" aria-labelledby="subtab-organic" tabindex="-1" hidden>
         <div class="section">
           <h2 class="section-title">Organic waste: the Thai challenge</h2>
           <p class="section-sub">
@@ -440,7 +564,7 @@
       </section>
 
       <!-- ══════════════════ OUTBOUND ══════════════════ -->
-      <section class="panel" id="panel-outbound">
+      <section class="subpanel" id="sub-outbound" role="tabpanel" aria-labelledby="subtab-outbound" tabindex="-1" hidden>
         <div class="section">
           <h2 class="section-title">The mix-back problem — and the fix</h2>
           <p class="section-sub">
@@ -487,7 +611,7 @@
               <span class="badge-neutral">True non-recyclables only</span>
             </div>
             <div class="route-row">
-              <span class="dot" style="background: #c55a11"></span>
+              <span class="dot" style="background: #b4520e"></span>
               <span class="route-stream">Hazardous</span>
               <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Big C / HomePro / <span lang="th">อบต</span>. day</span>
@@ -572,7 +696,7 @@
       </section>
 
       <!-- ══════════════════ PENALTY ══════════════════ -->
-      <section class="panel" id="panel-penalty">
+      <section class="subpanel" id="sub-rules" role="tabpanel" aria-labelledby="subtab-rules" tabindex="-1" hidden>
         <div class="section">
           <h2 class="section-title">Household compliance system</h2>
           <p class="section-sub">
@@ -708,7 +832,7 @@
       </section>
 
       <!-- ══════════════════ ROADMAP ══════════════════ -->
-      <section class="panel" id="panel-roadmap">
+      <section class="subpanel" id="sub-roadmap" role="tabpanel" aria-labelledby="subtab-roadmap" tabindex="-1" hidden>
         <div class="section">
           <h2 class="section-title">4-week implementation roadmap</h2>
           <p class="section-sub">
@@ -818,7 +942,7 @@
       </section>
 
       <!-- ══════════════════ LABELS ══════════════════ -->
-      <section class="panel" id="panel-labels">
+      <section class="subpanel" id="sub-labels" role="tabpanel" aria-labelledby="subtab-labels" tabindex="-1" hidden>
         <div class="section">
           <h2 class="section-title">Printable Thai labels</h2>
           <p class="section-sub">
@@ -893,8 +1017,8 @@
             </div>
           </div>
 
-          <div class="label-row-item" style="--accent: #c55a11">
-            <div class="lr-swatch" style="background: #c55a11"></div>
+          <div class="label-row-item" style="--accent: #b4520e">
+            <div class="lr-swatch" style="background: #b4520e"></div>
             <div class="lr-body">
               <div class="lr-title">
                 <span lang="th">กล่องสีส้ม</span> — <span lang="th">ขยะอันตราย</span>
@@ -941,6 +1065,7 @@
           </div>
         </div>
       </section>
+      </div>
     </main>
 
     <footer class="footer">

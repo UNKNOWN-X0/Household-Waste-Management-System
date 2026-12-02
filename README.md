@@ -3,7 +3,7 @@
 [![Live site](https://img.shields.io/badge/live%20site-GitHub%20Pages-2ea44f?logo=github)](https://unknown-x0.github.io/Household-Waste-Management-System/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-A proposal website adapting **Germany's 4-stream waste model** (Bioabfall · Papier · Wertstoff · Restmüll) to Thai households: their infrastructure, the saleng economy, and the tropical climate. It covers sorting guides, Bokashi composting, local recycling routes, a four-week rollout plan, and printable Thai labels.
+A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is four bins (hazardous, organic, recyclables, general) in the Pollution Control Department colours: the part shown to work at home within weeks. **Phase 2** adapts Germany's waste streams (Bioabfall · Papier · Wertstoff · Restmüll, plus hazardous waste) to Thai infrastructure, the saleng economy, and the tropical climate, with Bokashi composting, recycling routes, a four-week rollout, and printable Thai labels.
 
 **[Open Household Waste Management System →](https://unknown-x0.github.io/Household-Waste-Management-System/)**
 
@@ -11,8 +11,14 @@ A proposal website adapting **Germany's 4-stream waste model** (Bioabfall · Pap
 
 ## Features
 
+The page has two tabs. Every view has its own link: `#bins` for Phase 1, `#overview` … `#labels` for the Phase 2 sections.
+
+**Phase 1 · 4 Bins** (`#bins`, the landing page): each bin's size, what goes in (Thai and English), its tip, and a button that prints only this guide, in colour.
+
+**Phase 2 · 5 Streams**, as sub-tabs:
+
 - **Overview:** a summary and the Germany → Thailand stream mapping table.
-- **5 Streams:** bin specs, yes/no sorting lists, bag colours, and bin sizes.
+- **Streams:** bin specs, yes/no sorting lists, bag colours, and bin sizes.
 - **Organic / Bokashi:** a four-step Bokashi guide, compared with a compost pile and a worm farm.
 - **Outbound Flow:** the anti-mixing strategy and the saleng, GEPP, and WONGPANit routes.
 - **Rules & Penalties:** violation fines, a reward system, and an onboarding checklist.
