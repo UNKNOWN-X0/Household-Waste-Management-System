@@ -15,7 +15,7 @@ LINKS = [
 BOUNDARY_NODES = [
     {'id': 'external_github_pages', 'label': 'GitHub Pages live site', 'norm_label': 'github pages live site', 'source_file': 'README.md', 'source_location': 'L8', 'evidence': 'https://unknown-x0.github.io/Household-Waste-Management-System/', 'file_type': 'document', 'community': 0, 'community_name': 'Page Interaction and Checklist'},
     {'id': 'self_hosted_fonts', 'label': 'Self-hosted fonts (fonts/fonts.css)', 'norm_label': 'self hosted fonts fonts fonts css', 'source_file': 'index.html', 'source_location': 'L24', 'evidence': 'href="fonts/fonts.css"', 'file_type': 'document', 'community': 1, 'community_name': 'GitHub Pages Workflow'},
-    {'id': 'browser_localstorage_checklist_state', 'label': 'Browser localStorage checklist state', 'norm_label': 'browser localstorage checklist state', 'source_file': 'app.js', 'source_location': 'L63', 'evidence': 'localStorage.getItem(STORE)', 'file_type': 'document', 'community': 0, 'community_name': 'Page Interaction and Checklist'},
+    {'id': 'browser_localstorage_checklist_state', 'label': 'Browser localStorage checklist state', 'norm_label': 'browser localstorage checklist state', 'source_file': 'app.js', 'source_location': 'L63', 'evidence': 'JSON.parse(localStorage.getItem(key))', 'file_type': 'document', 'community': 0, 'community_name': 'Page Interaction and Checklist'},
     {'id': 'static_stylesheet', 'label': 'Local stylesheet (style.css)', 'norm_label': 'local stylesheet style.css', 'source_file': 'style.css', 'source_location': 'L1', 'evidence': '/* ─── Reset & Base ─── */', 'file_type': 'code', 'community': 7, 'community_name': 'Site Content and External Resources'},
 ]
 
@@ -100,7 +100,7 @@ for source, target, source_file, source_line, source_text, target_file, target_l
 BOUNDARY_LINKS = [
     ('readme_household_waste_management_system', 'external_github_pages', 'links_to', 'README.md', 'L6', 'README.md', 8, 'https://unknown-x0.github.io/Household-Waste-Management-System/', 'README links to the published GitHub Pages site'),
     ('index_html_home_waste_management_page', 'self_hosted_fonts', 'loads', 'index.html', 'L24', 'index.html', 24, 'href="fonts/fonts.css"', 'page loads Sarabun and IBM Plex Mono from the site itself'),
-    ('app', 'browser_localstorage_checklist_state', 'uses', 'app.js', 'L63', 'app.js', 63, 'localStorage.getItem(STORE)', 'restores and saves onboarding checkbox values under one namespaced localStorage key'),
+    ('app', 'browser_localstorage_checklist_state', 'uses', 'app.js', 'L63', 'app.js', 63, 'JSON.parse(localStorage.getItem(key))', 'restores and saves each checklist under its own namespaced localStorage key'),
     ('index_html_home_waste_management_page', 'app', 'loads', 'index.html', 'L953', 'index.html', 953, '<script src="app.js"></script>', 'loads the client interaction script when the page starts'),
     ('index_html_home_waste_management_page', 'static_stylesheet', 'loads', 'index.html', 'L25', 'index.html', 25, 'href="style.css"', 'loads the local stylesheet'),
 ]

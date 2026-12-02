@@ -75,42 +75,70 @@
     show(location.hash.slice(1), { push: false, scroll: false }),
   );
 
-  // ── Checklist persistence (localStorage) ───────────────────
-  // One namespaced key for this site (all of unknown-x0.github.io shares
-  // one localStorage), keyed by each step's data-key, not its position.
-  const STORE = "hwms.checklist.v1";
-  const checkboxes = document.querySelectorAll(
-    '.check-item input[type="checkbox"]',
-  );
-
-  function readChecklist() {
+  // ── Checklists (localStorage) ──────────────────────────────
+  // Each .checklist[data-store] saves under its own namespaced key (all of
+  // unknown-x0.github.io shares one localStorage), keyed by each step's
+  // data-key rather than its position, and shows its own progress bar.
+  function readStore(key) {
     try {
-      return JSON.parse(localStorage.getItem(STORE)) || {};
+      return JSON.parse(localStorage.getItem(key)) || {};
     } catch {
       return {};
     }
   }
 
-  let saved = readChecklist();
-  // One-time migration from the old position-based keys check_0 … check_5.
-  checkboxes.forEach((cb, i) => {
-    const old = localStorage.getItem("check_" + i);
-    if (old !== null) {
-      if (old === "true") saved[cb.dataset.key] = true;
-      localStorage.removeItem("check_" + i);
-    }
-  });
-  localStorage.setItem(STORE, JSON.stringify(saved));
+  function setUpChecklist(list) {
+    const key = list.dataset.store;
+    const boxes = Array.from(list.querySelectorAll('input[type="checkbox"]'));
+    let saved = readStore(key);
 
-  checkboxes.forEach((cb) => {
-    if (saved[cb.dataset.key]) cb.checked = true;
-    cb.addEventListener("change", () => {
-      saved = readChecklist();
-      if (cb.checked) saved[cb.dataset.key] = true;
-      else delete saved[cb.dataset.key];
-      localStorage.setItem(STORE, JSON.stringify(saved));
+    // One-time migration from the first version's position-based keys.
+    if (key === "hwms.checklist.v1") {
+      boxes.forEach((cb, i) => {
+        const old = localStorage.getItem("check_" + i);
+        if (old !== null) {
+          if (old === "true") saved[cb.dataset.key] = true;
+          localStorage.removeItem("check_" + i);
+        }
+      });
+      localStorage.setItem(key, JSON.stringify(saved));
+    }
+
+    const bar = document.createElement("div");
+    bar.className = "progress-bar-wrap";
+    bar.innerHTML = `
+      <div class="progress-bar-inner">
+        <span class="progress-label" aria-live="polite"></span>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill"></div></div>
+      </div>`;
+    const label = bar.querySelector(".progress-label");
+    const track = bar.querySelector(".progress-track");
+    label.id = key.replace(/\W/g, "-") + "-label";
+    track.setAttribute("aria-labelledby", label.id);
+    list.before(bar);
+
+    function update() {
+      const done = boxes.filter((c) => c.checked).length;
+      const pct = Math.round((done / boxes.length) * 100);
+      bar.querySelector(".progress-fill").style.width = pct + "%";
+      track.setAttribute("aria-valuenow", pct);
+      label.textContent = `${list.dataset.label}: ${done} / ${boxes.length} steps done`;
+    }
+
+    boxes.forEach((cb) => {
+      if (saved[cb.dataset.key]) cb.checked = true;
+      cb.addEventListener("change", () => {
+        saved = readStore(key);
+        if (cb.checked) saved[cb.dataset.key] = true;
+        else delete saved[cb.dataset.key];
+        localStorage.setItem(key, JSON.stringify(saved));
+        update();
+      });
     });
-  });
+    update();
+  }
+
+  document.querySelectorAll(".checklist[data-store]").forEach(setUpChecklist);
 
   // ── Scroll-reveal animation ─────────────────────────────────
   const revealObserver = new IntersectionObserver(
@@ -173,41 +201,105 @@
     });
   });
 
-  // ── Progress tracker for roadmap checklists ─────────────────
-  function updateProgress() {
-    const total = checkboxes.length;
-    const checked = Array.from(checkboxes).filter((c) => c.checked).length;
+  // ── Phase 1: "Where does it go?" finder ─────────────────────
+  // Items from the four-bin guide plus common Thai household items.
+  const BINS = {
+    organic: ["Green · organic", "organic"],
+    sell: ["Yellow · sell bag", "recycle"],
+    drop: ["Yellow · drop-off bag", "recycle"],
+    general: ["Blue · general", "general"],
+    hazard: ["Orange · hazardous", "hazard"],
+    infectious: ["Not these bins · infectious", "infectious"],
+  };
+  // [Thai, English, bin, note]
+  const ITEMS = [
+    ["เศษอาหาร ข้าว กับข้าว", "food scraps, rice, leftovers", "organic", "Drain liquids first."],
+    ["เปลือกผลไม้ เศษผัก", "fruit peels, vegetable scraps", "organic"],
+    ["กากกาแฟ ใบชา", "coffee grounds, tea leaves", "organic"],
+    ["เปลือกไข่", "eggshells", "organic"],
+    ["กระดูก ก้างปลา", "bones, fish bones", "organic"],
+    ["ใบไม้ กิ่งไม้เล็ก", "leaves, small twigs", "organic"],
+    ["พวงมาลัย ดอกไม้ไหว้พระ", "garlands, offering flowers", "organic", "Take off string, plastic and pins first."],
+    ["น้ำแกง น้ำซุป", "soup, curry liquid", "organic", "Pour the liquid off through a strainer; solids go in the green bin."],
+    ["ขวดพลาสติก ขวดน้ำ", "plastic bottles, water bottles, PET", "sell", "Empty and crush."],
+    ["ขวดแก้ว โหลแก้ว", "glass bottles, jars", "sell", "Empty and rinse."],
+    ["กระป๋องอลูมิเนียม กระป๋องเหล็ก", "aluminium cans, tin cans, metal cans", "sell", "The best price: about 62 baht/kg at an aggregator (Nov 2026)."],
+    ["กระดาษ หนังสือพิมพ์ กระดาษเขียน", "paper, newspaper, office paper", "sell", "Keep dry."],
+    ["กล่องกระดาษ ลัง", "cardboard boxes, shipping boxes", "sell", "Flatten."],
+    ["น้ำมันพืชใช้แล้ว", "used cooking oil", "sell", "Cool it, pour into a sealed bottle; buyers pay for it. Never down the sink."],
+    ["กล่องนม กล่องเครื่องดื่ม", "milk cartons, drink cartons, UHT", "drop", "Rinse and flatten."],
+    ["ถุงพลาสติกสะอาด", "clean plastic bags, film", "drop", "Dirty bags go in general."],
+    ["แก้วพลาสติก", "plastic cups", "drop", "Rinse first."],
+    ["กล่องข้าวพลาสติก กล่องเดลิเวอรี่", "plastic food boxes, delivery boxes", "drop", "Rinse first; if it stays greasy, general."],
+    ["ซองขนม ซองบะหมี่กึ่งสำเร็จรูป", "snack packets, instant noodle packets", "general"],
+    ["กล่องโฟม", "foam boxes, styrofoam", "general"],
+    ["ทิชชู่ ผ้าเปียก", "tissues, wet wipes", "general"],
+    ["ถุงพลาสติกเปื้อนอาหาร", "dirty plastic bags", "general"],
+    ["หลอดดูด ช้อนส้อมพลาสติก", "straws, plastic cutlery", "general"],
+    ["แก้วกาแฟกระดาษเคลือบ", "coated paper cups, coffee cups", "general"],
+    ["ซองซอส ซองเครื่องปรุง", "sauce sachets", "general"],
+    ["ตะเกียบ ไม้เสียบ", "chopsticks, skewers", "general"],
+    ["ผ้าอ้อม", "diapers, nappies", "general"],
+    ["ใบเสร็จ", "receipts", "general", "Thermal paper does not recycle."],
+    ["ถ่านไฟฉาย แบตเตอรี่", "batteries", "hazard", "Tape the terminals."],
+    ["หลอดไฟ หลอดฟลูออเรสเซนต์", "light bulbs, fluorescent tubes, LED", "hazard", "Don't break them."],
+    ["กระป๋องสเปรย์", "spray cans, aerosols", "hazard"],
+    ["สี ทินเนอร์ ภาชนะสารเคมี", "paint, thinner, chemical containers, pesticide", "hazard"],
+    ["ยาหมดอายุ", "expired medicine", "hazard"],
+    ["สายชาร์จ โทรศัพท์เก่า อุปกรณ์ไฟฟ้าชิ้นเล็ก", "chargers, old phones, small electronics", "hazard"],
+    ["หน้ากากอนามัย เข็มฉีดยา ผ้าพันแผล", "masks, syringes, wound dressings", "infectious", "Seal in its own bag, label it as infectious waste, and hand it over separately."],
+  ];
 
-    let bar = document.getElementById("progressBar");
-    if (!bar && total > 0) {
-      bar = document.createElement("div");
-      bar.id = "progressBar";
-      bar.className = "progress-bar-wrap";
-      bar.innerHTML = `
-        <div class="progress-bar-inner">
-          <span class="progress-label" id="progressLabel" aria-live="polite"></span>
-          <div class="progress-track" id="progressTrack" role="progressbar" aria-labelledby="progressLabel" aria-valuemin="0" aria-valuemax="100"><div class="progress-fill" id="progressFill"></div></div>
-        </div>
-      `;
-      const penaltyPanel = document.getElementById("sub-rules");
-      const checklistEl = penaltyPanel.querySelector(".checklist");
-      if (checklistEl) checklistEl.before(bar);
-    }
+  const finderInput = document.getElementById("finderInput");
+  const finderResults = document.getElementById("finderResults");
+  // "battery" finds "batteries", "box" finds "boxes": compare singular stems.
+  const stem = (text) =>
+    text
+      .toLowerCase()
+      .split(/[\s,/]+/)
+      .map((w) => w.replace(/ies$/, "y").replace(/(xes|ses|shes|ches)$/, (m) => m.slice(0, -2)).replace(/s$/, ""))
+      .join(" ");
 
-    if (bar) {
-      const pct = Math.round((checked / total) * 100);
-      const fill = document.getElementById("progressFill");
-      const label = document.getElementById("progressLabel");
-      if (fill) fill.style.width = pct + "%";
-      const track = document.getElementById("progressTrack");
-      if (track) track.setAttribute("aria-valuenow", pct);
-      if (label)
-        label.textContent = `Onboarding: ${checked} / ${total} steps done`;
-    }
+  if (finderInput && finderResults) {
+    const render = () => {
+      const q = finderInput.value.trim().toLowerCase();
+      const qs = stem(q);
+      finderResults.replaceChildren();
+      if (!q) return;
+      const hits = ITEMS.filter(
+        ([th, en]) =>
+          th.includes(q) || en.toLowerCase().includes(q) || stem(en).includes(qs),
+      ).slice(0, 8);
+      if (!hits.length) {
+        const li = document.createElement("li");
+        li.className = "finder-none";
+        li.textContent = "Not listed. Unsure? Blue general bin.";
+        finderResults.append(li);
+        return;
+      }
+      hits.forEach(([th, en, bin, note]) => {
+        const li = document.createElement("li");
+        li.className = "finder-hit hit-" + BINS[bin][1];
+        const name = document.createElement("span");
+        name.className = "finder-item";
+        const thai = document.createElement("span");
+        thai.lang = "th";
+        thai.textContent = th;
+        name.append(thai, " · " + en);
+        const where = document.createElement("strong");
+        where.className = "finder-bin";
+        where.textContent = BINS[bin][0];
+        li.append(name, where);
+        if (note) {
+          const small = document.createElement("small");
+          small.textContent = note;
+          li.append(small);
+        }
+        finderResults.append(li);
+      });
+    };
+    finderInput.addEventListener("input", render);
   }
-
-  checkboxes.forEach((cb) => cb.addEventListener("change", updateProgress));
-  updateProgress();
 
   // ── Init ────────────────────────────────────────────────────
   show(location.hash.slice(1), { push: false, scroll: false });

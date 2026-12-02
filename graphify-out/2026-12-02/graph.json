@@ -7,18 +7,6 @@
   },
   "nodes": [
     {
-      "id": "app_updateprogress",
-      "label": "updateProgress()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "file_type": "code",
-      "norm_label": "updateprogress()",
-      "source_file": "app.js",
-      "source_location": "L177"
-    },
-    {
       "id": "app_arrowkeys",
       "label": "arrowKeys()",
       "_callable": true,
@@ -44,26 +32,26 @@
             "callee": "observe",
             "receiver_type": "IntersectionObserver",
             "lang": "typescript",
-            "line": "L135",
+            "line": "L163",
             "file": "app.js"
           }
         ]
       },
       "norm_label": "observerevealtargets()",
       "source_file": "app.js",
-      "source_location": "L128"
+      "source_location": "L156"
     },
     {
-      "id": "app_readchecklist",
-      "label": "readChecklist()",
+      "id": "app_readstore",
+      "label": "readStore()",
       "_callable": true,
       "_origin": "ast",
       "community": 10,
       "community_name": "app.js",
       "file_type": "code",
-      "norm_label": "readchecklist()",
+      "norm_label": "readstore()",
       "source_file": "app.js",
-      "source_location": "L86"
+      "source_location": "L82"
     },
     {
       "id": "app_select",
@@ -76,6 +64,30 @@
       "norm_label": "select()",
       "source_file": "app.js",
       "source_location": "L16"
+    },
+    {
+      "id": "app_setupchecklist",
+      "label": "setUpChecklist()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "setupchecklist()",
+      "source_file": "app.js",
+      "source_location": "L90"
+    },
+    {
+      "id": "app_setupchecklist_update",
+      "label": "update()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "update()",
+      "source_file": "app.js",
+      "source_location": "L120"
     },
     {
       "id": "app_show",
@@ -99,7 +111,7 @@
       "file_type": "code",
       "norm_label": "syncyesno()",
       "source_file": "app.js",
-      "source_location": "L144"
+      "source_location": "L172"
     },
     {
       "id": "app",
@@ -114,7 +126,7 @@
             "callee": "unobserve",
             "receiver_type": "IntersectionObserver",
             "lang": "typescript",
-            "line": "L121",
+            "line": "L149",
             "file": "app.js"
           }
         ]
@@ -275,7 +287,7 @@
       "file_type": "code",
       "norm_label": "cancel-in-progress",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L63"
+      "source_location": "L64"
     },
     {
       "id": "github_workflows_checks_concurrency_group",
@@ -286,7 +298,7 @@
       "file_type": "code",
       "norm_label": "group",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L62"
+      "source_location": "L63"
     },
     {
       "id": "github_workflows_checks_deploy_concurrency",
@@ -297,7 +309,7 @@
       "file_type": "code",
       "norm_label": "concurrency",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L61"
+      "source_location": "L62"
     },
     {
       "id": "github_workflows_checks_deploy_environment",
@@ -308,7 +320,7 @@
       "file_type": "code",
       "norm_label": "environment",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L58"
+      "source_location": "L59"
     },
     {
       "id": "github_workflows_checks_deploy_if",
@@ -319,7 +331,7 @@
       "file_type": "code",
       "norm_label": "if",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L52"
+      "source_location": "L53"
     },
     {
       "id": "github_workflows_checks_deploy_needs",
@@ -330,7 +342,7 @@
       "file_type": "code",
       "norm_label": "needs",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L53"
+      "source_location": "L54"
     },
     {
       "id": "github_workflows_checks_deploy_permissions",
@@ -341,7 +353,7 @@
       "file_type": "code",
       "norm_label": "permissions",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L55"
+      "source_location": "L56"
     },
     {
       "id": "github_workflows_checks_deploy_runs_on",
@@ -352,7 +364,7 @@
       "file_type": "code",
       "norm_label": "runs-on",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L54"
+      "source_location": "L55"
     },
     {
       "id": "github_workflows_checks_environment_name",
@@ -363,7 +375,7 @@
       "file_type": "code",
       "norm_label": "name",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L59"
+      "source_location": "L60"
     },
     {
       "id": "github_workflows_checks_environment_url",
@@ -374,7 +386,7 @@
       "file_type": "code",
       "norm_label": "url",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L60"
+      "source_location": "L61"
     },
     {
       "id": "github_workflows_checks_jobs_deploy",
@@ -385,7 +397,7 @@
       "file_type": "code",
       "norm_label": "deploy",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L51"
+      "source_location": "L52"
     },
     {
       "id": "github_workflows_checks_permissions_id_token",
@@ -396,7 +408,7 @@
       "file_type": "code",
       "norm_label": "id-token",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L57"
+      "source_location": "L58"
     },
     {
       "id": "github_workflows_checks_permissions_pages",
@@ -407,7 +419,7 @@
       "file_type": "code",
       "norm_label": "pages",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L56"
+      "source_location": "L57"
     },
     {
       "id": "agents",
@@ -592,7 +604,7 @@
       "file_type": "code",
       "norm_label": "steps",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L64"
+      "source_location": "L65"
     },
     {
       "id": "github_workflows_checks_env_actionlint",
@@ -625,7 +637,7 @@
       "file_type": "code",
       "norm_label": "id",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L77"
+      "source_location": "L78"
     },
     {
       "id": "github_workflows_checks_steps_name",
@@ -691,22 +703,7 @@
       "file_type": "code",
       "norm_label": "path",
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L76"
-    },
-    {
-      "id": "external_github_pages",
-      "label": "GitHub Pages live site",
-      "_origin": "curated",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "document",
-      "norm_label": "github pages live site",
-      "source_file": "README.md",
-      "source_location": "L8",
-      "source_url": null
+      "source_location": "L77"
     },
     {
       "id": "static_stylesheet",
@@ -721,6 +718,21 @@
       "norm_label": "local stylesheet (style.css)",
       "source_file": "style.css",
       "source_location": "L1",
+      "source_url": null
+    },
+    {
+      "id": "external_github_pages",
+      "label": "GitHub Pages live site",
+      "_origin": "curated",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "document",
+      "norm_label": "github pages live site",
+      "source_file": "README.md",
+      "source_location": "L8",
       "source_url": null
     },
     {
@@ -750,112 +762,7 @@
       "file_type": "document",
       "norm_label": "browser localstorage checklist state",
       "source_file": "app.js",
-      "source_location": "L88",
-      "source_url": null
-    },
-    {
-      "id": "index_html_compliance_checklist_and_rewards",
-      "label": "Household compliance checklist, fines, and rewards",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "concept",
-      "norm_label": "household compliance checklist, fines, and rewards",
-      "source_file": "index.html",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "index_html_four_week_implementation_roadmap",
-      "label": "Four-week implementation roadmap and maintenance schedule",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "concept",
-      "norm_label": "four-week implementation roadmap and maintenance schedule",
-      "source_file": "index.html",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "index_html_printable_thai_labels",
-      "label": "Printable Thai bin labels and collection-day bag tags",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "concept",
-      "norm_label": "printable thai bin labels and collection-day bag tags",
-      "source_file": "index.html",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "readme_bilingual_sorting_labels",
-      "label": "Printable bilingual Thai waste labels and bag tags",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "concept",
-      "norm_label": "printable bilingual thai waste labels and bag tags",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "readme_four_week_rollout",
-      "label": "Four-week household rollout and maintenance plan",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "concept",
-      "norm_label": "four-week household rollout and maintenance plan",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "readme_household_compliance_and_rewards",
-      "label": "Household sorting penalties and rewards",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "concept",
-      "norm_label": "household sorting penalties and rewards",
-      "source_file": "README.md",
-      "source_location": null,
-      "source_url": null
-    },
-    {
-      "id": "readme_household_waste_management_system",
-      "label": "Household Waste Management System README",
-      "_origin": "semantic",
-      "author": null,
-      "captured_at": null,
-      "community": 0,
-      "community_name": "Household Waste Management System README",
-      "contributor": null,
-      "file_type": "document",
-      "norm_label": "household waste management system readme",
-      "source_file": "README.md",
-      "source_location": null,
+      "source_location": "L84",
       "source_url": null
     },
     {
@@ -869,6 +776,21 @@
       "contributor": null,
       "file_type": "concept",
       "norm_label": "bokashi composting guide and comparison with alternatives",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "index_html_compliance_checklist_and_rewards",
+      "label": "Household compliance checklist, fines, and rewards",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "household compliance checklist, fines, and rewards",
       "source_file": "index.html",
       "source_location": null,
       "source_url": null
@@ -889,6 +811,21 @@
       "source_url": null
     },
     {
+      "id": "index_html_four_week_implementation_roadmap",
+      "label": "Four-week implementation roadmap and maintenance schedule",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "four-week implementation roadmap and maintenance schedule",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null
+    },
+    {
       "id": "index_html_germany_thailand_stream_mapping",
       "label": "German-to-Thai waste stream mapping",
       "_origin": "semantic",
@@ -900,6 +837,36 @@
       "file_type": "concept",
       "norm_label": "german-to-thai waste stream mapping",
       "source_file": "index.html",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "index_html_printable_thai_labels",
+      "label": "Printable Thai bin labels and collection-day bag tags",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "printable thai bin labels and collection-day bag tags",
+      "source_file": "index.html",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "readme_bilingual_sorting_labels",
+      "label": "Printable bilingual Thai waste labels and bag tags",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "printable bilingual thai waste labels and bag tags",
+      "source_file": "README.md",
       "source_location": null,
       "source_url": null
     },
@@ -929,6 +896,36 @@
       "contributor": null,
       "file_type": "concept",
       "norm_label": "five-stream household sorting plan",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "readme_four_week_rollout",
+      "label": "Four-week household rollout and maintenance plan",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "four-week household rollout and maintenance plan",
+      "source_file": "README.md",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "readme_household_compliance_and_rewards",
+      "label": "Household sorting penalties and rewards",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "concept",
+      "norm_label": "household sorting penalties and rewards",
       "source_file": "README.md",
       "source_location": null,
       "source_url": null
@@ -975,6 +972,21 @@
       "file_type": "document",
       "norm_label": "home waste management presentation page",
       "source_file": "index.html",
+      "source_location": null,
+      "source_url": null
+    },
+    {
+      "id": "readme_household_waste_management_system",
+      "label": "Household Waste Management System README",
+      "_origin": "semantic",
+      "author": null,
+      "captured_at": null,
+      "community": 1,
+      "community_name": "Home waste management presentation page",
+      "contributor": null,
+      "file_type": "document",
+      "norm_label": "household waste management system readme",
+      "source_file": "README.md",
       "source_location": null,
       "source_url": null
     },
@@ -1187,7 +1199,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L41",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
@@ -1209,13 +1221,13 @@
         {
           "confidence": "EXTRACTED",
           "source_file": ".github/workflows/checks.yml",
-          "source_location": "L36"
+          "source_location": "L37"
         }
       ],
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L42",
+      "source_location": "L43",
       "weight": 1.0
     },
     {
@@ -1227,23 +1239,23 @@
         {
           "confidence": "EXTRACTED",
           "source_file": ".github/workflows/checks.yml",
-          "source_location": "L65"
-        },
-        {
-          "confidence": "EXTRACTED",
-          "source_file": ".github/workflows/checks.yml",
-          "source_location": "L73"
+          "source_location": "L66"
         },
         {
           "confidence": "EXTRACTED",
           "source_file": ".github/workflows/checks.yml",
           "source_location": "L74"
+        },
+        {
+          "confidence": "EXTRACTED",
+          "source_file": ".github/workflows/checks.yml",
+          "source_location": "L75"
         }
       ],
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L78",
+      "source_location": "L79",
       "weight": 1.0
     },
     {
@@ -1256,6 +1268,18 @@
       "context": "call",
       "source_file": "app.js",
       "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "app_setupchecklist",
+      "target": "app_readstore",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app.js",
+      "source_location": "L93",
       "weight": 1.0
     },
     {
@@ -1279,19 +1303,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L128",
-      "weight": 1.0
-    },
-    {
-      "source": "app",
-      "target": "app_updateprogress",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "app.js",
-      "source_location": "L177",
+      "source_location": "L156",
       "weight": 1.0
     },
     {
@@ -1319,15 +1331,15 @@
       "weight": 1.0
     },
     {
-      "source": "app",
-      "target": "app_readchecklist",
+      "source": "app_setupchecklist",
+      "target": "app_setupchecklist_update",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L86",
+      "source_location": "L120",
       "weight": 1.0
     },
     {
@@ -1409,6 +1421,17 @@
       "confidence_score": 1.0,
       "source_file": "app.js",
       "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_readstore",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -1529,7 +1552,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L62",
+      "source_location": "L63",
       "weight": 1.0
     },
     {
@@ -1540,7 +1563,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L63",
+      "source_location": "L64",
       "weight": 1.0
     },
     {
@@ -1551,7 +1574,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L59",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -1562,7 +1585,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L60",
+      "source_location": "L61",
       "weight": 1.0
     },
     {
@@ -1573,7 +1596,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L56",
+      "source_location": "L57",
       "weight": 1.0
     },
     {
@@ -1584,7 +1607,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L57",
+      "source_location": "L58",
       "weight": 1.0
     },
     {
@@ -1595,7 +1618,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L66",
+      "source_location": "L67",
       "weight": 1.0
     },
     {
@@ -1606,7 +1629,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L67",
+      "source_location": "L68",
       "weight": 1.0
     },
     {
@@ -1617,7 +1640,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L75",
+      "source_location": "L76",
       "weight": 1.0
     },
     {
@@ -1628,7 +1651,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L77",
+      "source_location": "L78",
       "weight": 1.0
     },
     {
@@ -1650,7 +1673,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L51",
+      "source_location": "L52",
       "weight": 1.0
     },
     {
@@ -1683,7 +1706,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L52",
+      "source_location": "L53",
       "weight": 1.0
     },
     {
@@ -1694,7 +1717,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L53",
+      "source_location": "L54",
       "weight": 1.0
     },
     {
@@ -1705,7 +1728,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L54",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -1716,7 +1739,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L55",
+      "source_location": "L56",
       "weight": 1.0
     },
     {
@@ -1727,7 +1750,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L58",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -1738,7 +1761,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L61",
+      "source_location": "L62",
       "weight": 1.0
     },
     {
@@ -1749,7 +1772,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L64",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -1848,7 +1871,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".github/workflows/checks.yml",
-      "source_location": "L76",
+      "source_location": "L77",
       "weight": 1.0
     },
     {
@@ -1908,6 +1931,18 @@
     },
     {
       "source": "app",
+      "target": "app_setupchecklist",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "app.js",
+      "source_location": "L141",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
       "target": "app_syncyesno",
       "relation": "indirect_call",
       "_origin": "ast",
@@ -1915,7 +1950,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "app.js",
-      "source_location": "L147",
+      "source_location": "L175",
       "weight": 1.0
     },
     {
@@ -1939,7 +1974,7 @@
       "confidence_score": 1.0,
       "context": "loads the client interaction script when the page starts",
       "source_file": "index.html",
-      "source_location": "L1078",
+      "source_location": "L1235",
       "weight": 1.0
     },
     {
@@ -1975,7 +2010,7 @@
       "confidence_score": 1.0,
       "context": "restores and saves onboarding checkbox values in browser localStorage",
       "source_file": "app.js",
-      "source_location": "L88",
+      "source_location": "L84",
       "weight": 1.0
     },
     {
@@ -1987,7 +2022,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L701",
+      "source_location": "L858",
       "weight": 1.0
     },
     {
@@ -1999,7 +2034,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L837",
+      "source_location": "L994",
       "weight": 1.0
     },
     {
@@ -2011,7 +2046,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L583",
+      "source_location": "L740",
       "weight": 1.0
     },
     {
@@ -2028,17 +2063,6 @@
     {
       "source": "index_html_bokashi_composting_guide",
       "target": "readme_bokashi_processing",
-      "relation": "implements",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "index.html",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "index_html_compliance_checklist_and_rewards",
-      "target": "app_updateprogress",
       "relation": "implements",
       "_origin": "semantic",
       "confidence": "EXTRACTED",
@@ -2247,17 +2271,6 @@
     },
     {
       "source": "readme_household_waste_management_system",
-      "target": "app_updateprogress",
-      "relation": "references",
-      "_origin": "semantic",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "README.md",
-      "source_location": null,
-      "weight": 1.0
-    },
-    {
-      "source": "readme_household_waste_management_system",
       "target": "readme_bilingual_sorting_labels",
       "relation": "references",
       "_origin": "semantic",
@@ -2313,5 +2326,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "96895a00f82401bb8a6363b81d52c2fd6db6205d"
+  "built_at_commit": "d5da8ba59311c5bac2b5067b32edae37d6aa1293"
 }
