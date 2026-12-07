@@ -17,7 +17,7 @@ The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its fiv
 
 - **Item finder:** type an item in Thai or English to find its bin.
 - **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
-- **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (does the truck mix it again, condos); and why four bins work, compared with Germany, Taiwan, Korea, and Japan. A contents bar stays at the top, marks the part you are reading, and jumps to each; phones get a "Top" button.
+- **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (eleven sourced answers to the usual reasons Thai households don't sort, from "the truck mixes it again" to "it isn't worth the money" and condos); and why four bins work, with a chart of recycling rates against how many bins households sort into (Germany, Taiwan, Seoul, Japan). A contents bar stays at the top, marks the part you are reading, and jumps to each; phones get a "Top" button.
 - **Sources and figures:** an appendix listing every changing figure on both phases with where it appears, its source, and when it was checked; unsourced figures in the older Phase 2 tabs are labelled estimates.
 - **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour.
 

@@ -1656,3 +1656,85 @@ body {
 .est-row td {
   background: var(--gray-lt);
 }
+
+/* bar chart (part 5): an HTML table drawn as bars, so it wraps, prints and reads as data */
+.bar-chart {
+  margin: 0 0 2rem;
+  max-width: 820px;
+}
+.bar-chart figcaption {
+  font-size: 15px;
+  margin-bottom: 0.75rem;
+}
+.bar-chart table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.bar-chart th,
+.bar-chart td {
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+  vertical-align: middle;
+  text-align: left;
+}
+.bar-chart th {
+  width: 38%;
+  padding-right: 16px;
+  font-weight: 400;
+}
+.bar-place {
+  font-weight: 600;
+  margin-right: 6px;
+}
+.bar-year {
+  color: var(--muted);
+  font-size: 14px;
+}
+.bar-bins {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+}
+.bar-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.bar-track {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 14px;
+}
+.bar-fill {
+  display: block;
+  flex: none;
+  width: calc(var(--v) * 0.85); /* the value label sits right after the bar's end */
+  height: 100%;
+  background: var(--muted);
+  border-radius: 0 4px 4px 0;
+}
+.bar-value {
+  min-width: 3.5em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 700px) {
+  /* label above its bar, so the bar gets the full width */
+  .bar-chart tr {
+    display: block;
+    padding: 8px 0;
+    border-top: 1px solid var(--border);
+  }
+  .bar-chart th,
+  .bar-chart td {
+    display: block;
+    width: auto;
+    padding: 0;
+    border-top: 0;
+  }
+  .bar-chart td {
+    margin-top: 4px;
+  }
+}

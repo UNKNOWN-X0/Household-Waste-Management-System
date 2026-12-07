@@ -230,6 +230,15 @@ The core component in both phases.
 ### Questions
 Collapsible `details` cards with a 600-weight summary, one per objection, each answer sourced.
 
+### Bar chart
+For a comparison of a few values (part 5's recycling rates).
+- **Build:** an HTML table drawn as bars, inside a `figure` whose caption states the finding in bold. It is its own table view, wraps at any width and prints.
+- **Marks:** one series, one colour (Muted), 14 px bars with a 4 px rounded end, the value in Ink right after the bar's end, tabular numbers. No legend, no gridlines.
+- **Labels:** the row header carries place, year in Muted, and context on a second line.
+- **Phones:** each label sits above its bar so the bar gets the full width.
+- **Honesty:** a note under the chart names differing definitions and the sources, and says what was left out and why.
+- **Colour:** never a bin colour and never Working Green; a chart is content, not a bin or a control.
+
 ### Navigation
 The top nav is a solid, sticky white bar (no blur) with the Thai site name and two phase tabs ("PHASE 1 4 Bins", "PHASE 2 5 Streams"); the selected tab gets a Sprout Tint background and Working Green text.
 
