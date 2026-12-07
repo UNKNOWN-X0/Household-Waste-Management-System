@@ -1,10 +1,7 @@
 # Graph Report - Household-Waste-Management-System  (2026-12-07)
 
 ## Corpus Check
-- 7 files · ~11,076 words
-- Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 24 file(s) not represented in the graph (top: .woff2 19, (none) 3, .css 2)
-- WARNING: 24 of 40 files seen (60%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- cluster-only mode — file stats not available
 
 ## Summary
 - 91 nodes · 99 edges · 10 communities (8 shown, 2 thin omitted)

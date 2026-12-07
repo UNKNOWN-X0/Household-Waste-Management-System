@@ -1974,7 +1974,7 @@
       "confidence_score": 1.0,
       "context": "loads the client interaction script when the page starts",
       "source_file": "index.html",
-      "source_location": "L1254",
+      "source_location": "L1228",
       "weight": 1.0
     },
     {
@@ -2022,7 +2022,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L877",
+      "source_location": "L854",
       "weight": 1.0
     },
     {
@@ -2034,7 +2034,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L1013",
+      "source_location": "L990",
       "weight": 1.0
     },
     {
@@ -2046,7 +2046,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L759",
+      "source_location": "L736",
       "weight": 1.0
     },
     {
