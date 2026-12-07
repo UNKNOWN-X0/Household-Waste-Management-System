@@ -352,7 +352,7 @@ body {
 /* ─── Stream grid ─── */
 .stream-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 14px;
 }
 
@@ -394,10 +394,10 @@ body {
 }
 
 .sw-green {
-  background: #3b6d11;
+  background: var(--bin-organic);
 }
 .swl-green {
-  background: #27500a;
+  background: #1b5e20;
 }
 .sw-amber {
   background: #ba7517;
@@ -406,16 +406,16 @@ body {
   background: #854f0b;
 }
 .sw-yellow {
-  background: #ef9f27;
+  background: var(--bin-recycle);
 }
 .swl-yellow {
-  background: #ba7517;
+  background: #b88a00;
 }
 .sw-blue {
-  background: #185fa5;
+  background: var(--bin-general);
 }
 .swl-blue {
-  background: #0c447c;
+  background: #143f78;
 }
 .sw-red {
   background: #b4520e;
@@ -430,6 +430,16 @@ body {
   color: var(--text);
   text-align: center;
 }
+.stream-where {
+  margin-top: 0.75rem;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.stream-where strong {
+  color: var(--text);
+}
+
 .stream-german {
   font-size: 13px;
   font-family: "IBM Plex Mono", monospace;

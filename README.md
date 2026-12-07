@@ -3,7 +3,7 @@
 [![Live site](https://img.shields.io/badge/live%20site-GitHub%20Pages-2ea44f?logo=github)](https://unknown-x0.github.io/Household-Waste-Management-System/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is four bins (hazardous, organic, recyclables, general) in the Pollution Control Department colours: the part shown to work at home within weeks. **Phase 2** adapts Germany's waste streams (Bioabfall · Papier · Wertstoff · Restmüll, plus hazardous waste) to Thai infrastructure, the saleng economy, and the tropical climate, with Bokashi composting, recycling routes, a four-week rollout, and printable Thai labels.
+A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is four bins (hazardous, organic, recyclables, general) in the Pollution Control Department colours: the part shown to work at home within weeks. **Phase 2** takes those four bins to five Thai streams (food, sell, drop-off, general, hazardous), each with an outlet you can see. It is being reworked from an earlier German-based plan ([#27](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/27)); the Food, Outlets, Household, Roadmap, and Labels tabs still show the older plan.
 
 **[Open Household Waste Management System →](https://unknown-x0.github.io/Household-Waste-Management-System/)**
 
@@ -11,19 +11,19 @@ A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is fo
 
 ## Features
 
-The page has two tabs. Every view has its own link: `#bins` for Phase 1, `#overview` … `#labels` for the Phase 2 sections.
+The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`), `#overview` … `#labels` for the Phase 2 sections.
 
 **Phase 1 · 4 Bins** (`#bins`, the landing page), a working guide built from the owner's four-bin system and the research in `research/reports/German and Thai waste sorting culture.md` (workspace):
 
 - **Item finder:** type an item in Thai or English to find its bin.
 - **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
-- **Living with it:** set-up, emptying rhythm, the Bangkok fee (20 baht for sorting households, not 60), whether the truck mixes it again, condos, a saved starter checklist, and why four bins work, compared with Germany, Taiwan, Korea, and Japan.
+- **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (does the truck mix it again, condos); and why four bins work, compared with Germany, Taiwan, Korea, and Japan. A contents bar jumps to each.
 - **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour.
 
 **Phase 2 · 5 Streams**, as sub-tabs:
 
-- **Overview:** a summary and the Germany → Thailand stream mapping table.
-- **Streams:** bin specs, yes/no sorting lists, bag colours, and bin sizes.
+- **Overview:** what changes from Phase 1, and what the plan takes from Germany and what it leaves.
+- **Streams:** the five streams with what goes in, what does not, bin size and place, and where each one goes.
 - **Organic / Bokashi:** a four-step Bokashi guide, compared with a compost pile and a worm farm.
 - **Outbound Flow:** the anti-mixing strategy and the saleng, GEPP, and WONGPANit routes.
 - **Rules & Penalties:** violation fines, a reward system, and an onboarding checklist.
@@ -49,15 +49,16 @@ open Household-Waste-Management-System/index.html
 
 ### Thailand adaptations
 
-| German original | Thai adaptation |
+| In Germany | In this plan |
 | --- | --- |
-| Brown bin collected by municipality | Bokashi fermentation at home |
-| Yellow bag (Gelber Sack) weekly pickup | Saleng relationship or GEPP / WONGPANit app |
-| Paper (Blauer Sack) municipal stream | Bundle for saleng — sells at 3–8 ฿/kg |
-| Legal mandatory sorting with fines | Household penalty jar — 20 ฿/violation |
-| Sondermüll drop-off centres | Big C / HomePro / อบต. hazardous waste days |
+| Households pay for the residual bin | Shrink the blue bin; Bangkok charges 20 baht a month for sorting households, 60 otherwise |
+| Deposit on bottles and cans | The sell bin: salengs and junk shops pay for cans and PET |
+| Producers pay for packaging collection | A drop-off bin for film and cartons, with honesty that some still ends in general waste |
+| Separate paper and glass bins | One sell bin, split into sacks by material when you sell |
+| Food bin emptied every week or two | Food out every 1–2 days, to the district route, a building bin, or compost |
+| No fines for households | No fines at home either |
 
-> **Golden rule:** Only the blue residual bag ever goes into the municipal truck. All other streams have dedicated separate routes.
+> **Rule of thumb:** only the blue general bag goes to the truck as mixed waste. Every other stream has somewhere to go that you can see.
 
 ## Privacy
 
