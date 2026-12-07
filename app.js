@@ -25,7 +25,7 @@
   function show(route, { push = true, scroll = true } = {}) {
     // A Phase 1 part (#sort, #setup …) opens Phase 1 and scrolls to that part.
     const part = route && !subIds.includes(route) && document.getElementById(route);
-    const inBins = part && part.matches("#panel-bins .p1-part");
+    const inBins = part && part.matches("#panel-bins .part");
     if (inBins) {
       select(topTabs, topTabs.find((t) => t.dataset.panel === "bins"));
       if (push && location.hash.slice(1) !== route) history.pushState(null, "", "#" + route);
@@ -81,7 +81,7 @@
   arrowKeys(subTabs, (t) => t.dataset.sub);
 
   // Contents links route through show() so every browser lands on the part.
-  document.querySelectorAll(".p1-toc a").forEach((a) =>
+  document.querySelectorAll(".rail a").forEach((a) =>
     a.addEventListener("click", (e) => {
       e.preventDefault();
       show(a.getAttribute("href").slice(1));
@@ -173,7 +173,7 @@
   function observeRevealTargets() {
     document
       .querySelectorAll(
-        ".card, .stream-card, .week-card, .maint-card, .reward-card, .app-card, .pen-row, .route-row, .mapping-row, .bstep",
+        ".card, .week-card, .maint-card, .reward-card, .app-card, .pen-row, .route-row, .mapping-row, .bstep",
       )
       .forEach((el) => {
         el.classList.add("reveal");
@@ -184,23 +184,13 @@
   observeRevealTargets();
 
   // ── Stream card yes/no lists: closed on phones, open on wider screens ──
-  const yesNoLists = document.querySelectorAll(".yn-details");
-  const phone = window.matchMedia("(max-width: 600px)");
-  function syncYesNo() {
-    yesNoLists.forEach((d) => (d.open = !phone.matches));
-  }
-  phone.addEventListener("change", syncYesNo);
-  syncYesNo();
-
-  // Printing shows every list and every card, whatever was on screen.
+  // Printing shows every card, whatever was on screen.
   window.addEventListener("beforeprint", () => {
-    yesNoLists.forEach((d) => (d.open = true));
     document
       .querySelectorAll(".reveal")
       .forEach((el) => el.classList.add("revealed"));
   });
   window.addEventListener("afterprint", () => {
-    syncYesNo();
     document.body.classList.remove("print-only");
     document
       .querySelectorAll(".print-target")

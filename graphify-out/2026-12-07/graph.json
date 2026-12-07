@@ -102,16 +102,346 @@
       "source_location": "L25"
     },
     {
-      "id": "app_syncyesno",
-      "label": "syncYesNo()",
-      "_callable": true,
+      "id": "design",
+      "label": "DESIGN.md",
       "_origin": "ast",
-      "community": 10,
-      "community_name": "app.js",
-      "file_type": "code",
-      "norm_label": "syncyesno()",
-      "source_file": "app.js",
-      "source_location": "L189"
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "frontmatter": {
+        "name": "Household Waste Management System",
+        "description": "A Thai-English household sorting guide that reads like a well-made sign taped above the bins.",
+        "colors": {
+          "ink-green": "#3b6d11",
+          "ink-green-deep": "#27500a",
+          "green-tint": "#eaf3de",
+          "bin-hazard": "#b4520e",
+          "bin-organic": "#2e7d32",
+          "bin-recycle": "#f0b400",
+          "bin-general": "#1f5aa6",
+          "not-red": "#8a2a2a",
+          "ink": "#1a1a18",
+          "muted": "#5f5e5a",
+          "faint": "#686761",
+          "paper": "#f9f8f5",
+          "card-white": "#ffffff",
+          "stone": "#f1efe8",
+          "hairline": "rgba(0, 0, 0, 0.1)"
+        },
+        "typography": {
+          "display": {
+            "fontFamily": "Sarabun, -apple-system, BlinkMacSystemFont, sans-serif",
+            "fontSize": "2.5rem",
+            "fontWeight": 600,
+            "lineHeight": 1.15,
+            "letterSpacing": "-0.02em"
+          },
+          "headline": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "1.5rem",
+            "fontWeight": 600,
+            "lineHeight": 1.3
+          },
+          "bin-name": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "26px",
+            "fontWeight": 700,
+            "lineHeight": 1.2
+          },
+          "title": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "1.15rem",
+            "fontWeight": 600
+          },
+          "body": {
+            "fontFamily": "Sarabun, -apple-system, BlinkMacSystemFont, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": 400,
+            "lineHeight": 1.65
+          },
+          "note": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": 400,
+            "lineHeight": 1.6
+          },
+          "label": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": 600
+          },
+          "mono": {
+            "fontFamily": "IBM Plex Mono, monospace",
+            "fontSize": "12px",
+            "fontWeight": 500
+          }
+        },
+        "rounded": {
+          "sm": "6px",
+          "card": "14px",
+          "pill": "999px",
+          "circle": "50%"
+        },
+        "spacing": {
+          "card-pad": "1.25rem",
+          "head-pad": "1.25rem 1.5rem",
+          "part-gap": "3.5rem",
+          "container": "1100px"
+        },
+        "components": {
+          "button-primary": {
+            "backgroundColor": "{colors.ink-green}",
+            "textColor": "{colors.card-white}",
+            "typography": "{typography.label}",
+            "rounded": "{rounded.sm}",
+            "padding": "10px 18px"
+          },
+          "button-primary-hover": {
+            "backgroundColor": "{colors.ink-green-deep}"
+          },
+          "rail-item": {
+            "backgroundColor": "{colors.card-white}",
+            "textColor": "{colors.ink}",
+            "rounded": "{rounded.pill}",
+            "padding": "4px 14px",
+            "height": "40px"
+          },
+          "rail-item-current": {
+            "backgroundColor": "{colors.ink-green}",
+            "textColor": "{colors.card-white}",
+            "rounded": "{rounded.pill}"
+          },
+          "card": {
+            "backgroundColor": "{colors.card-white}",
+            "rounded": "{rounded.card}",
+            "padding": "{spacing.card-pad}"
+          },
+          "bin-card-head": {
+            "textColor": "{colors.card-white}",
+            "typography": "{typography.bin-name}",
+            "padding": "{spacing.head-pad}"
+          },
+          "finder-input": {
+            "backgroundColor": "{colors.paper}",
+            "textColor": "{colors.ink}",
+            "rounded": "{rounded.sm}",
+            "padding": "10px 14px"
+          },
+          "part-number": {
+            "backgroundColor": "{colors.ink-green}",
+            "textColor": "{colors.card-white}",
+            "rounded": "{rounded.circle}"
+          }
+        }
+      },
+      "node_kind": "page",
+      "norm_label": "design.md",
+      "source_file": "DESIGN.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "design_colors",
+      "label": "Colors",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "colors",
+      "source_file": "DESIGN.md",
+      "source_location": "L126"
+    },
+    {
+      "id": "design_design_system_household_waste_management_system",
+      "label": "Design System: Household Waste Management System",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "design system: household waste management system",
+      "source_file": "DESIGN.md",
+      "source_location": "L107"
+    },
+    {
+      "id": "design_do",
+      "label": "Do:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "do:",
+      "source_file": "DESIGN.md",
+      "source_location": "L237"
+    },
+    {
+      "id": "design_do_s_and_don_ts",
+      "label": "Do's and Don'ts",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "do's and don'ts",
+      "source_file": "DESIGN.md",
+      "source_location": "L235"
+    },
+    {
+      "id": "design_don_t",
+      "label": "Don't:",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "don't:",
+      "source_file": "DESIGN.md",
+      "source_location": "L244"
+    },
+    {
+      "id": "design_elevation_depth",
+      "label": "Elevation & Depth",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "elevation & depth",
+      "source_file": "DESIGN.md",
+      "source_location": "L187"
+    },
+    {
+      "id": "design_hierarchy",
+      "label": "Hierarchy",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "hierarchy",
+      "source_file": "DESIGN.md",
+      "source_location": "L165"
+    },
+    {
+      "id": "design_layout",
+      "label": "Layout",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "layout",
+      "source_file": "DESIGN.md",
+      "source_location": "L179"
+    },
+    {
+      "id": "design_named_rules",
+      "label": "Named Rules",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "named rules",
+      "source_file": "DESIGN.md",
+      "source_location": "L151"
+    },
+    {
+      "id": "design_named_rules_174",
+      "label": "Named Rules",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "named rules",
+      "source_file": "DESIGN.md",
+      "source_location": "L174"
+    },
+    {
+      "id": "design_named_rules_191",
+      "label": "Named Rules",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "named rules",
+      "source_file": "DESIGN.md",
+      "source_location": "L191"
+    },
+    {
+      "id": "design_neutral",
+      "label": "Neutral",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "neutral",
+      "source_file": "DESIGN.md",
+      "source_location": "L142"
+    },
+    {
+      "id": "design_overview",
+      "label": "Overview",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "overview",
+      "source_file": "DESIGN.md",
+      "source_location": "L109"
+    },
+    {
+      "id": "design_primary",
+      "label": "Primary",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "primary",
+      "source_file": "DESIGN.md",
+      "source_location": "L130"
+    },
+    {
+      "id": "design_secondary",
+      "label": "Secondary",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "secondary",
+      "source_file": "DESIGN.md",
+      "source_location": "L135"
+    },
+    {
+      "id": "design_shapes",
+      "label": "Shapes",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "shapes",
+      "source_file": "DESIGN.md",
+      "source_location": "L194"
+    },
+    {
+      "id": "design_typography",
+      "label": "Typography",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "typography",
+      "source_file": "DESIGN.md",
+      "source_location": "L158"
     },
     {
       "id": "app",
@@ -134,6 +464,102 @@
       "norm_label": "app.js",
       "source_file": "app.js",
       "source_location": "L1"
+    },
+    {
+      "id": "design_bin_card_signature",
+      "label": "Bin card (signature)",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "bin card (signature)",
+      "source_file": "DESIGN.md",
+      "source_location": "L219"
+    },
+    {
+      "id": "design_buttons",
+      "label": "Buttons",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "buttons",
+      "source_file": "DESIGN.md",
+      "source_location": "L200"
+    },
+    {
+      "id": "design_cards_containers",
+      "label": "Cards / Containers",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "cards / containers",
+      "source_file": "DESIGN.md",
+      "source_location": "L211"
+    },
+    {
+      "id": "design_components",
+      "label": "Components",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "components",
+      "source_file": "DESIGN.md",
+      "source_location": "L198"
+    },
+    {
+      "id": "design_inputs_fields",
+      "label": "Inputs / Fields",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "inputs / fields",
+      "source_file": "DESIGN.md",
+      "source_location": "L225"
+    },
+    {
+      "id": "design_navigation",
+      "label": "Navigation",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "navigation",
+      "source_file": "DESIGN.md",
+      "source_location": "L232"
+    },
+    {
+      "id": "design_questions",
+      "label": "Questions",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "questions",
+      "source_file": "DESIGN.md",
+      "source_location": "L229"
+    },
+    {
+      "id": "design_rail",
+      "label": "Rail",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "rail",
+      "source_file": "DESIGN.md",
+      "source_location": "L205"
     },
     {
       "id": "github_workflows_checks",
@@ -1479,6 +1905,281 @@
       "weight": 1.0
     },
     {
+      "source": "design",
+      "target": "design_design_system_household_waste_management_system",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "design_colors",
+      "target": "design_primary",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "design_colors",
+      "target": "design_secondary",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L135",
+      "weight": 1.0
+    },
+    {
+      "source": "design_colors",
+      "target": "design_neutral",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
+      "source": "design_colors",
+      "target": "design_named_rules",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L151",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_buttons",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_rail",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L205",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_cards_containers",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L211",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_bin_card_signature",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L219",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_inputs_fields",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L225",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_questions",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L229",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_navigation",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L232",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_overview",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L109",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_colors",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L126",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_typography",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L158",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_layout",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L179",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_elevation_depth",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L187",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_shapes",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L194",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_components",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L198",
+      "weight": 1.0
+    },
+    {
+      "source": "design_design_system_household_waste_management_system",
+      "target": "design_do_s_and_don_ts",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L235",
+      "weight": 1.0
+    },
+    {
+      "source": "design_do_s_and_don_ts",
+      "target": "design_do",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L237",
+      "weight": 1.0
+    },
+    {
+      "source": "design_do_s_and_don_ts",
+      "target": "design_don_t",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L244",
+      "weight": 1.0
+    },
+    {
+      "source": "design_elevation_depth",
+      "target": "design_named_rules_191",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L191",
+      "weight": 1.0
+    },
+    {
+      "source": "design_typography",
+      "target": "design_hierarchy",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L165",
+      "weight": 1.0
+    },
+    {
+      "source": "design_typography",
+      "target": "design_named_rules_174",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L174",
+      "weight": 1.0
+    },
+    {
       "source": "github_workflows_checks",
       "target": "github_workflows_checks_name",
       "relation": "contains",
@@ -1942,18 +2643,6 @@
       "weight": 1.0
     },
     {
-      "source": "app",
-      "target": "app_syncyesno",
-      "relation": "indirect_call",
-      "_origin": "ast",
-      "confidence": "INFERRED",
-      "confidence_score": 0.85,
-      "context": "argument",
-      "source_file": "app.js",
-      "source_location": "L192",
-      "weight": 1.0
-    },
-    {
       "source": "readme_household_waste_management_system",
       "target": "external_github_pages",
       "relation": "links_to",
@@ -1974,7 +2663,7 @@
       "confidence_score": 1.0,
       "context": "loads the client interaction script when the page starts",
       "source_file": "index.html",
-      "source_location": "L1228",
+      "source_location": "L1182",
       "weight": 1.0
     },
     {
@@ -2022,7 +2711,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L854",
+      "source_location": "L808",
       "weight": 1.0
     },
     {
@@ -2034,7 +2723,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L990",
+      "source_location": "L944",
       "weight": 1.0
     },
     {
@@ -2046,7 +2735,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L736",
+      "source_location": "L690",
       "weight": 1.0
     },
     {
@@ -2326,5 +3015,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "89edf8c9a00d807ba555d62d11b1c0cd1d2ac543"
+  "built_at_commit": "67bbe8e7e731be8bf0dcf2239759a6c89fa29ac3"
 }
