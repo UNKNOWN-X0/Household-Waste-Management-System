@@ -30,6 +30,7 @@
       select(topTabs, topTabs.find((t) => t.dataset.panel === "bins"));
       if (push && location.hash.slice(1) !== route) history.pushState(null, "", "#" + route);
       requestAnimationFrame(() => part.scrollIntoView({ behavior: motion(), block: "start" }));
+      markPart(route);
       return;
     }
     if (route !== "bins" && !subIds.includes(route)) route = "bins";
@@ -80,13 +81,65 @@
   arrowKeys(topTabs, (t) => (t.dataset.panel === "bins" ? "bins" : lastSub));
   arrowKeys(subTabs, (t) => t.dataset.sub);
 
-  // Contents links route through show() so every browser lands on the part.
-  document.querySelectorAll(".rail a").forEach((a) =>
-    a.addEventListener("click", (e) => {
-      e.preventDefault();
-      show(a.getAttribute("href").slice(1));
-    }),
-  );
+  // Links to a Phase 1 part (the rail, "back to top", Phase 2's link to
+  // #sources) route through show() so every browser lands on the part.
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const id = a.getAttribute("href").slice(1);
+    const target = id && document.getElementById(id);
+    if (id !== "bins" && !(target && target.matches("#panel-bins .part"))) return;
+    e.preventDefault();
+    show(id);
+  });
+
+  // ── Phase 1 rail: mark the part you are reading, keep its pill in view ──
+  const railList = document.querySelector("#panel-bins .rail ol");
+  const railLinks = Array.from(document.querySelectorAll("#panel-bins .rail a"));
+  const railParts = railLinks.map((a) => document.getElementById(a.hash.slice(1)));
+  const railBar = document.querySelector("#panel-bins .subnav");
+  const toTop = document.querySelector(".to-top");
+  const phoneWidth = window.matchMedia("(max-width: 700px)");
+  let currentPart = null;
+
+  function keepInView(scroller, el) {
+    const box = scroller.getBoundingClientRect();
+    const r = el.getBoundingClientRect();
+    if (r.left < box.left || r.right > box.right) {
+      scroller.scrollBy({ left: r.left - box.left - 16, behavior: motion() });
+    }
+  }
+
+  function markPart(id) {
+    if (id === currentPart) return;
+    currentPart = id;
+    railLinks.forEach((a) => {
+      const on = a.hash.slice(1) === id;
+      if (on) {
+        a.setAttribute("aria-current", "true");
+        keepInView(railList, a);
+      } else a.removeAttribute("aria-current");
+    });
+  }
+
+  let spyQueued = false;
+  function spy() {
+    spyQueued = false;
+    if (document.getElementById("panel-bins").hidden) return;
+    const line = 52 + railBar.offsetHeight + 24;
+    let id = null;
+    railParts.forEach((part) => {
+      if (part.getBoundingClientRect().top <= line) id = part.id;
+    });
+    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    if (atEnd) id = railParts[railParts.length - 1].id;
+    markPart(id);
+    toTop.hidden = !(phoneWidth.matches && railParts[1].getBoundingClientRect().top < window.innerHeight);
+  }
+  window.addEventListener("scroll", () => {
+    if (!spyQueued) { spyQueued = true; requestAnimationFrame(spy); }
+  }, { passive: true });
+  window.addEventListener("resize", spy);
 
   window.addEventListener("popstate", () =>
     show(location.hash.slice(1), { push: false, scroll: false }),
@@ -310,4 +363,5 @@
 
   // ── Init ────────────────────────────────────────────────────
   show(location.hash.slice(1), { push: false, scroll: false });
+  spy();
 })();
