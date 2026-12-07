@@ -1,22 +1,24 @@
 {
   "communities": {
     "0": [
-      "design",
-      "design_colors",
+      "design_bin_card_signature",
+      "design_buttons",
+      "design_cards_containers",
+      "design_components",
       "design_design_system_household_waste_management_system",
       "design_do",
       "design_do_s_and_don_ts",
       "design_don_t",
       "design_elevation_depth",
       "design_hierarchy",
+      "design_inputs_fields",
       "design_layout",
-      "design_named_rules",
       "design_named_rules_174",
       "design_named_rules_191",
-      "design_neutral",
+      "design_navigation",
       "design_overview",
-      "design_primary",
-      "design_secondary",
+      "design_questions",
+      "design_rail",
       "design_shapes",
       "design_typography"
     ],
@@ -99,6 +101,7 @@
       "ref_playwright_test"
     ],
     "8": [
+      "design",
       "roadmap",
       "roadmap_direction",
       "roadmap_later",
@@ -122,27 +125,27 @@
     "10": [
       "app",
       "app_arrowkeys",
+      "app_keepinview",
+      "app_markpart",
       "app_observerevealtargets",
       "app_readstore",
       "app_select",
       "app_setupchecklist",
       "app_setupchecklist_update",
       "app_show",
+      "app_spy",
       "browser_localstorage_checklist_state"
     ],
     "11": [
-      "design_bin_card_signature",
-      "design_buttons",
-      "design_cards_containers",
-      "design_components",
-      "design_inputs_fields",
-      "design_navigation",
-      "design_questions",
-      "design_rail"
+      "design_colors",
+      "design_named_rules",
+      "design_neutral",
+      "design_primary",
+      "design_secondary"
     ]
   },
   "cohesion": {
-    "0": 0.1111111111111111,
+    "0": 0.1,
     "1": 0.1368421052631579,
     "2": 0.15384615384615385,
     "3": 0.15384615384615385,
@@ -150,10 +153,10 @@
     "5": 1.0,
     "6": 1.0,
     "7": 0.2222222222222222,
-    "8": 0.3333333333333333,
+    "8": 0.2857142857142857,
     "9": 0.23636363636363636,
-    "10": 0.3055555555555556,
-    "11": 0.25
+    "10": 0.25757575757575757,
+    "11": 0.4
   },
   "gods": [
     {
@@ -268,7 +271,7 @@
     {
       "type": "bridge_node",
       "question": "Why does `deploy` connect `Jekyll Build Steps` to `steps`, `GitHub Actions Triggers`?",
-      "why": "High betweenness centrality (0.061) - this node is a cross-community bridge."
+      "why": "High betweenness centrality (0.058) - this node is a cross-community bridge."
     },
     {
       "type": "isolated_nodes",
@@ -278,12 +281,12 @@
     {
       "type": "low_cohesion",
       "question": "Should `Design System: Household Waste Management System` be split into smaller, more focused modules?",
-      "why": "Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected."
+      "why": "Cohesion score 0.1 - nodes in this community are weakly interconnected."
     },
     {
       "type": "bridge_node",
-      "question": "Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?",
-      "why": "High betweenness centrality (0.045) - this node is a cross-community bridge."
+      "question": "Why does `Design System: Household Waste Management System` connect `Design System: Household Waste Management System` to `Roadmap`, `Colors`?",
+      "why": "High betweenness centrality (0.058) - this node is a cross-community bridge."
     },
     {
       "type": "low_cohesion",
@@ -292,8 +295,8 @@
     },
     {
       "type": "bridge_node",
-      "question": "Why does `Design System: Household Waste Management System` connect `Design System: Household Waste Management System` to `Components`?",
-      "why": "High betweenness centrality (0.039) - this node is a cross-community bridge."
+      "question": "Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?",
+      "why": "High betweenness centrality (0.043) - this node is a cross-community bridge."
     }
   ]
 }

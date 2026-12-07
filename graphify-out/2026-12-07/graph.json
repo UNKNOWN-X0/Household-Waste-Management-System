@@ -138,52 +138,16 @@
       "source_location": "L126"
     },
     {
-      "id": "design_bin_card_signature",
-      "label": "Bin card (signature)",
+      "id": "design_colors",
+      "label": "Colors",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "bin card (signature)",
+      "norm_label": "colors",
       "source_file": "DESIGN.md",
-      "source_location": "L220"
-    },
-    {
-      "id": "design_buttons",
-      "label": "Buttons",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Design System: Household Waste Management System",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "buttons",
-      "source_file": "DESIGN.md",
-      "source_location": "L200"
-    },
-    {
-      "id": "design_cards_containers",
-      "label": "Cards / Containers",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Design System: Household Waste Management System",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "cards / containers",
-      "source_file": "DESIGN.md",
-      "source_location": "L212"
-    },
-    {
-      "id": "design_components",
-      "label": "Components",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Design System: Household Waste Management System",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "components",
-      "source_file": "DESIGN.md",
-      "source_location": "L198"
+      "source_location": "L126"
     },
     {
       "id": "design_design_system_household_waste_management_system",
@@ -207,7 +171,7 @@
       "node_kind": "heading",
       "norm_label": "do:",
       "source_file": "DESIGN.md",
-      "source_location": "L238"
+      "source_location": "L247"
     },
     {
       "id": "design_do_s_and_don_ts",
@@ -219,7 +183,7 @@
       "node_kind": "heading",
       "norm_label": "do's and don'ts",
       "source_file": "DESIGN.md",
-      "source_location": "L236"
+      "source_location": "L245"
     },
     {
       "id": "design_don_t",
@@ -231,7 +195,7 @@
       "node_kind": "heading",
       "norm_label": "don't:",
       "source_file": "DESIGN.md",
-      "source_location": "L245"
+      "source_location": "L254"
     },
     {
       "id": "design_elevation_depth",
@@ -258,18 +222,6 @@
       "source_location": "L165"
     },
     {
-      "id": "design_inputs_fields",
-      "label": "Inputs / Fields",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Design System: Household Waste Management System",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "inputs / fields",
-      "source_file": "DESIGN.md",
-      "source_location": "L226"
-    },
-    {
       "id": "design_layout",
       "label": "Layout",
       "_origin": "ast",
@@ -280,6 +232,18 @@
       "norm_label": "layout",
       "source_file": "DESIGN.md",
       "source_location": "L179"
+    },
+    {
+      "id": "design_named_rules",
+      "label": "Named Rules",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "named rules",
+      "source_file": "DESIGN.md",
+      "source_location": "L151"
     },
     {
       "id": "design_named_rules_174",
@@ -306,16 +270,16 @@
       "source_location": "L191"
     },
     {
-      "id": "design_navigation",
-      "label": "Navigation",
+      "id": "design_neutral",
+      "label": "Neutral",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "navigation",
+      "norm_label": "neutral",
       "source_file": "DESIGN.md",
-      "source_location": "L233"
+      "source_location": "L142"
     },
     {
       "id": "design_overview",
@@ -330,28 +294,28 @@
       "source_location": "L109"
     },
     {
-      "id": "design_questions",
-      "label": "Questions",
+      "id": "design_primary",
+      "label": "Primary",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "questions",
+      "norm_label": "primary",
       "source_file": "DESIGN.md",
-      "source_location": "L230"
+      "source_location": "L130"
     },
     {
-      "id": "design_rail",
-      "label": "Rail",
+      "id": "design_secondary",
+      "label": "Secondary",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "rail",
+      "norm_label": "secondary",
       "source_file": "DESIGN.md",
-      "source_location": "L205"
+      "source_location": "L135"
     },
     {
       "id": "design_shapes",
@@ -400,64 +364,112 @@
       "source_location": "L1"
     },
     {
-      "id": "design_colors",
-      "label": "Colors",
+      "id": "design_bar_chart",
+      "label": "Bar chart",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Colors",
+      "community_name": "Components",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "colors",
+      "norm_label": "bar chart",
       "source_file": "DESIGN.md",
-      "source_location": "L126"
+      "source_location": "L233"
     },
     {
-      "id": "design_named_rules",
-      "label": "Named Rules",
+      "id": "design_bin_card_signature",
+      "label": "Bin card (signature)",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Colors",
+      "community_name": "Components",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "named rules",
+      "norm_label": "bin card (signature)",
       "source_file": "DESIGN.md",
-      "source_location": "L151"
+      "source_location": "L220"
     },
     {
-      "id": "design_neutral",
-      "label": "Neutral",
+      "id": "design_buttons",
+      "label": "Buttons",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Colors",
+      "community_name": "Components",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "neutral",
+      "norm_label": "buttons",
       "source_file": "DESIGN.md",
-      "source_location": "L142"
+      "source_location": "L200"
     },
     {
-      "id": "design_primary",
-      "label": "Primary",
+      "id": "design_cards_containers",
+      "label": "Cards / Containers",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Colors",
+      "community_name": "Components",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "primary",
+      "norm_label": "cards / containers",
       "source_file": "DESIGN.md",
-      "source_location": "L130"
+      "source_location": "L212"
     },
     {
-      "id": "design_secondary",
-      "label": "Secondary",
+      "id": "design_components",
+      "label": "Components",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Colors",
+      "community_name": "Components",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "secondary",
+      "norm_label": "components",
       "source_file": "DESIGN.md",
-      "source_location": "L135"
+      "source_location": "L198"
+    },
+    {
+      "id": "design_inputs_fields",
+      "label": "Inputs / Fields",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "inputs / fields",
+      "source_file": "DESIGN.md",
+      "source_location": "L226"
+    },
+    {
+      "id": "design_navigation",
+      "label": "Navigation",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "navigation",
+      "source_file": "DESIGN.md",
+      "source_location": "L242"
+    },
+    {
+      "id": "design_questions",
+      "label": "Questions",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "questions",
+      "source_file": "DESIGN.md",
+      "source_location": "L230"
+    },
+    {
+      "id": "design_rail",
+      "label": "Rail",
+      "_origin": "ast",
+      "community": 11,
+      "community_name": "Components",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "rail",
+      "source_file": "DESIGN.md",
+      "source_location": "L205"
     },
     {
       "id": "github_workflows_checks",
@@ -1008,7 +1020,7 @@
       "node_kind": "heading",
       "norm_label": "later",
       "source_file": "ROADMAP.md",
-      "source_location": "L25"
+      "source_location": "L21"
     },
     {
       "id": "roadmap_not_planned",
@@ -1020,7 +1032,7 @@
       "node_kind": "heading",
       "norm_label": "not planned",
       "source_file": "ROADMAP.md",
-      "source_location": "L29"
+      "source_location": "L25"
     },
     {
       "id": "roadmap_now",
@@ -2121,13 +2133,24 @@
     },
     {
       "source": "design_components",
-      "target": "design_navigation",
+      "target": "design_bar_chart",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
       "source_location": "L233",
+      "weight": 1.0
+    },
+    {
+      "source": "design_components",
+      "target": "design_navigation",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "DESIGN.md",
+      "source_location": "L242",
       "weight": 1.0
     },
     {
@@ -2215,7 +2238,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L236",
+      "source_location": "L245",
       "weight": 1.0
     },
     {
@@ -2226,7 +2249,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L238",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -2237,7 +2260,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L245",
+      "source_location": "L254",
       "weight": 1.0
     },
     {
@@ -2699,7 +2722,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "ROADMAP.md",
-      "source_location": "L25",
+      "source_location": "L21",
       "weight": 1.0
     },
     {
@@ -2710,7 +2733,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "ROADMAP.md",
-      "source_location": "L29",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -2780,7 +2803,7 @@
       "confidence_score": 1.0,
       "context": "loads the client interaction script when the page starts",
       "source_file": "index.html",
-      "source_location": "L1238",
+      "source_location": "L1316",
       "weight": 1.0
     },
     {
@@ -2828,7 +2851,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L864",
+      "source_location": "L942",
       "weight": 1.0
     },
     {
@@ -2840,7 +2863,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L1000",
+      "source_location": "L1078",
       "weight": 1.0
     },
     {
@@ -2852,7 +2875,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L746",
+      "source_location": "L824",
       "weight": 1.0
     },
     {
@@ -3132,5 +3155,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8cb5fb50f36f1d3814b5a338963962c7af643a19"
+  "built_at_commit": "da758ba01b6c0190f5dabd2e6d35204f18ff9a24"
 }
