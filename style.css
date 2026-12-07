@@ -55,8 +55,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(8px);
+  background: var(--white);
   border-bottom: 1px solid var(--border);
 }
 
@@ -1219,7 +1218,7 @@ body {
   margin-top: 3.5rem;
   padding-top: 2.25rem;
   border-top: 1px solid var(--border);
-  scroll-margin-top: 64px;
+  scroll-margin-top: 128px; /* top nav + rail bar */
 }
 .part-num {
   display: inline-grid;
@@ -1486,7 +1485,7 @@ body {
   margin-bottom: 0.5rem;
 }
 .subpanel > .part:first-child {
-  border-top: 0;
+  border-top: none;
   margin-top: 2rem;
   padding-top: 0;
 }
@@ -1543,9 +1542,22 @@ body {
   vertical-align: 0;
 }
 @media (max-width: 700px) {
+  /* one row that scrolls sideways; the current pill is kept in view */
   .rail ol,
   .sub-tabs {
     gap: 6px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 2px;
+    margin: -2px;
+  }
+  .rail ol::-webkit-scrollbar,
+  .sub-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .rail ol > li {
+    flex-shrink: 0;
   }
   .rail-item {
     min-height: 36px;
@@ -1586,4 +1598,61 @@ body {
 .finder-hint,
 .bins-note {
   max-width: 60ch;
+}
+
+/* Phase 1's rail bar sits under the intro, sticky like Phase 2's */
+#panel-bins > .subnav {
+  margin-top: 1.5rem;
+}
+#panel-bins > .subnav .rail {
+  margin-top: 0;
+}
+
+/* back to top: phones only, once part 2 is in view */
+.to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px 0 12px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--white);
+  font: 600 15px "Sarabun", sans-serif;
+  text-decoration: none;
+}
+.panel a.to-top {
+  color: var(--white);
+}
+.to-top svg {
+  width: 16px;
+  height: 16px;
+}
+.to-top[hidden] {
+  display: none;
+}
+
+/* sources appendix */
+.sources-table td:first-child,
+.sources-table th:first-child {
+  width: 3rem;
+  color: var(--muted);
+}
+.sources-table td {
+  font-size: 14px;
+  vertical-align: top;
+}
+.sources-table td:nth-child(2) {
+  font-weight: 600;
+}
+.sources-table td:last-child {
+  white-space: nowrap;
+  color: var(--muted);
+}
+.est-row td {
+  background: var(--gray-lt);
 }

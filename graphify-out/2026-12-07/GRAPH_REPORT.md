@@ -1,18 +1,18 @@
 # Graph Report - Household-Waste-Management-System  (2026-12-07)
 
 ## Corpus Check
-- 9 files · ~14,694 words
+- 9 files · ~16,623 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 24 file(s) not represented in the graph (top: .woff2 19, (none) 3, .css 2)
 - WARNING: 24 of 42 files seen (57%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 116 nodes · 123 edges · 12 communities (10 shown, 2 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 4 edges (avg confidence: 0.92)
+- 119 nodes · 130 edges · 12 communities (10 shown, 2 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 5 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `67bbe8e7`
+- Built from commit: `8cb5fb50`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -28,7 +28,7 @@
 - Roadmap
 - steps
 - app.js
-- Components
+- Colors
 
 ## God Nodes (most connected - your core abstractions)
 1. `Home waste management presentation page` - 10 edges
@@ -60,8 +60,8 @@
 ## Communities (12 total, 2 thin omitted)
 
 ### Community 0 - "Design System: Household Waste Management System"
-Cohesion: 0.11
-Nodes (17): Colors, Design System: Household Waste Management System, Do:, Do's and Don'ts, Don't:, Elevation & Depth, Hierarchy, Layout (+9 more)
+Cohesion: 0.10
+Nodes (20): Bin card (signature), Buttons, Cards / Containers, Components, Design System: Household Waste Management System, Do:, Do's and Don'ts, Don't: (+12 more)
 
 ### Community 1 - "Home waste management presentation page"
 Cohesion: 0.14
@@ -84,7 +84,7 @@ Cohesion: 0.22
 Nodes (4): assets, { chromium }, here, require
 
 ### Community 8 - "Roadmap"
-Cohesion: 0.33
+Cohesion: 0.29
 Nodes (5): Direction, Later, Not planned, Now, Roadmap
 
 ### Community 9 - "steps"
@@ -92,30 +92,30 @@ Cohesion: 0.24
 Nodes (11): steps, steps, ACTIONLINT, env, id, name, run, uses (+3 more)
 
 ### Community 10 - "app.js"
-Cohesion: 0.31
-Nodes (6): arrowKeys(), readStore(), select(), setUpChecklist(), show(), Browser localStorage checklist state
+Cohesion: 0.26
+Nodes (9): arrowKeys(), keepInView(), markPart(), readStore(), select(), setUpChecklist(), show(), spy() (+1 more)
 
-### Community 11 - "Components"
-Cohesion: 0.25
-Nodes (8): Bin card (signature), Buttons, Cards / Containers, Components, Inputs / Fields, Navigation, Questions, Rail
+### Community 11 - "Colors"
+Cohesion: 0.40
+Nodes (5): Colors, Named Rules, Neutral, Primary, Secondary
 
 ## Knowledge Gaps
 - **10 isolated node(s):** `Local stylesheet (style.css)`, `GitHub Pages live site`, `Self-hosted fonts (fonts/fonts.css)`, `Browser localStorage checklist state`, `Project AGENTS Standard` (+5 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 66 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 64 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `deploy` connect `Jekyll Build Steps` to `steps`, `GitHub Actions Triggers`?**
-  _High betweenness centrality (0.061) - this node is a cross-community bridge._
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **What connects `Local stylesheet (style.css)`, `GitHub Pages live site`, `Self-hosted fonts (fonts/fonts.css)` to the rest of the system?**
   _10 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Design System: Household Waste Management System` be split into smaller, more focused modules?**
-  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
-- **Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?**
-  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+  _Cohesion score 0.1 - nodes in this community are weakly interconnected._
+- **Why does `Design System: Household Waste Management System` connect `Design System: Household Waste Management System` to `Roadmap`, `Colors`?**
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **Should `Home waste management presentation page` be split into smaller, more focused modules?**
   _Cohesion score 0.1368421052631579 - nodes in this community are weakly interconnected._
-- **Why does `Design System: Household Waste Management System` connect `Design System: Household Waste Management System` to `Components`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+- **Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?**
+  _High betweenness centrality (0.043) - this node is a cross-community bridge._

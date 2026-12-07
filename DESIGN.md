@@ -182,7 +182,7 @@ A single centred column (max 1100 px, 1.5 rem side padding). Each phase opens wi
 
 Grids collapse by available width, not by breakpoint lists: bin cards in two columns (one under 700 px), information cards with a 360 px minimum. Tables become one labelled card per row at 700 px and below. Nothing scrolls sideways at 390 px.
 
-The Phase 2 rail is sticky under the 52 px top nav; Phase 1's rail joins it in issue #29, which also marks the current part as you scroll. Print hides the nav, rail, finder, questions and anything marked `no-print`.
+Both rails sit in a sticky bar under the 52 px top nav; in-page targets keep `scroll-margin-top` (128 px) clear of both. On phones a "Top" button appears once part 2 is in view. Print hides the nav, rail, finder, questions and anything marked `no-print`.
 
 ## Elevation & Depth
 
@@ -204,9 +204,10 @@ Gently rounded cards (14 px) for bin cards, information cards, questions, the fi
 
 ### Rail
 The one in-page navigation pattern. Phase 1's contents links and Phase 2's sub-tabs are the same control.
-- **Style:** white pills, Hairline border, 40 px tall (36 px on phones), Sarabun 15 px, wrapping onto a second row rather than hiding items.
+- **Style:** white pills, Hairline border, 40 px tall (36 px on phones), Sarabun 15 px. On desktop the pills wrap; on phones (700 px and below) they stay in one row that scrolls sideways, and the current pill is scrolled into view.
 - **States:** hover turns the border Working Green; the current item (`aria-selected` or `aria-current`) is filled Working Green with white 600 text.
-- **Sequence:** when the targets are ordered parts, each pill leads with the part's number badge.
+- **Sequence:** when the targets are ordered parts, each pill leads with the part's number badge; an appendix (Sources) follows without a number.
+- **Scroll-spy:** for in-page parts, the part under the bar is marked `aria-current` as you scroll; the URL changes only when a pill is clicked.
 
 ### Cards / Containers
 - **Corner Style:** 14 px.
@@ -230,7 +231,7 @@ The core component in both phases.
 Collapsible `details` cards with a 600-weight summary, one per objection, each answer sourced.
 
 ### Navigation
-The top nav is a sticky white bar with the Thai site name and two phase tabs ("PHASE 1 4 Bins", "PHASE 2 5 Streams"); the selected tab gets a Sprout Tint background and Working Green text.
+The top nav is a solid, sticky white bar (no blur) with the Thai site name and two phase tabs ("PHASE 1 4 Bins", "PHASE 2 5 Streams"); the selected tab gets a Sprout Tint background and Working Green text.
 
 ## Do's and Don'ts
 

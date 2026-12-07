@@ -16,7 +16,31 @@
       "file_type": "code",
       "norm_label": "arrowkeys()",
       "source_file": "app.js",
-      "source_location": "L63"
+      "source_location": "L64"
+    },
+    {
+      "id": "app_keepinview",
+      "label": "keepInView()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "keepinview()",
+      "source_file": "app.js",
+      "source_location": "L105"
+    },
+    {
+      "id": "app_markpart",
+      "label": "markPart()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "markpart()",
+      "source_file": "app.js",
+      "source_location": "L113"
     },
     {
       "id": "app_observerevealtargets",
@@ -32,14 +56,14 @@
             "callee": "observe",
             "receiver_type": "IntersectionObserver",
             "lang": "typescript",
-            "line": "L180",
+            "line": "L233",
             "file": "app.js"
           }
         ]
       },
       "norm_label": "observerevealtargets()",
       "source_file": "app.js",
-      "source_location": "L173"
+      "source_location": "L226"
     },
     {
       "id": "app_readstore",
@@ -51,7 +75,7 @@
       "file_type": "code",
       "norm_label": "readstore()",
       "source_file": "app.js",
-      "source_location": "L99"
+      "source_location": "L152"
     },
     {
       "id": "app_select",
@@ -75,7 +99,7 @@
       "file_type": "code",
       "norm_label": "setupchecklist()",
       "source_file": "app.js",
-      "source_location": "L107"
+      "source_location": "L160"
     },
     {
       "id": "app_setupchecklist_update",
@@ -87,7 +111,7 @@
       "file_type": "code",
       "norm_label": "update()",
       "source_file": "app.js",
-      "source_location": "L137"
+      "source_location": "L190"
     },
     {
       "id": "app_show",
@@ -102,154 +126,64 @@
       "source_location": "L25"
     },
     {
-      "id": "design",
-      "label": "DESIGN.md",
+      "id": "app_spy",
+      "label": "spy()",
+      "_callable": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "Design System: Household Waste Management System",
-      "file_type": "document",
-      "frontmatter": {
-        "name": "Household Waste Management System",
-        "description": "A Thai-English household sorting guide that reads like a well-made sign taped above the bins.",
-        "colors": {
-          "ink-green": "#3b6d11",
-          "ink-green-deep": "#27500a",
-          "green-tint": "#eaf3de",
-          "bin-hazard": "#b4520e",
-          "bin-organic": "#2e7d32",
-          "bin-recycle": "#f0b400",
-          "bin-general": "#1f5aa6",
-          "not-red": "#8a2a2a",
-          "ink": "#1a1a18",
-          "muted": "#5f5e5a",
-          "faint": "#686761",
-          "paper": "#f9f8f5",
-          "card-white": "#ffffff",
-          "stone": "#f1efe8",
-          "hairline": "rgba(0, 0, 0, 0.1)"
-        },
-        "typography": {
-          "display": {
-            "fontFamily": "Sarabun, -apple-system, BlinkMacSystemFont, sans-serif",
-            "fontSize": "2.5rem",
-            "fontWeight": 600,
-            "lineHeight": 1.15,
-            "letterSpacing": "-0.02em"
-          },
-          "headline": {
-            "fontFamily": "Sarabun, sans-serif",
-            "fontSize": "1.5rem",
-            "fontWeight": 600,
-            "lineHeight": 1.3
-          },
-          "bin-name": {
-            "fontFamily": "Sarabun, sans-serif",
-            "fontSize": "26px",
-            "fontWeight": 700,
-            "lineHeight": 1.2
-          },
-          "title": {
-            "fontFamily": "Sarabun, sans-serif",
-            "fontSize": "1.15rem",
-            "fontWeight": 600
-          },
-          "body": {
-            "fontFamily": "Sarabun, -apple-system, BlinkMacSystemFont, sans-serif",
-            "fontSize": "16px",
-            "fontWeight": 400,
-            "lineHeight": 1.65
-          },
-          "note": {
-            "fontFamily": "Sarabun, sans-serif",
-            "fontSize": "15px",
-            "fontWeight": 400,
-            "lineHeight": 1.6
-          },
-          "label": {
-            "fontFamily": "Sarabun, sans-serif",
-            "fontSize": "14px",
-            "fontWeight": 600
-          },
-          "mono": {
-            "fontFamily": "IBM Plex Mono, monospace",
-            "fontSize": "12px",
-            "fontWeight": 500
-          }
-        },
-        "rounded": {
-          "sm": "6px",
-          "card": "14px",
-          "pill": "999px",
-          "circle": "50%"
-        },
-        "spacing": {
-          "card-pad": "1.25rem",
-          "head-pad": "1.25rem 1.5rem",
-          "part-gap": "3.5rem",
-          "container": "1100px"
-        },
-        "components": {
-          "button-primary": {
-            "backgroundColor": "{colors.ink-green}",
-            "textColor": "{colors.card-white}",
-            "typography": "{typography.label}",
-            "rounded": "{rounded.sm}",
-            "padding": "10px 18px"
-          },
-          "button-primary-hover": {
-            "backgroundColor": "{colors.ink-green-deep}"
-          },
-          "rail-item": {
-            "backgroundColor": "{colors.card-white}",
-            "textColor": "{colors.ink}",
-            "rounded": "{rounded.pill}",
-            "padding": "4px 14px",
-            "height": "40px"
-          },
-          "rail-item-current": {
-            "backgroundColor": "{colors.ink-green}",
-            "textColor": "{colors.card-white}",
-            "rounded": "{rounded.pill}"
-          },
-          "card": {
-            "backgroundColor": "{colors.card-white}",
-            "rounded": "{rounded.card}",
-            "padding": "{spacing.card-pad}"
-          },
-          "bin-card-head": {
-            "textColor": "{colors.card-white}",
-            "typography": "{typography.bin-name}",
-            "padding": "{spacing.head-pad}"
-          },
-          "finder-input": {
-            "backgroundColor": "{colors.paper}",
-            "textColor": "{colors.ink}",
-            "rounded": "{rounded.sm}",
-            "padding": "10px 14px"
-          },
-          "part-number": {
-            "backgroundColor": "{colors.ink-green}",
-            "textColor": "{colors.card-white}",
-            "rounded": "{rounded.circle}"
-          }
-        }
-      },
-      "node_kind": "page",
-      "norm_label": "design.md",
-      "source_file": "DESIGN.md",
-      "source_location": "L1"
+      "community": 10,
+      "community_name": "app.js",
+      "file_type": "code",
+      "norm_label": "spy()",
+      "source_file": "app.js",
+      "source_location": "L126"
     },
     {
-      "id": "design_colors",
-      "label": "Colors",
+      "id": "design_bin_card_signature",
+      "label": "Bin card (signature)",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "colors",
+      "norm_label": "bin card (signature)",
       "source_file": "DESIGN.md",
-      "source_location": "L126"
+      "source_location": "L220"
+    },
+    {
+      "id": "design_buttons",
+      "label": "Buttons",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "buttons",
+      "source_file": "DESIGN.md",
+      "source_location": "L200"
+    },
+    {
+      "id": "design_cards_containers",
+      "label": "Cards / Containers",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "cards / containers",
+      "source_file": "DESIGN.md",
+      "source_location": "L212"
+    },
+    {
+      "id": "design_components",
+      "label": "Components",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "components",
+      "source_file": "DESIGN.md",
+      "source_location": "L198"
     },
     {
       "id": "design_design_system_household_waste_management_system",
@@ -273,7 +207,7 @@
       "node_kind": "heading",
       "norm_label": "do:",
       "source_file": "DESIGN.md",
-      "source_location": "L237"
+      "source_location": "L238"
     },
     {
       "id": "design_do_s_and_don_ts",
@@ -285,7 +219,7 @@
       "node_kind": "heading",
       "norm_label": "do's and don'ts",
       "source_file": "DESIGN.md",
-      "source_location": "L235"
+      "source_location": "L236"
     },
     {
       "id": "design_don_t",
@@ -297,7 +231,7 @@
       "node_kind": "heading",
       "norm_label": "don't:",
       "source_file": "DESIGN.md",
-      "source_location": "L244"
+      "source_location": "L245"
     },
     {
       "id": "design_elevation_depth",
@@ -324,6 +258,18 @@
       "source_location": "L165"
     },
     {
+      "id": "design_inputs_fields",
+      "label": "Inputs / Fields",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Design System: Household Waste Management System",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "inputs / fields",
+      "source_file": "DESIGN.md",
+      "source_location": "L226"
+    },
+    {
       "id": "design_layout",
       "label": "Layout",
       "_origin": "ast",
@@ -334,18 +280,6 @@
       "norm_label": "layout",
       "source_file": "DESIGN.md",
       "source_location": "L179"
-    },
-    {
-      "id": "design_named_rules",
-      "label": "Named Rules",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "Design System: Household Waste Management System",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "named rules",
-      "source_file": "DESIGN.md",
-      "source_location": "L151"
     },
     {
       "id": "design_named_rules_174",
@@ -372,16 +306,16 @@
       "source_location": "L191"
     },
     {
-      "id": "design_neutral",
-      "label": "Neutral",
+      "id": "design_navigation",
+      "label": "Navigation",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "neutral",
+      "norm_label": "navigation",
       "source_file": "DESIGN.md",
-      "source_location": "L142"
+      "source_location": "L233"
     },
     {
       "id": "design_overview",
@@ -396,28 +330,28 @@
       "source_location": "L109"
     },
     {
-      "id": "design_primary",
-      "label": "Primary",
+      "id": "design_questions",
+      "label": "Questions",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "primary",
+      "norm_label": "questions",
       "source_file": "DESIGN.md",
-      "source_location": "L130"
+      "source_location": "L230"
     },
     {
-      "id": "design_secondary",
-      "label": "Secondary",
+      "id": "design_rail",
+      "label": "Rail",
       "_origin": "ast",
       "community": 0,
       "community_name": "Design System: Household Waste Management System",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "secondary",
+      "norm_label": "rail",
       "source_file": "DESIGN.md",
-      "source_location": "L135"
+      "source_location": "L205"
     },
     {
       "id": "design_shapes",
@@ -456,7 +390,7 @@
             "callee": "unobserve",
             "receiver_type": "IntersectionObserver",
             "lang": "typescript",
-            "line": "L166",
+            "line": "L219",
             "file": "app.js"
           }
         ]
@@ -466,100 +400,64 @@
       "source_location": "L1"
     },
     {
-      "id": "design_bin_card_signature",
-      "label": "Bin card (signature)",
+      "id": "design_colors",
+      "label": "Colors",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Components",
+      "community_name": "Colors",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "bin card (signature)",
+      "norm_label": "colors",
       "source_file": "DESIGN.md",
-      "source_location": "L219"
+      "source_location": "L126"
     },
     {
-      "id": "design_buttons",
-      "label": "Buttons",
+      "id": "design_named_rules",
+      "label": "Named Rules",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Components",
+      "community_name": "Colors",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "buttons",
+      "norm_label": "named rules",
       "source_file": "DESIGN.md",
-      "source_location": "L200"
+      "source_location": "L151"
     },
     {
-      "id": "design_cards_containers",
-      "label": "Cards / Containers",
+      "id": "design_neutral",
+      "label": "Neutral",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Components",
+      "community_name": "Colors",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "cards / containers",
+      "norm_label": "neutral",
       "source_file": "DESIGN.md",
-      "source_location": "L211"
+      "source_location": "L142"
     },
     {
-      "id": "design_components",
-      "label": "Components",
+      "id": "design_primary",
+      "label": "Primary",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Components",
+      "community_name": "Colors",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "components",
+      "norm_label": "primary",
       "source_file": "DESIGN.md",
-      "source_location": "L198"
+      "source_location": "L130"
     },
     {
-      "id": "design_inputs_fields",
-      "label": "Inputs / Fields",
+      "id": "design_secondary",
+      "label": "Secondary",
       "_origin": "ast",
       "community": 11,
-      "community_name": "Components",
+      "community_name": "Colors",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "inputs / fields",
+      "norm_label": "secondary",
       "source_file": "DESIGN.md",
-      "source_location": "L225"
-    },
-    {
-      "id": "design_navigation",
-      "label": "Navigation",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "Components",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "navigation",
-      "source_file": "DESIGN.md",
-      "source_location": "L232"
-    },
-    {
-      "id": "design_questions",
-      "label": "Questions",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "Components",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "questions",
-      "source_file": "DESIGN.md",
-      "source_location": "L229"
-    },
-    {
-      "id": "design_rail",
-      "label": "Rail",
-      "_origin": "ast",
-      "community": 11,
-      "community_name": "Components",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "rail",
-      "source_file": "DESIGN.md",
-      "source_location": "L205"
+      "source_location": "L135"
     },
     {
       "id": "github_workflows_checks",
@@ -939,6 +837,144 @@
       "source_location": "L10"
     },
     {
+      "id": "design",
+      "label": "DESIGN.md",
+      "_origin": "ast",
+      "community": 8,
+      "community_name": "Roadmap",
+      "file_type": "document",
+      "frontmatter": {
+        "name": "Household Waste Management System",
+        "description": "A Thai-English household sorting guide that reads like a well-made sign taped above the bins.",
+        "colors": {
+          "ink-green": "#3b6d11",
+          "ink-green-deep": "#27500a",
+          "green-tint": "#eaf3de",
+          "bin-hazard": "#b4520e",
+          "bin-organic": "#2e7d32",
+          "bin-recycle": "#f0b400",
+          "bin-general": "#1f5aa6",
+          "not-red": "#8a2a2a",
+          "ink": "#1a1a18",
+          "muted": "#5f5e5a",
+          "faint": "#686761",
+          "paper": "#f9f8f5",
+          "card-white": "#ffffff",
+          "stone": "#f1efe8",
+          "hairline": "rgba(0, 0, 0, 0.1)"
+        },
+        "typography": {
+          "display": {
+            "fontFamily": "Sarabun, -apple-system, BlinkMacSystemFont, sans-serif",
+            "fontSize": "2.5rem",
+            "fontWeight": 600,
+            "lineHeight": 1.15,
+            "letterSpacing": "-0.02em"
+          },
+          "headline": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "1.5rem",
+            "fontWeight": 600,
+            "lineHeight": 1.3
+          },
+          "bin-name": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "26px",
+            "fontWeight": 700,
+            "lineHeight": 1.2
+          },
+          "title": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "1.15rem",
+            "fontWeight": 600
+          },
+          "body": {
+            "fontFamily": "Sarabun, -apple-system, BlinkMacSystemFont, sans-serif",
+            "fontSize": "16px",
+            "fontWeight": 400,
+            "lineHeight": 1.65
+          },
+          "note": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "15px",
+            "fontWeight": 400,
+            "lineHeight": 1.6
+          },
+          "label": {
+            "fontFamily": "Sarabun, sans-serif",
+            "fontSize": "14px",
+            "fontWeight": 600
+          },
+          "mono": {
+            "fontFamily": "IBM Plex Mono, monospace",
+            "fontSize": "12px",
+            "fontWeight": 500
+          }
+        },
+        "rounded": {
+          "sm": "6px",
+          "card": "14px",
+          "pill": "999px",
+          "circle": "50%"
+        },
+        "spacing": {
+          "card-pad": "1.25rem",
+          "head-pad": "1.25rem 1.5rem",
+          "part-gap": "3.5rem",
+          "container": "1100px"
+        },
+        "components": {
+          "button-primary": {
+            "backgroundColor": "{colors.ink-green}",
+            "textColor": "{colors.card-white}",
+            "typography": "{typography.label}",
+            "rounded": "{rounded.sm}",
+            "padding": "10px 18px"
+          },
+          "button-primary-hover": {
+            "backgroundColor": "{colors.ink-green-deep}"
+          },
+          "rail-item": {
+            "backgroundColor": "{colors.card-white}",
+            "textColor": "{colors.ink}",
+            "rounded": "{rounded.pill}",
+            "padding": "4px 14px",
+            "height": "40px"
+          },
+          "rail-item-current": {
+            "backgroundColor": "{colors.ink-green}",
+            "textColor": "{colors.card-white}",
+            "rounded": "{rounded.pill}"
+          },
+          "card": {
+            "backgroundColor": "{colors.card-white}",
+            "rounded": "{rounded.card}",
+            "padding": "{spacing.card-pad}"
+          },
+          "bin-card-head": {
+            "textColor": "{colors.card-white}",
+            "typography": "{typography.bin-name}",
+            "padding": "{spacing.head-pad}"
+          },
+          "finder-input": {
+            "backgroundColor": "{colors.paper}",
+            "textColor": "{colors.ink}",
+            "rounded": "{rounded.sm}",
+            "padding": "10px 14px"
+          },
+          "part-number": {
+            "backgroundColor": "{colors.ink-green}",
+            "textColor": "{colors.card-white}",
+            "rounded": "{rounded.circle}"
+          }
+        }
+      },
+      "node_kind": "page",
+      "norm_label": "design.md",
+      "source_file": "DESIGN.md",
+      "source_location": "L1"
+    },
+    {
       "id": "roadmap",
       "label": "ROADMAP.md",
       "_origin": "ast",
@@ -972,7 +1008,7 @@
       "node_kind": "heading",
       "norm_label": "later",
       "source_file": "ROADMAP.md",
-      "source_location": "L15"
+      "source_location": "L25"
     },
     {
       "id": "roadmap_not_planned",
@@ -984,7 +1020,7 @@
       "node_kind": "heading",
       "norm_label": "not planned",
       "source_file": "ROADMAP.md",
-      "source_location": "L19"
+      "source_location": "L29"
     },
     {
       "id": "roadmap_now",
@@ -1188,7 +1224,7 @@
       "file_type": "document",
       "norm_label": "browser localstorage checklist state",
       "source_file": "app.js",
-      "source_location": "L101",
+      "source_location": "L154",
       "source_url": null
     },
     {
@@ -1693,7 +1729,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L75",
+      "source_location": "L76",
+      "weight": 1.0
+    },
+    {
+      "source": "app_markpart",
+      "target": "app_keepinview",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app.js",
+      "source_location": "L120",
       "weight": 1.0
     },
     {
@@ -1705,7 +1753,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L110",
+      "source_location": "L163",
       "weight": 1.0
     },
     {
@@ -1721,6 +1769,30 @@
       "weight": 1.0
     },
     {
+      "source": "app_show",
+      "target": "app_markpart",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app.js",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "app_spy",
+      "target": "app_markpart",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "app.js",
+      "source_location": "L136",
+      "weight": 1.0
+    },
+    {
       "source": "app",
       "target": "app_observerevealtargets",
       "relation": "contains",
@@ -1729,7 +1801,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L173",
+      "source_location": "L226",
       "weight": 1.0
     },
     {
@@ -1753,7 +1825,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L63",
+      "source_location": "L64",
       "weight": 1.0
     },
     {
@@ -1765,7 +1837,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "app.js",
-      "source_location": "L137",
+      "source_location": "L190",
       "weight": 1.0
     },
     {
@@ -1840,13 +1912,24 @@
     },
     {
       "source": "app",
-      "target": "app_select",
+      "target": "app_keepinview",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.js",
-      "source_location": "L16",
+      "source_location": "L105",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_markpart",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "L113",
       "weight": 1.0
     },
     {
@@ -1857,7 +1940,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app.js",
-      "source_location": "L99",
+      "source_location": "L152",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_select",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app.js",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -1989,7 +2083,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L211",
+      "source_location": "L212",
       "weight": 1.0
     },
     {
@@ -2000,7 +2094,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L219",
+      "source_location": "L220",
       "weight": 1.0
     },
     {
@@ -2011,7 +2105,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L225",
+      "source_location": "L226",
       "weight": 1.0
     },
     {
@@ -2022,7 +2116,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L229",
+      "source_location": "L230",
       "weight": 1.0
     },
     {
@@ -2033,7 +2127,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L232",
+      "source_location": "L233",
       "weight": 1.0
     },
     {
@@ -2121,7 +2215,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L235",
+      "source_location": "L236",
       "weight": 1.0
     },
     {
@@ -2132,7 +2226,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L237",
+      "source_location": "L238",
       "weight": 1.0
     },
     {
@@ -2143,7 +2237,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DESIGN.md",
-      "source_location": "L244",
+      "source_location": "L245",
       "weight": 1.0
     },
     {
@@ -2605,7 +2699,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "ROADMAP.md",
-      "source_location": "L15",
+      "source_location": "L25",
       "weight": 1.0
     },
     {
@@ -2616,7 +2710,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "ROADMAP.md",
-      "source_location": "L19",
+      "source_location": "L29",
       "weight": 1.0
     },
     {
@@ -2631,6 +2725,29 @@
       "weight": 1.0
     },
     {
+      "source": "roadmap",
+      "target": "design",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "ROADMAP.md",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "app",
+      "target": "app_spy",
+      "relation": "indirect_call",
+      "_origin": "ast",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "context": "argument",
+      "source_file": "app.js",
+      "source_location": "L142",
+      "weight": 1.0
+    },
+    {
       "source": "app",
       "target": "app_setupchecklist",
       "relation": "indirect_call",
@@ -2639,7 +2756,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "app.js",
-      "source_location": "L158",
+      "source_location": "L211",
       "weight": 1.0
     },
     {
@@ -2663,7 +2780,7 @@
       "confidence_score": 1.0,
       "context": "loads the client interaction script when the page starts",
       "source_file": "index.html",
-      "source_location": "L1182",
+      "source_location": "L1238",
       "weight": 1.0
     },
     {
@@ -2699,7 +2816,7 @@
       "confidence_score": 1.0,
       "context": "restores and saves onboarding checkbox values in browser localStorage",
       "source_file": "app.js",
-      "source_location": "L101",
+      "source_location": "L154",
       "weight": 1.0
     },
     {
@@ -2711,7 +2828,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L808",
+      "source_location": "L864",
       "weight": 1.0
     },
     {
@@ -2723,7 +2840,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L944",
+      "source_location": "L1000",
       "weight": 1.0
     },
     {
@@ -2735,7 +2852,7 @@
       "confidence_score": 0.95,
       "context": "matching README feature summary and HTML section",
       "source_file": "index.html",
-      "source_location": "L690",
+      "source_location": "L746",
       "weight": 1.0
     },
     {
@@ -3015,5 +3132,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "67bbe8e7e731be8bf0dcf2239759a6c89fa29ac3"
+  "built_at_commit": "8cb5fb50f36f1d3814b5a338963962c7af643a19"
 }

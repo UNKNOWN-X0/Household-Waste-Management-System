@@ -11,13 +11,14 @@ A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is fo
 
 ## Features
 
-The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`), `#overview` … `#labels` for the Phase 2 sections.
+The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`, plus the `#sources` appendix), `#overview` … `#labels` for the Phase 2 sections.
 
 **Phase 1 · 4 Bins** (`#bins`, the landing page), a working guide built from the owner's four-bin system and the research in `research/reports/German and Thai waste sorting culture.md` (workspace):
 
 - **Item finder:** type an item in Thai or English to find its bin.
 - **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
-- **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (does the truck mix it again, condos); and why four bins work, compared with Germany, Taiwan, Korea, and Japan. A contents bar jumps to each.
+- **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (does the truck mix it again, condos); and why four bins work, compared with Germany, Taiwan, Korea, and Japan. A contents bar stays at the top, marks the part you are reading, and jumps to each; phones get a "Top" button.
+- **Sources and figures:** an appendix listing every changing figure on both phases with where it appears, its source, and when it was checked; unsourced figures in the older Phase 2 tabs are labelled estimates.
 - **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour.
 
 **Phase 2 · 5 Streams**, as sub-tabs:
