@@ -23,6 +23,15 @@
   }
 
   function show(route, { push = true, scroll = true } = {}) {
+    // A Phase 1 part (#sort, #setup …) opens Phase 1 and scrolls to that part.
+    const part = route && !subIds.includes(route) && document.getElementById(route);
+    const inBins = part && part.matches("#panel-bins .p1-part");
+    if (inBins) {
+      select(topTabs, topTabs.find((t) => t.dataset.panel === "bins"));
+      if (push && location.hash.slice(1) !== route) history.pushState(null, "", "#" + route);
+      requestAnimationFrame(() => part.scrollIntoView({ behavior: motion(), block: "start" }));
+      return;
+    }
     if (route !== "bins" && !subIds.includes(route)) route = "bins";
     const top = topTabs.find(
       (t) => t.dataset.panel === (route === "bins" ? "bins" : "plan"),
@@ -70,6 +79,14 @@
   }
   arrowKeys(topTabs, (t) => (t.dataset.panel === "bins" ? "bins" : lastSub));
   arrowKeys(subTabs, (t) => t.dataset.sub);
+
+  // Contents links route through show() so every browser lands on the part.
+  document.querySelectorAll(".p1-toc a").forEach((a) =>
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      show(a.getAttribute("href").slice(1));
+    }),
+  );
 
   window.addEventListener("popstate", () =>
     show(location.hash.slice(1), { push: false, scroll: false }),
