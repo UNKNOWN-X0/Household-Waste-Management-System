@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T12:28:08+00:00",
+  "title": "Design System: Household Waste Management System",
+  "extensions": {
+    "colorMeta": {
+      "ink-green": {
+        "role": "primary",
+        "displayName": "Working Green",
+        "tonalRamp": [
+          "#162a06",
+          "#27500a",
+          "#3b6d11",
+          "#4f8a1c",
+          "#74a843",
+          "#a3c97c",
+          "#cfe3b8",
+          "#eaf3de"
+        ]
+      },
+      "bin-hazard": {
+        "role": "secondary",
+        "displayName": "Hazard Orange",
+        "tonalRamp": [
+          "#4a2003",
+          "#8a3d0a",
+          "#b4520e",
+          "#d06a22",
+          "#e68f52",
+          "#f2b68c",
+          "#fad6bd",
+          "#fae5d6"
+        ]
+      },
+      "bin-organic": {
+        "role": "secondary",
+        "displayName": "Food Green",
+        "tonalRamp": [
+          "#0e2a10",
+          "#1b5e20",
+          "#2e7d32",
+          "#43a047",
+          "#6fbf73",
+          "#a5d6a7",
+          "#cde8cd",
+          "#e3f0e2"
+        ]
+      },
+      "bin-recycle": {
+        "role": "secondary",
+        "displayName": "Sell Yellow",
+        "tonalRamp": [
+          "#3d2e00",
+          "#6b5000",
+          "#b88a00",
+          "#f0b400",
+          "#f6c93f",
+          "#f9da7a",
+          "#fbe8b0",
+          "#fdf2cc"
+        ]
+      },
+      "bin-general": {
+        "role": "secondary",
+        "displayName": "Truck Blue",
+        "tonalRamp": [
+          "#0a1f3d",
+          "#143f78",
+          "#1f5aa6",
+          "#3a76c2",
+          "#6895d3",
+          "#9cb8e2",
+          "#c6d6ef",
+          "#e1e9f5"
+        ]
+      },
+      "not-red": {
+        "role": "secondary",
+        "displayName": "Not-This Red"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper"
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "One h1 per phase: Thai title, English line beneath."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Part headings, with a number badge for sequences."
+      },
+      "bin-name": {
+        "displayName": "Bin name",
+        "purpose": "Thai bin name in a bin card head."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Put in / Not this labels and table heads."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state",
+        "value": "0.15s",
+        "purpose": "Rail and tab colour and border changes."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity and translate on first scroll into view; off under prefers-reduced-motion",
+        "purpose": "Cards fading in once."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "700px"
+      },
+      {
+        "name": "small-phone",
+        "value": "390px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action on a page, such as Print this guide.",
+      "html": "<button class=\"ds-btn\">Print this guide</button>",
+      "css": ".ds-btn{font:600 15px Sarabun,sans-serif;color:#fff;background:#3b6d11;border:0;border-radius:6px;padding:10px 18px;cursor:pointer}.ds-btn:hover{background:#27500a}.ds-btn:focus-visible{outline:2px solid #3b6d11;outline-offset:2px}"
+    },
+    {
+      "name": "Rail",
+      "kind": "nav",
+      "refersTo": "rail-item",
+      "description": "In-page navigation for both phases; the current item is filled.",
+      "html": "<nav class=\"ds-rail\"><a class=\"ds-pill ds-on\" href=\"#\"><span class=\"ds-num\">1</span>Which bin</a><a class=\"ds-pill\" href=\"#\"><span class=\"ds-num\">2</span>Set up and start</a><a class=\"ds-pill\" href=\"#\">Streams</a></nav>",
+      "css": ".ds-rail{display:flex;flex-wrap:wrap;gap:8px}.ds-pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 14px;border:1px solid rgba(0,0,0,.1);border-radius:999px;background:#fff;color:#1a1a18;font:400 15px Sarabun,sans-serif;text-decoration:none}.ds-pill:hover{border-color:#3b6d11}.ds-pill:focus-visible{outline:2px solid #3b6d11;outline-offset:2px}.ds-on{background:#3b6d11;border-color:#3b6d11;color:#fff;font-weight:600}.ds-num{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#3b6d11;color:#fff;font:500 12px 'IBM Plex Mono',monospace}.ds-on .ds-num{background:#fff;color:#3b6d11}"
+    },
+    {
+      "name": "Bin Card",
+      "kind": "card",
+      "refersTo": "bin-card-head",
+      "description": "One bin or stream: coloured head, Put in list, Not this list, where it goes.",
+      "html": "<article class=\"ds-bin\"><header class=\"ds-bin-head\"><div class=\"ds-size\">ถังกลาง · Medium bin</div><h3>ขยะอินทรีย์<span>Organic / food waste</span></h3></header><div class=\"ds-bin-body\"><div class=\"ds-put\">ทิ้งได้ · Put in</div><ul><li>Food scraps, leftovers</li><li>Fruit peels</li></ul><div class=\"ds-not\">ห้ามทิ้ง · Not this</div><ul class=\"ds-x\"><li>Plastic bags, wrappers</li></ul></div></article>",
+      "css": ".ds-bin{max-width:360px;border:2px solid #2e7d32;border-radius:14px;overflow:hidden;background:#fff;font-family:Sarabun,sans-serif}.ds-bin-head{background:#2e7d32;color:#fff;padding:1.25rem 1.5rem}.ds-size{font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}.ds-bin-head h3{font-size:26px;font-weight:700;line-height:1.2;margin:0}.ds-bin-head h3 span{display:block;font-size:17px;font-weight:500}.ds-bin-body{padding:1.25rem 1.5rem;color:#1a1a18}.ds-put{font-size:14px;font-weight:600;color:#2e7d32;text-transform:uppercase}.ds-not{font-size:14px;font-weight:600;color:#8a2a2a;text-transform:uppercase;margin-top:1rem}.ds-x li::marker{content:'× ';color:#8a2a2a}"
+    },
+    {
+      "name": "Info Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Reference content inside a part; flat, hairline border.",
+      "html": "<div class=\"ds-card\"><h3>Food leaves the house sooner</h3><p>In 30 °C heat food turns to smell and flies within about a day.</p></div>",
+      "css": ".ds-card{max-width:420px;background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:1.25rem;font-family:Sarabun,sans-serif}.ds-card h3{font-size:15px;font-weight:600;margin:0 0 .5rem;color:#1a1a18}.ds-card p{font-size:15px;color:#5f5e5a;margin:0}"
+    },
+    {
+      "name": "Finder Input",
+      "kind": "input",
+      "refersTo": "finder-input",
+      "description": "Search an item in Thai or English.",
+      "html": "<input class=\"ds-input\" type=\"search\" placeholder=\"e.g. ขวดน้ำ, battery, foam box\">",
+      "css": ".ds-input{width:100%;max-width:420px;padding:10px 14px;font:400 17px Sarabun,sans-serif;border:2px solid rgba(0,0,0,.1);border-radius:6px;background:#f9f8f5;color:#1a1a18}.ds-input:focus{outline:none;border-color:#3b6d11}"
+    },
+    {
+      "name": "Question",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "A collapsible objection with a sourced answer.",
+      "html": "<details class=\"ds-q\" open><summary>“The truck mixes it all again anyway”</summary><p>It is only partly true: Bangkok trucks have separate cages for hazardous waste and recyclables.</p></details>",
+      "css": ".ds-q{max-width:520px;background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:.9rem 1.25rem;font-family:Sarabun,sans-serif}.ds-q summary{cursor:pointer;font-weight:600;font-size:1.05rem;color:#1a1a18}.ds-q[open] summary{margin-bottom:.75rem}.ds-q p{margin:0;color:#1a1a18}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Kitchen Sign",
+    "overview": "The site should feel like a well-made sign taped above the bins: plain, warm and practical. The four bin colours from Thailand's Pollution Control Department do the talking, because at the bin the colour is the instruction. Everything else stays quiet: off-white paper, near-black ink, one green for actions, hairline borders and no decoration that a printed sheet could not carry.\n\nBoth phases are one site. Phase 1 (the owner's four bins) set the look and Phase 2 (five Thai streams) follows it: a page intro with a Thai title over its English line, a rail of pill links under it, numbered parts separated by hairlines, and bin cards whose coloured head names the bin in Thai first. Pages are read on a phone in a kitchen and printed for the wall, so every pattern has to survive 390 px and paper.\n\nContent carries its evidence. Short claims sit in the text with their source linked inline; longer reasoning folds away in a `details` panel. Numbers that change carry a date.",
+    "keyCharacteristics": [
+      "Thai first, English beneath, at every level from page title to list item.",
+      "Bin colours only for bins: card heads, dots and bin-specific accents.",
+      "One green for interface actions and the current place.",
+      "Flat surfaces: a hairline border, never border plus shadow.",
+      "Prints in colour; the print view keeps only what goes on the wall."
+    ],
+    "rules": [
+      {
+        "name": "The Bin Colour Rule",
+        "body": "The four PCD colours mean bins and nothing else. Never use them for buttons, links, highlights or decoration; a reader must be able to trust that orange always means hazardous.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Green Rule",
+        "body": "Interface state uses Working Green only. Food Green is a bin; Working Green is a control.",
+        "section": "colors"
+      },
+      {
+        "name": "The Named Colour Rule",
+        "body": "Bin colours are applied by name (`data-bin=\"organic\"`, `.bin-organic`), never as inline hex in markup.",
+        "section": "colors"
+      },
+      {
+        "name": "The Thai First Rule",
+        "body": "Every bilingual pair puts Thai first and larger; the English line is the gloss. Thai runs carry `lang=\"th\"`, which gives them slightly more size and leading for stacked marks.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Costume Rule",
+        "body": "Monospace appears only for measurements and the phase prefix in the top nav. Never for eyebrows, table heads or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Edge Rule",
+        "body": "A surface gets a border or nothing. Never a border plus a shadow, and never a coloured bar down one side.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open each phase with the page intro: Thai `h1`, English line beneath, one paragraph.",
+      "Do put new in-page navigation in the rail, and new bins or streams in the bin card.",
+      "Do link a source inline for every figure, and date every price and fee.",
+      "Do check every change at 390 px in WebKit and Chromium, and in print.",
+      "Do draw icons as SVG in the bin-icon stroke style."
+    ],
+    "donts": [
+      "Don't put a small label above a heading (the old \"PHASE 1 · IN USE NOW\" tags are gone for this reason).",
+      "Don't build hero-metric rows of big numbers with small labels; put the figure in the sentence with its source.",
+      "Don't use emoji or Unicode symbols as icons.",
+      "Don't use a bin colour for anything that is not that bin.",
+      "Don't give a surface both a border and a shadow.",
+      "Don't load anything from outside the site; fonts and images are self-hosted."
+    ]
+  }
+}

@@ -68,11 +68,13 @@ The two checklists remember their ticks in the browser's local storage, under th
 
 ### Design
 
+[DESIGN.md](DESIGN.md) is the visual standard for both phases ("The Kitchen Sign"): one page intro, one rail for in-page navigation, numbered parts, and the bin card for every bin or stream.
+
 | Element | Choice |
 | --- | --- |
-| Fonts | Sarabun (Thai + Latin) · IBM Plex Mono (labels), self-hosted in `fonts/` |
-| Primary | `#3B6D11` green · `#BA7517` amber |
-| Stream colours | Thailand national bin colour standard |
+| Fonts | Sarabun (Thai + Latin) · IBM Plex Mono (measurements only), self-hosted in `fonts/` |
+| Interface colour | `#3B6D11` working green, for actions and the current place |
+| Bin colours | Pollution Control Department: orange hazardous, green food, yellow recyclables, blue general |
 
 ### Deploy
 
@@ -103,4 +105,5 @@ Keep content, behaviour, and styles separate; add script modules only when the i
 
 | File | What it covers |
 | --- | --- |
+| [DESIGN.md](DESIGN.md) | The visual system: colours, type, layout and components for both phases |
 | [ROADMAP.md](ROADMAP.md) | What is planned next, with an issue per item |

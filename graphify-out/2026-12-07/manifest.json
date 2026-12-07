@@ -1,20 +1,20 @@
 {
   "app.js": {
-    "mtime": 1796639846.3329773,
-    "seen": 1796640104.55163,
-    "ast_hash": "978d5f6685ce6108595090241262b5bd",
+    "mtime": 1796645786.9290624,
+    "seen": 1796647495.608153,
+    "ast_hash": "c322af8c7e4a146cf4c87cd345143182",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1796237019.7442074,
-    "seen": 1796640104.551636,
-    "ast_hash": "b66f9b96e542556d5e64298658079110",
+    "mtime": 1796641921.8046649,
+    "seen": 1796647495.60816,
+    "ast_hash": "68c20614e639836e0d4d3ee1d7e6fa69",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796639701.7735653,
-    "seen": 1796640104.551643,
-    "ast_hash": "4109e644e058adb16cec74dee06be671",
+    "mtime": 1796645879.0346336,
+    "seen": 1796647495.608168,
+    "ast_hash": "6c6da9ea08c6f5251bfbb65b6b8856c6",
     "semantic_hash": ""
   },
   "AGENTS.md": {
@@ -93,6 +93,18 @@
     "mtime": 1796231263.4416876,
     "seen": 1796231489.3006122,
     "ast_hash": "dee21579d90f99ee57327286bdc3dcd3",
+    "semantic_hash": ""
+  },
+  ".impeccable/design.json": {
+    "mtime": 1796646488.8782442,
+    "seen": 1796647495.60815,
+    "ast_hash": "388e292b3110850e64ce7593bcba465d",
+    "semantic_hash": ""
+  },
+  "DESIGN.md": {
+    "mtime": 1796647362.7169702,
+    "seen": 1796647495.6081579,
+    "ast_hash": "a47e401ce06e106bfe9696e55b719112",
     "semantic_hash": ""
   }
 }

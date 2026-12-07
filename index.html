@@ -43,9 +43,8 @@
     <main class="main">
       <!-- ══════════════════ 4 BINS (PHASE 1) ══════════════════ -->
       <section class="panel" id="panel-bins" role="tabpanel" aria-labelledby="tab-bins" tabindex="-1">
-        <div class="section bins-intro">
-          <div class="phase-tag">Phase 1 · in use now</div>
-          <h2 class="section-title bins-title"><span lang="th">แยกก่อนทิ้ง</span> <span class="bins-title-en">Sort before you throw</span></h2>
+        <div class="page-intro">
+          <h1 class="page-title"><span lang="th">แยกก่อนทิ้ง</span> <span class="page-title-en">Sort before you throw</span></h1>
           <p class="section-sub">
             Four bins, sized by how much each one fills. This is the part of the
             plan that has been tried at home and works within weeks. Phase 2,
@@ -59,21 +58,21 @@
           <button class="print-btn" type="button" data-print>Print this guide</button>
         </div>
 
-        <nav class="p1-toc no-print" aria-label="On this page">
+        <nav class="rail no-print" aria-label="On this page">
           <ol>
-            <li><a href="#sort"><span class="p1-num" aria-hidden="true">1</span>Which bin</a></li>
-            <li><a href="#setup"><span class="p1-num" aria-hidden="true">2</span>Set up and start</a></li>
-            <li><a href="#routine"><span class="p1-num" aria-hidden="true">3</span>Keep it going</a></li>
-            <li><a href="#faq"><span class="p1-num" aria-hidden="true">4</span>Questions</a></li>
-            <li><a href="#why"><span class="p1-num" aria-hidden="true">5</span>Why it works</a></li>
+            <li><a class="rail-item" href="#sort"><span class="part-num" aria-hidden="true">1</span>Which bin</a></li>
+            <li><a class="rail-item" href="#setup"><span class="part-num" aria-hidden="true">2</span>Set up and start</a></li>
+            <li><a class="rail-item" href="#routine"><span class="part-num" aria-hidden="true">3</span>Keep it going</a></li>
+            <li><a class="rail-item" href="#faq"><span class="part-num" aria-hidden="true">4</span>Questions</a></li>
+            <li><a class="rail-item" href="#why"><span class="part-num" aria-hidden="true">5</span>Why it works</a></li>
           </ol>
         </nav>
 
-        <section class="section p1-part" id="sort" aria-labelledby="sort-title">
-          <h2 class="p1-h" id="sort-title"><span class="p1-num" aria-hidden="true">1</span><span lang="th">แยก</span> · Which bin?</h2>
+        <section class="part" id="sort" aria-labelledby="sort-title">
+          <h2 class="part-h" id="sort-title"><span class="part-num" aria-hidden="true">1</span><span lang="th">แยก</span> · Which bin?</h2>
           <p class="section-sub">Search for an item, or read the four cards. Each card opens to show where that bin goes and the evidence behind it.</p>
           <section class="finder no-print" aria-labelledby="finder-title">
-            <h3 class="p1-sh" id="finder-title"><span lang="th">ทิ้งถังไหน</span> · Where does it go?</h3>
+            <h3 class="part-sh" id="finder-title"><span lang="th">ทิ้งถังไหน</span> · Where does it go?</h3>
             <label class="finder-label" for="finderInput">Type an item in Thai or English</label>
             <input class="finder-input" id="finderInput" type="search" autocomplete="off" placeholder="e.g. ขวดน้ำ, battery, foam box" />
             <ul class="finder-results" id="finderResults" aria-live="polite"></ul>
@@ -232,8 +231,8 @@
           </div>
         </section>
 
-        <section class="section p1-part" id="setup" aria-labelledby="setup-title">
-          <h2 class="p1-h" id="setup-title"><span class="p1-num" aria-hidden="true">2</span><span lang="th">จัดถัง</span> · Set up and start</h2>
+        <section class="part" id="setup" aria-labelledby="setup-title">
+          <h2 class="part-h" id="setup-title"><span class="part-num" aria-hidden="true">2</span><span lang="th">จัดถัง</span> · Set up and start</h2>
           <p class="section-sub">Where the bins stand matters more than any poster: moving the bin closer cut misplaced recyclables by 28% in a Swedish study (<a href="https://www.researchgate.net/publication/274066642_Quantitative_assessment_of_distance_to_collection_point_and_improved_sorting_information_on_source_separation_of_household_waste" rel="noreferrer">Rousta et al. 2015</a>).</p>
           <div class="card-grid cols-2">
             <div class="card"><h3>In the kitchen</h3><p>The <strong>green caddy</strong> (medium, lidded) beside the sink, the <strong>blue general bin</strong> next to it, and the <strong>yellow bin with two bags</strong> under the sink or by the back door. Everything you throw away while cooking has a place within one step.</p></div>
@@ -242,8 +241,8 @@
             <div class="card"><h3>One walk-through</h3><p>Sort one bag of mixed rubbish together with everyone at home. People sort more when they see someone they know do it: neighbours talking to neighbours beat leaflets (<a href="https://cbsm.com/articles/31489-social-psychology-and-the-stimulation-of-recycling-behaviors-the-block-leader-approach" rel="noreferrer">Burn 1991</a>).</p></div>
           </div>
 
-          <div class="p1-sub no-print">
-            <h3 class="p1-sh" id="start-title"><span lang="th">เริ่มเลย</span> · Start this week</h3>
+          <div class="part-sub no-print">
+            <h3 class="part-sh" id="start-title"><span lang="th">เริ่มเลย</span> · Start this week</h3>
             <p class="section-sub">Plan on about two months before it feels automatic: people took a median of 66 days to make a new daily habit automatic, and missing one day did not set them back (<a href="https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit" rel="noreferrer">Lally et al., UCL</a>).</p>
             <div class="checklist" data-store="hwms.phase1.v1" data-label="Phase 1">
               <label class="check-item"><input type="checkbox" data-key="four-bins" /><span>Get four bins (or reuse boxes) and two bags for the yellow one</span></label>
@@ -258,50 +257,50 @@
           </div>
         </section>
 
-        <section class="section p1-part" id="routine" aria-labelledby="routine-title">
-          <h2 class="p1-h" id="routine-title"><span class="p1-num" aria-hidden="true">3</span><span lang="th">รอบทิ้ง</span> · Keep it going</h2>
-          <div class="p1-sub">
-            <h3 class="p1-sh" id="rhythm-title">How often each bin goes out</h3>
+        <section class="part" id="routine" aria-labelledby="routine-title">
+          <h2 class="part-h" id="routine-title"><span class="part-num" aria-hidden="true">3</span><span lang="th">รอบทิ้ง</span> · Keep it going</h2>
+          <div class="part-sub">
+            <h3 class="part-sh" id="rhythm-title">How often each bin goes out</h3>
             <table class="data-table rhythm-table" role="table">
               <caption class="sr-only">How often each bin is emptied, and where it goes</caption>
               <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Bin</th><th scope="col" role="columnheader">How often</th><th scope="col" role="columnheader">Where to</th></tr></thead>
               <tbody role="rowgroup">
-                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" style="background: #2e7d32"></span>Organic</td><td role="cell" data-label="How often">Every 1–2 days</td><td role="cell" data-label="Where to">Food-waste collection, building food bin, or compost</td></tr>
-                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" style="background: #1f5aa6"></span>General</td><td role="cell" data-label="How often">Collection days</td><td role="cell" data-label="Where to">Municipal truck</td></tr>
-                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" style="background: #f0b400"></span>Yellow · sell bag</td><td role="cell" data-label="How often">When full (often weekly)</td><td role="cell" data-label="Where to">Saleng, junk shop or waste bank</td></tr>
-                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" style="background: #f0b400"></span>Yellow · drop-off bag</td><td role="cell" data-label="How often">Weekly or when full</td><td role="cell" data-label="Where to">Waste bank or drop-off point; else general</td></tr>
-                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" style="background: #b4520e"></span>Hazardous</td><td role="cell" data-label="How often">When full (months)</td><td role="cell" data-label="Where to">Hazardous drop point, or sealed to the truck's separate cage</td></tr>
+                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" data-bin="organic"></span>Organic</td><td role="cell" data-label="How often">Every 1–2 days</td><td role="cell" data-label="Where to">Food-waste collection, building food bin, or compost</td></tr>
+                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" data-bin="general"></span>General</td><td role="cell" data-label="How often">Collection days</td><td role="cell" data-label="Where to">Municipal truck</td></tr>
+                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" data-bin="recycle"></span>Yellow · sell bag</td><td role="cell" data-label="How often">When full (often weekly)</td><td role="cell" data-label="Where to">Saleng, junk shop or waste bank</td></tr>
+                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" data-bin="recycle"></span>Yellow · drop-off bag</td><td role="cell" data-label="How often">Weekly or when full</td><td role="cell" data-label="Where to">Waste bank or drop-off point; else general</td></tr>
+                <tr role="row"><td role="cell" data-label="Bin"><span class="dot" data-bin="hazard"></span>Hazardous</td><td role="cell" data-label="How often">When full (months)</td><td role="cell" data-label="Where to">Hazardous drop point, or sealed to the truck's separate cage</td></tr>
               </tbody>
             </table>
           </div>
 
-          <div class="p1-sub no-print">
-            <h3 class="p1-sh" id="fee-title">In Bangkok: pay 20 baht, not 60</h3>
+          <div class="part-sub no-print">
+            <h3 class="part-sh" id="fee-title">In Bangkok: pay 20 baht, not 60</h3>
             <p class="section-sub">Since 1 October 2025, Bangkok charges households that produce up to 20 litres a day <strong>60 baht a month</strong>, or <strong>20 baht</strong> if they register as sorting households (<a href="https://www.nationthailand.com/news/policy/40056196" rel="noreferrer">The Nation</a>; <a href="https://www.bangkokpost.com/thailand/general/3113646/waste-removal-gets-pricier" rel="noreferrer">Bangkok Post</a>). These four bins are exactly the four groups Bangkok asks for: food, recyclables, general and hazardous (<a href="https://www.nationthailand.com/thailand/bangkok/40049842" rel="noreferrer">The Nation</a>).</p>
             <ol class="fee-steps">
               <li><strong>Sort into the four bins</strong> on this page.</li>
               <li><strong>Register</strong> as a sorting household in the BKK Waste Pay app or at <a href="https://bkkwastepay.bangkok.go.th" rel="noreferrer">bkkwastepay.bangkok.go.th</a>.</li>
               <li><strong>Show it when asked.</strong> After three warnings for missing or wrong evidence, the discount is lost for six months.</li>
             </ol>
-            <p class="p1-note">Outside Bangkok, fees and collection days are set locally: ask your <span lang="th">เทศบาล</span> or <span lang="th">อบต.</span> Over 80% of Bangkok residents did not know about the fee when it started (<a href="https://www.researchgate.net/publication/397239353_Implementing_Pay-As-You-Throw_in_Bangkok_Governance_Public_Acceptance_and_Environmental_Prospects_and_Challenges" rel="noreferrer">NIDA Poll, via ResearchGate</a>), so tell your neighbours.</p>
+            <p class="note">Outside Bangkok, fees and collection days are set locally: ask your <span lang="th">เทศบาล</span> or <span lang="th">อบต.</span> Over 80% of Bangkok residents did not know about the fee when it started (<a href="https://www.researchgate.net/publication/397239353_Implementing_Pay-As-You-Throw_in_Bangkok_Governance_Public_Acceptance_and_Environmental_Prospects_and_Challenges" rel="noreferrer">NIDA Poll, via ResearchGate</a>), so tell your neighbours.</p>
           </div>
         </section>
 
-        <section class="section p1-part no-print" id="faq" aria-labelledby="faq-title">
-          <h2 class="p1-h" id="faq-title"><span class="p1-num" aria-hidden="true">4</span>Questions</h2>
+        <section class="part no-print" id="faq" aria-labelledby="faq-title">
+          <h2 class="part-h" id="faq-title"><span class="part-num" aria-hidden="true">4</span>Questions</h2>
           <details class="faq">
             <summary>“The truck mixes it all again anyway”</summary>
             <p class="section-sub">It is the most common reason Thai households give for not sorting (<a href="https://www.sciencedirect.com/science/article/pii/S2468203917301875" rel="noreferrer">survey of 1,076 residents, 2017</a>), and it is only partly true:</p>
-            <ul class="p1-list">
+            <ul class="dot-list">
               <li><strong>Hazardous and recyclables:</strong> Bangkok trucks have had separate cages for them since 2019 (<a href="https://www.thebangkokinsight.com/news/politics-general/politics/188724/" rel="noreferrer">The Bangkok Insight</a>).</li>
               <li><strong>Food:</strong> separate food-waste routes are running in pilot districts such as Lat Phrao (<a href="https://www.khaosodenglish.com/sponsored/2025/05/22/bangkok-boroughs-trial-no-mixing-rubbish-scheme-for-discounted-collection/" rel="noreferrer">Khaosod English</a>).</li>
               <li><strong>General waste:</strong> yes, it is compacted together, and residents still report mixed loading (<a href="https://chaophrayaprincess.wordpress.com/2025/10/12/garbage-separation-in-bangkok/" rel="noreferrer">resident account, 2025</a>).</li>
             </ul>
-            <p class="p1-note">The surest route is the one you can watch: sell the sell bag yourself. Even sorted food and general waste help, because what is not in the general bin cannot be mixed into it.</p>
+            <p class="note">The surest route is the one you can watch: sell the sell bag yourself. Even sorted food and general waste help, because what is not in the general bin cannot be mixed into it.</p>
           </details>
           <details class="faq">
             <summary>Living in a condo</summary>
-            <ul class="p1-list">
+            <ul class="dot-list">
               <li><strong>Chute:</strong> only the blue general bag goes down the chute. A single shared “recycling” chute does not work: Singapore's mixed recycling bins and chutes run at about 40% contamination (<a href="https://www.mse.gov.sg/latest-news/written-reply-to-parliamentary-question-on-contamination-of-recyclables-in-blue-bins/" rel="noreferrer">MSE Singapore</a>).</li>
               <li><strong>Food:</strong> ask the juristic office (<span lang="th">นิติบุคคล</span>) for a lidded food bin in the waste room, emptied daily; until then, tie the green caddy's contents in newspaper and take them down the same day.</li>
               <li><strong>Sell bag:</strong> many buildings already have a maid, cleaner or saleng who buys recyclables (<a href="https://nextcity.org/informalcity/entry/bag-by-bag-janitors-and-housekeepers-keep-bangkoks-waste-system-green2" rel="noreferrer">Next City</a>); agree a day with them.</li>
@@ -310,8 +309,8 @@
           </details>
         </section>
 
-        <section class="section p1-part no-print" id="why" aria-labelledby="why-title">
-          <h2 class="p1-h" id="why-title"><span class="p1-num" aria-hidden="true">5</span>Why four bins work</h2>
+        <section class="part no-print" id="why" aria-labelledby="why-title">
+          <h2 class="part-h" id="why-title"><span class="part-num" aria-hidden="true">5</span>Why four bins work</h2>
           <p class="section-sub">Countries that sort well do not ask households for many bins. They give every bin somewhere to go, and make mixed waste the expensive option.</p>
           <div class="card-grid cols-2">
             <div class="card"><h3>Germany</h3><p>Recycles 69% of municipal waste, the EU's best (<a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Municipal_waste_statistics" rel="noreferrer">Eurostat, 2023</a>), because producers pay for packaging collection (<a href="http://www.verpackungsregister.org/en/foundation-authority/about-us/history" rel="noreferrer">ZSVR</a>), households pay for residual waste, and a 25-cent deposit brings back about 96–98% of bottles and cans (<a href="https://www.duh.de/presse/pressemitteilungen/pressemitteilung/20-jahre-dosenpfand-deutsche-umwelthilfe-sieht-pfandsysteme-als-erfolgsmodell-und-fordert-ausweit/" rel="noreferrer">DUH</a>). Not because of fines: the ministry says there are none for consumers (<a href="https://correctiv.org/faktencheck/aus-der-community/2026/06/19/gelbe-karten-und-biotonnen-regionale-kampagne-wird-als-bundesweite-regel-mit-strafen-dargestellt/" rel="noreferrer">CORRECTIV, 2026</a>). Households still get 20–40% of the yellow bin wrong (<a href="https://www.verpackungsregister.org/stiftung-und-behoerde/presse-medienbereich/newsdetail/verpackungsrecycling-gelingt-nur-mit-richtiger-muelltrennung-aktuelle-zahlen-positive-trends-und-herausforderungen" rel="noreferrer">ZSVR/UBA</a>).</p></div>
@@ -319,7 +318,7 @@
             <div class="card"><h3>Japan</h3><p>Some towns sort into 10 to 45 categories, yet Japan recycles only 19.3% (FY2024) (<a href="https://www.nippon.com/en/japan-data/h02758/" rel="noreferrer">Nippon.com</a>), because most waste, food included, is burned. More bins did not help without somewhere for the food to go.</p></div>
             <div class="card"><h3>Thailand</h3><p>27.2 million tonnes in 2024, about 1.15 kg per person a day, and only about 38% handled properly (<a href="https://www.dcce.go.th/wp-content/uploads/2025/06/06_EN_Thailand_Taxonomy-Waste_Management_Sector-1.pdf" rel="noreferrer">DCCE</a>). 72% of Bangkok households say they sort, yet food and recyclables still fill the bin (<a href="https://www.sei.org/wp-content/uploads/2022/12/household-waste-bangkok-sei2022.051.pdf" rel="noreferrer">SEI 2022</a>). Four bins that match Bangkok's groups, with a buyer for the sell bag, close that gap.</p></div>
           </div>
-          <p class="p1-note">Across 70 field studies, making sorting easy and seeing others do it changed behaviour more than information did (<a href="https://research.unipd.it/handle/11577/3234219" rel="noreferrer">Varotto &amp; Spagnolli 2017</a>). That is why this page starts with where the bins stand, not with why recycling matters. Prices and fees here are as of late 2026; check them against your local buyer and office.</p>
+          <p class="note">Across 70 field studies, making sorting easy and seeing others do it changed behaviour more than information did (<a href="https://research.unipd.it/handle/11577/3234219" rel="noreferrer">Varotto &amp; Spagnolli 2017</a>). That is why this page starts with where the bins stand, not with why recycling matters. Prices and fees here are as of late 2026; check them against your local buyer and office.</p>
         </section>
 
         <p class="bins-note">
@@ -331,50 +330,35 @@
 
       <!-- ══════════════════ PHASE 2: FIVE STREAMS ══════════════════ -->
       <div class="panel" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" tabindex="-1" hidden>
+        <div class="page-intro">
+          <h1 class="page-title"><span lang="th">แยกห้าประเภท</span> <span class="page-title-en">Five streams, each with somewhere to go</span></h1>
+          <p class="section-sub">
+            Phase 2 starts once the four bins are a habit. Phase 1 gets food,
+            recyclables, rubbish and hazardous waste apart; Phase 2 gives each
+            of them a way out of the house that you can see. The drop-off bag
+            becomes its own bin, the sell bag is sold by material (cans fetch
+            about 62 baht/kg), food leaves sooner (it is about half of
+            Bangkok's waste), and you watch the blue bin shrink.
+          </p>
+        </div>
+
         <div class="subnav">
-          <div class="phase-tag">Phase 2 · once the four bins are a habit</div>
-          <div class="sub-tabs" id="subTabs" role="tablist" aria-label="Phase 2 sections">
-            <button class="sub-tab" id="subtab-overview" role="tab" data-sub="overview" aria-controls="sub-overview" aria-selected="true">Overview</button>
-            <button class="sub-tab" id="subtab-streams" role="tab" data-sub="streams" aria-controls="sub-streams" aria-selected="false" tabindex="-1">Streams</button>
-            <button class="sub-tab" id="subtab-organic" role="tab" data-sub="organic" aria-controls="sub-organic" aria-selected="false" tabindex="-1">Organic</button>
-            <button class="sub-tab" id="subtab-outbound" role="tab" data-sub="outbound" aria-controls="sub-outbound" aria-selected="false" tabindex="-1">Outbound</button>
-            <button class="sub-tab" id="subtab-rules" role="tab" data-sub="rules" aria-controls="sub-rules" aria-selected="false" tabindex="-1">Rules</button>
-            <button class="sub-tab" id="subtab-roadmap" role="tab" data-sub="roadmap" aria-controls="sub-roadmap" aria-selected="false" tabindex="-1">Roadmap</button>
-            <button class="sub-tab" id="subtab-labels" role="tab" data-sub="labels" aria-controls="sub-labels" aria-selected="false" tabindex="-1">Labels</button>
+          <div class="rail sub-tabs" id="subTabs" role="tablist" aria-label="Phase 2 sections">
+            <button class="rail-item sub-tab" id="subtab-overview" role="tab" data-sub="overview" aria-controls="sub-overview" aria-selected="true">Overview</button>
+            <button class="rail-item sub-tab" id="subtab-streams" role="tab" data-sub="streams" aria-controls="sub-streams" aria-selected="false" tabindex="-1">Streams</button>
+            <button class="rail-item sub-tab" id="subtab-organic" role="tab" data-sub="organic" aria-controls="sub-organic" aria-selected="false" tabindex="-1">Organic</button>
+            <button class="rail-item sub-tab" id="subtab-outbound" role="tab" data-sub="outbound" aria-controls="sub-outbound" aria-selected="false" tabindex="-1">Outbound</button>
+            <button class="rail-item sub-tab" id="subtab-rules" role="tab" data-sub="rules" aria-controls="sub-rules" aria-selected="false" tabindex="-1">Rules</button>
+            <button class="rail-item sub-tab" id="subtab-roadmap" role="tab" data-sub="roadmap" aria-controls="sub-roadmap" aria-selected="false" tabindex="-1">Roadmap</button>
+            <button class="rail-item sub-tab" id="subtab-labels" role="tab" data-sub="labels" aria-controls="sub-labels" aria-selected="false" tabindex="-1">Labels</button>
           </div>
         </div>
 
       <!-- ══════════════════ OVERVIEW ══════════════════ -->
       <section class="subpanel" id="sub-overview" role="tabpanel" aria-labelledby="subtab-overview" tabindex="-1">
-        <div class="hero">
-          <div class="hero-eyebrow">Phase 2 · once the four bins are a habit</div>
-          <h1 class="hero-title">Five streams,<br />each with somewhere to go</h1>
-          <p class="hero-sub">
-            Phase 1 gets food, recyclables, rubbish and hazardous waste apart.
-            Phase 2 gives each of them a way out of the house that you can see:
-            the drop-off bag becomes its own bin, the sell bag is sold by
-            material, food leaves sooner, and you watch the blue bin shrink.
-          </p>
-          <div class="hero-stats">
-            <div class="stat">
-              <span class="stat-num">5</span>
-              <span class="stat-label">Streams, on Bangkok's four groups</span>
-            </div>
-            <div class="stat-div"></div>
-            <div class="stat">
-              <span class="stat-num">~½</span>
-              <span class="stat-label">Of Bangkok's waste is food</span>
-            </div>
-            <div class="stat-div"></div>
-            <div class="stat">
-              <span class="stat-num">62 ฿/kg</span>
-              <span class="stat-label">Aluminium cans, Nov 2026</span>
-            </div>
-          </div>
-        </div>
 
-        <div class="section">
-          <h2 class="section-title">What changes from Phase 1</h2>
+        <div class="part">
+          <h2 class="part-h">What changes from Phase 1</h2>
           <div class="card-grid cols-2">
             <div class="card">
               <h3>The drop-off bag gets its own bin</h3>
@@ -395,8 +379,8 @@
           </div>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">What we took from Germany, and what we left</h2>
+        <div class="part">
+          <h2 class="part-h">What we took from Germany, and what we left</h2>
           <p class="section-sub">Germany recycles 69% of its municipal waste, the EU's best, but mostly because of money and plants, not because households sort into many bins.</p>
           <table class="data-table compare-table" role="table">
             <caption class="sr-only">German features, the Thai situation, and what this plan does</caption>
@@ -410,190 +394,160 @@
               <tr role="row"><td role="cell" data-label="In Germany">No fines for households</td><td role="cell" data-label="In Thailand today">No household fines; the 20-baht rate can be lost after three warnings</td><td role="cell" data-label="In this plan">No fines at home either</td></tr>
             </tbody>
           </table>
-          <p class="p1-note">Sources: <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Municipal_waste_statistics" rel="noreferrer">Eurostat</a>, <a href="https://www.duh.de/presse/pressemitteilungen/pressemitteilung/20-jahre-dosenpfand-deutsche-umwelthilfe-sieht-pfandsysteme-als-erfolgsmodell-und-fordert-ausweit/" rel="noreferrer">DUH</a>, <a href="http://www.verpackungsregister.org/en/foundation-authority/about-us/history" rel="noreferrer">ZSVR</a>, <a href="https://correctiv.org/faktencheck/aus-der-community/2026/06/19/gelbe-karten-und-biotonnen-regionale-kampagne-wird-als-bundesweite-regel-mit-strafen-dargestellt/" rel="noreferrer">CORRECTIV</a>, <a href="https://www.nationthailand.com/news/policy/40056196" rel="noreferrer">The Nation</a>, <a href="https://www.khaosodenglish.com/sponsored/2025/05/22/bangkok-boroughs-trial-no-mixing-rubbish-scheme-for-discounted-collection/" rel="noreferrer">Khaosod English</a>. Prices and fees as of late 2026.</p>
+          <p class="note">Sources: <a href="https://ec.europa.eu/eurostat/statistics-explained/index.php/Municipal_waste_statistics" rel="noreferrer">Eurostat</a>, <a href="https://www.duh.de/presse/pressemitteilungen/pressemitteilung/20-jahre-dosenpfand-deutsche-umwelthilfe-sieht-pfandsysteme-als-erfolgsmodell-und-fordert-ausweit/" rel="noreferrer">DUH</a>, <a href="http://www.verpackungsregister.org/en/foundation-authority/about-us/history" rel="noreferrer">ZSVR</a>, <a href="https://correctiv.org/faktencheck/aus-der-community/2026/06/19/gelbe-karten-und-biotonnen-regionale-kampagne-wird-als-bundesweite-regel-mit-strafen-dargestellt/" rel="noreferrer">CORRECTIV</a>, <a href="https://www.nationthailand.com/news/policy/40056196" rel="noreferrer">The Nation</a>, <a href="https://www.khaosodenglish.com/sponsored/2025/05/22/bangkok-boroughs-trial-no-mixing-rubbish-scheme-for-discounted-collection/" rel="noreferrer">Khaosod English</a>. Prices and fees as of late 2026.</p>
         </div>
       </section>
 
       <!-- ══════════════════ STREAMS ══════════════════ -->
       <section class="subpanel" id="sub-streams" role="tabpanel" aria-labelledby="subtab-streams" tabindex="-1" hidden>
-        <div class="section">
-          <h2 class="section-title">The five streams</h2>
+        <div class="part">
+          <h2 class="part-h">The five streams</h2>
           <p class="section-sub">
             Four of these are your Phase 1 bins. The fifth is the drop-off bag,
             which now gets a bin of its own. Every stream has somewhere to go
             that you can see, and the colours stay the ones you already use.
           </p>
 
-          <div class="stream-grid">
-            <div class="stream-card" data-color="green">
-              <div class="stream-swatch sw-green">
-                <div class="sw-lid swl-green"></div>
-                <span class="sw-icon" aria-hidden="true">&#127807;</span>
+          <div class="bin-grid stream-bins">
+            <article class="bin-card bin-organic">
+              <header class="bin-head">
+                <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 22c0-5 3-8 8-8 0 5-3 8-8 8zm0 0l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <div>
+                  <div class="bin-size"><span lang="th">ถังกลาง</span> · Medium · beside the sink · empty every 1–2 days</div>
+                  <h3><span lang="th">ขยะอินทรีย์</span><span class="bin-en">1 Food</span></h3>
+                </div>
+              </header>
+              <div class="bin-body">
+                <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+                <ul class="dot-list bin-plain">
+                  <li>Food scraps, rice, leftovers</li>
+                  <li>Fruit peels, vegetable scraps</li>
+                  <li>Coffee grounds, tea leaves</li>
+                  <li>Eggshells, bones</li>
+                  <li>Leaves, small twigs, garlands</li>
+                </ul>
+                <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+                <ul class="bin-not-list">
+                  <li>Plastic bags, wrappers, sauce sachets</li>
+                  <li>Tissues, chopsticks, skewers</li>
+                  <li>Soup and curry liquid: pour it off</li>
+                  <li>Used cooking oil: it sells (stream 2)</li>
+                </ul>
+                <p class="bin-where"><strong>Where it goes:</strong> Bangkok's food-waste route where your district runs one, your building's food bin, or a compost heap or black soldier fly bin if you have a yard. In the heat, flies hatch within a day, so it never waits for the weekly truck.</p>
               </div>
-              <div class="stream-body">
-                <div class="stream-name">1 Food · <span lang="th">ขยะอินทรีย์</span></div>
-                <div class="stream-german">Phase 1 green bin</div>
-                <div class="stream-bag">Lidded caddy, lined with newspaper</div>
-                <div class="stream-size">Medium · beside the sink · empty every 1–2 days</div>
-                <details class="yn-details" open>
-                  <summary>What goes in, what stays out</summary>
-                  <div class="yes-no">
-                    <div class="yes">
-                      <div class="yn-head">Yes</div>
-                      Food scraps, rice, leftovers<br />
-                      Fruit peels, vegetable scraps<br />
-                      Coffee grounds, tea leaves<br />
-                      Eggshells, bones<br />
-                      Leaves, small twigs, garlands
-                    </div>
-                    <div class="no">
-                      <div class="yn-head">Not this</div>
-                      Plastic bags, wrappers, sauce sachets<br />
-                      Tissues, chopsticks, skewers<br />
-                      Soup and curry liquid: pour it off<br />
-                      Used cooking oil: it sells (stream 2)
-                    </div>
-                  </div>
-                </details>
-                <p class="stream-where"><strong>Where it goes:</strong> Bangkok's food-waste route where your district runs one, your building's food bin, or a compost heap or black soldier fly bin if you have a yard. In the heat, flies hatch within a day, so it never waits for the weekly truck.</p>
-              </div>
-            </div>
+            </article>
 
-            <div class="stream-card" data-color="yellow">
-              <div class="stream-swatch sw-yellow">
-                <div class="sw-lid swl-yellow"></div>
-                <span class="sw-icon" aria-hidden="true">&#9851;</span>
+            <article class="bin-card bin-recycle">
+              <header class="bin-head">
+                <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 20a3.5 3.5 0 1 1 6 0M19 20l-1.5-1.5M19 20l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <div>
+                  <div class="bin-size"><span lang="th">ถังใหญ่</span> · Large · under the sink or by the back door</div>
+                  <h3><span lang="th">ขยะขายได้</span><span class="bin-en">2 Sell</span></h3>
+                </div>
+              </header>
+              <div class="bin-body">
+                <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+                <ul class="dot-list bin-plain">
+                  <li>Plastic bottles (clear PET pays most)</li>
+                  <li>Aluminium and metal cans</li>
+                  <li>Paper and flattened cardboard</li>
+                  <li>Glass bottles and jars</li>
+                  <li>Used cooking oil in a sealed bottle</li>
+                </ul>
+                <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+                <ul class="bin-not-list">
+                  <li>Anything greasy, wet or with food in it</li>
+                  <li>Foam boxes (stream 4)</li>
+                  <li>Cartons and film (stream 3)</li>
+                </ul>
+                <p class="bin-where"><strong>Where it goes:</strong> A saleng, junk shop or waste bank, in sacks by material when you sell. Cans and cooking oil pay best, glass almost nothing. Clean and dry is what a buyer pays for.</p>
               </div>
-              <div class="stream-body">
-                <div class="stream-name">2 Sell · <span lang="th">ขยะขายได้</span></div>
-                <div class="stream-german">Phase 1 yellow sell bag</div>
-                <div class="stream-bag">One bin, split into sacks by material when you sell</div>
-                <div class="stream-size">Large · under the sink or by the back door</div>
-                <details class="yn-details" open>
-                  <summary>What goes in, what stays out</summary>
-                  <div class="yes-no">
-                    <div class="yes">
-                      <div class="yn-head">Yes</div>
-                      Plastic bottles (clear PET pays most)<br />
-                      Aluminium and metal cans<br />
-                      Paper and flattened cardboard<br />
-                      Glass bottles and jars<br />
-                      Used cooking oil in a sealed bottle
-                    </div>
-                    <div class="no">
-                      <div class="yn-head">Not this</div>
-                      Anything greasy, wet or with food in it<br />
-                      Foam boxes (stream 4)<br />
-                      Cartons and film (stream 3)
-                    </div>
-                  </div>
-                </details>
-                <p class="stream-where"><strong>Where it goes:</strong> A saleng, junk shop or waste bank. Cans and cooking oil pay best, glass almost nothing; see Outlets for the price board. Clean and dry is what a buyer pays for.</p>
-              </div>
-            </div>
+            </article>
 
-            <div class="stream-card" data-color="amber">
-              <div class="stream-swatch sw-yellow">
-                <div class="sw-lid swl-yellow"></div>
-                <span class="sw-icon" aria-hidden="true">&#8634;</span>
+            <article class="bin-card bin-recycle bin-dropoff">
+              <header class="bin-head">
+                <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 20a3.5 3.5 0 1 1 6 0M19 20l-1.5-1.5M19 20l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <div>
+                  <div class="bin-size"><span lang="th">ถังกลาง</span> · Medium · beside the sell bin · out weekly</div>
+                  <h3><span lang="th">ขยะส่งต่อ</span><span class="bin-en">3 Drop-off</span></h3>
+                </div>
+              </header>
+              <div class="bin-body">
+                <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+                <ul class="dot-list bin-plain">
+                  <li>Milk and drink cartons</li>
+                  <li>Clean plastic bags and film</li>
+                  <li>Rinsed cups</li>
+                  <li>Rinsed delivery boxes</li>
+                </ul>
+                <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+                <ul class="bin-not-list">
+                  <li>Food left in it</li>
+                  <li>Foam boxes, snack packets (stream 4)</li>
+                  <li>Bottles and cans (stream 2)</li>
+                </ul>
+                <p class="bin-where"><strong>Where it goes:</strong> A waste bank or community drop-off point that takes them; Nong Khaem's centre turns low-value plastic into fuel. Few buyers want these and no producer fund pays for them yet, so if no point is near, they go in general waste. That is honest, not failure.</p>
               </div>
-              <div class="stream-body">
-                <div class="stream-name">3 Drop-off · <span lang="th">ขยะส่งต่อ</span></div>
-                <div class="stream-german">Phase 1 drop-off bag, now its own bin</div>
-                <div class="stream-bag">Second yellow bin or a labelled bag</div>
-                <div class="stream-size">Medium · beside the sell bin · weekly</div>
-                <details class="yn-details" open>
-                  <summary>What goes in, what stays out</summary>
-                  <div class="yes-no">
-                    <div class="yes">
-                      <div class="yn-head">Yes</div>
-                      Milk and drink cartons<br />
-                      Clean plastic bags and film<br />
-                      Rinsed cups<br />
-                      Rinsed delivery boxes
-                    </div>
-                    <div class="no">
-                      <div class="yn-head">Not this</div>
-                      Food left in it<br />
-                      Foam boxes, snack packets (stream 4)<br />
-                      Bottles and cans (stream 2)
-                    </div>
-                  </div>
-                </details>
-                <p class="stream-where"><strong>Where it goes:</strong> A waste bank or community drop-off point that takes them; Nong Khaem's centre turns low-value plastic into fuel. Few buyers want these and no producer fund pays for them yet, so if no point is near, they go in general waste. That is honest, not failure.</p>
-              </div>
-            </div>
+            </article>
 
-            <div class="stream-card" data-color="blue">
-              <div class="stream-swatch sw-blue">
-                <div class="sw-lid swl-blue"></div>
-                <span class="sw-icon" aria-hidden="true">&#128465;</span>
+            <article class="bin-card bin-general">
+              <header class="bin-head">
+                <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 15l6 8M19 15l-6 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <div>
+                  <div class="bin-size"><span lang="th">ถังใหญ่</span> · Large · next to the food caddy · collection days</div>
+                  <h3><span lang="th">ขยะทั่วไป</span><span class="bin-en">4 General</span></h3>
+                </div>
+              </header>
+              <div class="bin-body">
+                <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+                <ul class="dot-list bin-plain">
+                  <li>Snack and instant-noodle packets</li>
+                  <li>Foam boxes</li>
+                  <li>Tissues, wet wipes, diapers</li>
+                  <li>Dirty plastic bags</li>
+                  <li>Straws, plastic cutlery, coated paper cups</li>
+                </ul>
+                <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+                <ul class="bin-not-list">
+                  <li>Food (stream 1)</li>
+                  <li>Batteries, bulbs, spray cans (stream 5)</li>
+                  <li>Clean bottles and cans (stream 2)</li>
+                </ul>
+                <p class="bin-where"><strong>Where it goes:</strong> The municipal truck. It is the stream Bangkok's fee prices: 60 baht a month, or 20 for a registered sorting household. Unsure about an item? It goes here.</p>
               </div>
-              <div class="stream-body">
-                <div class="stream-name">4 General · <span lang="th">ขยะทั่วไป</span></div>
-                <div class="stream-german">Phase 1 blue bin</div>
-                <div class="stream-bag">Tied bag, out on collection days</div>
-                <div class="stream-size">Large · next to the food caddy</div>
-                <details class="yn-details" open>
-                  <summary>What goes in, what stays out</summary>
-                  <div class="yes-no">
-                    <div class="yes">
-                      <div class="yn-head">Yes</div>
-                      Snack and instant-noodle packets<br />
-                      Foam boxes<br />
-                      Tissues, wet wipes, diapers<br />
-                      Dirty plastic bags<br />
-                      Straws, plastic cutlery, coated paper cups
-                    </div>
-                    <div class="no">
-                      <div class="yn-head">Not this</div>
-                      Food (stream 1)<br />
-                      Batteries, bulbs, spray cans (stream 5)<br />
-                      Clean bottles and cans (stream 2)
-                    </div>
-                  </div>
-                </details>
-                <p class="stream-where"><strong>Where it goes:</strong> The municipal truck. It is the stream Bangkok's fee prices: 60 baht a month, or 20 for a registered sorting household. Unsure about an item? It goes here.</p>
-              </div>
-            </div>
+            </article>
 
-            <div class="stream-card" data-color="red">
-              <div class="stream-swatch sw-red">
-                <div class="sw-lid swl-red"></div>
-                <span class="sw-icon" aria-hidden="true">&#9888;</span>
+            <article class="bin-card bin-hazard">
+              <header class="bin-head">
+                <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 13l4 8h-8z M16 16v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                <div>
+                  <div class="bin-size"><span lang="th">ถังเล็ก</span> · Small · high shelf, away from children · every few months</div>
+                  <h3><span lang="th">ขยะอันตราย</span><span class="bin-en">5 Hazardous</span></h3>
+                </div>
+              </header>
+              <div class="bin-body">
+                <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+                <ul class="dot-list bin-plain">
+                  <li>Batteries (tape the terminals)</li>
+                  <li>Light bulbs, fluorescent tubes</li>
+                  <li>Spray cans</li>
+                  <li>Chemical, paint and thinner containers</li>
+                  <li>Expired medicine, small electronics, chargers</li>
+                </ul>
+                <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+                <ul class="bin-not-list">
+                  <li>Masks, syringes, dressings: infectious, sealed and labelled <span lang="th">ขยะติดเชื้อ</span> (red)</li>
+                  <li>Loose batteries in any other bin</li>
+                </ul>
+                <p class="bin-where"><strong>Where it goes:</strong> A hazardous-waste drop point (collection boxes at shopping centres, or ask your <span lang="th">สำนักงานเขต</span> / <span lang="th">อบต.</span>), or a sealed, labelled bag for the truck's separate cage, which Bangkok trucks have carried since 2019.</p>
               </div>
-              <div class="stream-body">
-                <div class="stream-name">5 Hazardous · <span lang="th">ขยะอันตราย</span></div>
-                <div class="stream-german">Phase 1 orange box</div>
-                <div class="stream-bag">Sealed box, terminals taped</div>
-                <div class="stream-size">Small · high shelf, away from children · every few months</div>
-                <details class="yn-details" open>
-                  <summary>What goes in, what stays out</summary>
-                  <div class="yes-no">
-                    <div class="yes">
-                      <div class="yn-head">Yes</div>
-                      Batteries<br />
-                      Light bulbs, fluorescent tubes<br />
-                      Spray cans<br />
-                      Chemical, paint and thinner containers<br />
-                      Expired medicine, small electronics, chargers
-                    </div>
-                    <div class="no">
-                      <div class="yn-head">Not this</div>
-                      Masks, syringes, dressings: infectious, sealed and labelled <span lang="th">ขยะติดเชื้อ</span> (red)<br />
-                      Loose batteries in any other bin
-                    </div>
-                  </div>
-                </details>
-                <p class="stream-where"><strong>Where it goes:</strong> A hazardous-waste drop point (collection boxes at shopping centres, or ask your <span lang="th">สำนักงานเขต</span> / <span lang="th">อบต.</span>), or a sealed, labelled bag for the truck's separate cage, which Bangkok trucks have carried since 2019.</p>
-              </div>
-            </div>
+            </article>
           </div>
-          <p class="p1-note">Only five streams on purpose. Towns in Japan sort into 10 to 45 categories and still recycle under 20%, while Taiwan, Korea and Bangkok's own scheme settle on three or four at home and leave the finer sorting to the buyer or the truck (<a href="https://www.nippon.com/en/japan-data/h02758/" rel="noreferrer">Nippon.com</a>; <a href="https://www.nationthailand.com/thailand/bangkok/40049842" rel="noreferrer">The Nation</a>).</p>
+          <p class="note">Only five streams on purpose. Towns in Japan sort into 10 to 45 categories and still recycle under 20%, while Taiwan, Korea and Bangkok's own scheme settle on three or four at home and leave the finer sorting to the buyer or the truck (<a href="https://www.nippon.com/en/japan-data/h02758/" rel="noreferrer">Nippon.com</a>; <a href="https://www.nationthailand.com/thailand/bangkok/40049842" rel="noreferrer">The Nation</a>).</p>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Where to buy in Thailand</h2>
+        <div class="part">
+          <h2 class="part-h">Where to buy in Thailand</h2>
           <div class="card-grid cols-2">
             <div class="card">
               <h3>Bins</h3>
@@ -618,8 +572,8 @@
 
       <!-- ══════════════════ ORGANIC ══════════════════ -->
       <section class="subpanel" id="sub-organic" role="tabpanel" aria-labelledby="subtab-organic" tabindex="-1" hidden>
-        <div class="section">
-          <h2 class="section-title">Organic waste: the Thai challenge</h2>
+        <div class="part">
+          <h2 class="part-h">Organic waste: the Thai challenge</h2>
           <p class="section-sub">
             Most Thai municipalities don't collect organic waste separately yet.
             You process it at home — and Thailand's heat actually accelerates
@@ -627,7 +581,7 @@
           </p>
         </div>
 
-        <div class="section">
+        <div class="part">
           <div class="featured-card">
             <div class="featured-tag">Recommended for Thai homes</div>
             <h3>Bokashi composting · <span lang="th">โบกาฉิ</span></h3>
@@ -670,8 +624,8 @@
           </div>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Bokashi vs alternatives</h2>
+        <div class="part">
+          <h2 class="part-h">Bokashi vs alternatives</h2>
           <table class="data-table compare-table" role="table">
             <caption class="sr-only">Bokashi compared with a compost pile and a worm farm</caption>
             <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Feature</th><th scope="col" role="columnheader" class="c-bokashi">Bokashi</th><th scope="col" role="columnheader" class="c-compost">Compost pile</th><th scope="col" role="columnheader" class="c-worm">Worm farm</th></tr></thead>
@@ -686,8 +640,8 @@
           </table>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Can't compost at home?</h2>
+        <div class="part">
+          <h2 class="part-h">Can't compost at home?</h2>
           <div class="card-grid cols-3">
             <div class="card">
               <h3>Freeze &amp; donate</h3>
@@ -718,8 +672,8 @@
 
       <!-- ══════════════════ OUTBOUND ══════════════════ -->
       <section class="subpanel" id="sub-outbound" role="tabpanel" aria-labelledby="subtab-outbound" tabindex="-1" hidden>
-        <div class="section">
-          <h2 class="section-title">The mix-back problem — and the fix</h2>
+        <div class="part">
+          <h2 class="part-h">The mix-back problem — and the fix</h2>
           <p class="section-sub">
             The core challenge: collectors dump everything into one truck. The
             solution is to remove your valuable streams from municipal
@@ -732,39 +686,39 @@
           </div>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Outbound routes by stream</h2>
+        <div class="part">
+          <h2 class="part-h">Outbound routes by stream</h2>
           <div class="route-list">
             <div class="route-row">
-              <span class="dot" style="background: #3b6d11"></span>
+              <span class="dot" data-bin="organic"></span>
               <span class="route-stream">Organic</span>
               <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Bokashi bucket or home compost</span>
               <span class="badge-success">Zero municipal contact</span>
             </div>
             <div class="route-row">
-              <span class="dot" style="background: #ba7517"></span>
+              <span class="dot" data-bin="recycle"></span>
               <span class="route-stream">Paper</span>
               <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Saleng / <span lang="th">ธนาคารขยะ</span></span>
               <span class="badge-success">Sells for 3–8 ฿/kg</span>
             </div>
             <div class="route-row">
-              <span class="dot" style="background: #ef9f27"></span>
+              <span class="dot" data-bin="recycle"></span>
               <span class="route-stream">Recyclables</span>
               <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Saleng / GEPP / WONGPANit</span>
               <span class="badge-success">Aluminium 30–50 ฿/kg</span>
             </div>
             <div class="route-row">
-              <span class="dot" style="background: #185fa5"></span>
+              <span class="dot" data-bin="general"></span>
               <span class="route-stream">Residual</span>
               <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Municipal truck (blue bag only)</span>
               <span class="badge-neutral">True non-recyclables only</span>
             </div>
             <div class="route-row">
-              <span class="dot" style="background: #b4520e"></span>
+              <span class="dot" data-bin="hazard"></span>
               <span class="route-stream">Hazardous</span>
               <span class="route-arrow" aria-hidden="true">→</span>
               <span class="route-dest">Big C / HomePro / <span lang="th">อบต</span>. day</span>
@@ -773,8 +727,8 @@
           </div>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">
+        <div class="part">
+          <h2 class="part-h">
             If you must use the municipal truck for all bags
           </h2>
           <div class="card-grid cols-2">
@@ -813,8 +767,8 @@
           </div>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Thailand recycling apps &amp; services</h2>
+        <div class="part">
+          <h2 class="part-h">Thailand recycling apps &amp; services</h2>
           <div class="app-grid">
             <div class="app-card">
               <div class="app-name">GEPP · <span lang="th">เก็บ</span></div>
@@ -850,16 +804,16 @@
 
       <!-- ══════════════════ PENALTY ══════════════════ -->
       <section class="subpanel" id="sub-rules" role="tabpanel" aria-labelledby="subtab-rules" tabindex="-1" hidden>
-        <div class="section">
-          <h2 class="section-title">Household compliance system</h2>
+        <div class="part">
+          <h2 class="part-h">Household compliance system</h2>
           <p class="section-sub">
             Behaviour change requires structure. The fine system is light enough
             not to cause conflict, heavy enough to make people think twice.
           </p>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Violation rules</h2>
+        <div class="part">
+          <h2 class="part-h">Violation rules</h2>
           <div class="penalty-table">
             <div class="pen-row">
               <span class="pen-icon warn" aria-hidden="true">!</span><span class="sr-only">Warning: </span>
@@ -913,8 +867,8 @@
           </div>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Reward system</h2>
+        <div class="part">
+          <h2 class="part-h">Reward system</h2>
           <div class="reward-grid">
             <div class="reward-card">
               <div class="reward-star" aria-hidden="true">&#9733;</div>
@@ -943,8 +897,8 @@
           </div>
         </div>
 
-        <div class="section">
-          <h2 class="section-title">Onboarding checklist</h2>
+        <div class="part">
+          <h2 class="part-h">Onboarding checklist</h2>
           <div class="checklist" data-store="hwms.checklist.v1" data-label="Onboarding">
             <label class="check-item"
               ><input type="checkbox" data-key="family-meeting" /><span
@@ -986,8 +940,8 @@
 
       <!-- ══════════════════ ROADMAP ══════════════════ -->
       <section class="subpanel" id="sub-roadmap" role="tabpanel" aria-labelledby="subtab-roadmap" tabindex="-1" hidden>
-        <div class="section">
-          <h2 class="section-title">4-week implementation roadmap</h2>
+        <div class="part">
+          <h2 class="part-h">4-week implementation roadmap</h2>
           <p class="section-sub">
             Start simple: organic, recyclables, residual, and the hazardous box
             in week one. Bundle paper separately from week two, once the
@@ -1051,8 +1005,8 @@
           </div>
         </div>
 
-        <div class="section" style="margin-top: 2rem">
-          <h2 class="section-title">Ongoing maintenance</h2>
+        <div class="part">
+          <h2 class="part-h">Ongoing maintenance</h2>
           <div class="maint-grid">
             <div class="maint-card">
               <div class="maint-freq">Weekly</div>
@@ -1096,8 +1050,8 @@
 
       <!-- ══════════════════ LABELS ══════════════════ -->
       <section class="subpanel" id="sub-labels" role="tabpanel" aria-labelledby="subtab-labels" tabindex="-1" hidden>
-        <div class="section">
-          <h2 class="section-title">Printable Thai labels</h2>
+        <div class="part">
+          <h2 class="part-h">Printable Thai labels</h2>
           <p class="section-sub">
             Print, laminate, and attach above each bin. Bilingual — Thai
             household members and helpers can both read them.
@@ -1111,7 +1065,7 @@
           </div>
 
           <div class="label-row-item" style="--accent: #3b6d11">
-            <div class="lr-swatch" style="background: #3b6d11"></div>
+            <div class="lr-swatch" data-bin="organic"></div>
             <div class="lr-body">
               <div class="lr-title">
                 <span lang="th">ถังสีเขียว</span> — <span lang="th">ขยะเปียก</span> / <span lang="th">เศษอาหาร</span>
@@ -1127,7 +1081,7 @@
           </div>
 
           <div class="label-row-item" style="--accent: #ba7517">
-            <div class="lr-swatch" style="background: #ba7517"></div>
+            <div class="lr-swatch" data-bin="recycle"></div>
             <div class="lr-body">
               <div class="lr-title">
                 <span lang="th">ถาดกระดาษ</span> — <span lang="th">กระดาษ</span> / <span lang="th">กล่องกระดาษ</span>
@@ -1141,7 +1095,7 @@
           </div>
 
           <div class="label-row-item" style="--accent: #ef9f27">
-            <div class="lr-swatch" style="background: #ef9f27"></div>
+            <div class="lr-swatch" data-bin="recycle"></div>
             <div class="lr-body">
               <div class="lr-title">
                 <span lang="th">ถังสีเหลือง</span> — <span lang="th">ขยะรีไซเคิล</span>
@@ -1157,7 +1111,7 @@
           </div>
 
           <div class="label-row-item" style="--accent: #185fa5">
-            <div class="lr-swatch" style="background: #185fa5"></div>
+            <div class="lr-swatch" data-bin="general"></div>
             <div class="lr-body">
               <div class="lr-title">
                 <span lang="th">ถังสีน้ำเงิน</span> — <span lang="th">ขยะทั่วไป</span>
@@ -1171,7 +1125,7 @@
           </div>
 
           <div class="label-row-item" style="--accent: #b4520e">
-            <div class="lr-swatch" style="background: #b4520e"></div>
+            <div class="lr-swatch" data-bin="hazard"></div>
             <div class="lr-body">
               <div class="lr-title">
                 <span lang="th">กล่องสีส้ม</span> — <span lang="th">ขยะอันตราย</span>
@@ -1193,8 +1147,8 @@
           </div>
         </div>
 
-        <div class="section" style="margin-top: 2rem">
-          <h2 class="section-title">Bag tags for collection day</h2>
+        <div class="part">
+          <h2 class="part-h">Bag tags for collection day</h2>
           <p class="section-sub">
             Print on cardstock, laminate or wrap in tape, punch a hole, tie to
             bag handle with string. Makes stream intent unambiguous to any
