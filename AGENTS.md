@@ -14,3 +14,9 @@ not a separate workflow guide.
 ## Local workflow
 
 - After `graphify update .`, run `python3 graphify-out/refresh_project_links.py` and `graphify cluster-only .` to restore source-checked README/HTML feature links and page links to app.js, style.css, browser storage, Google Fonts, and the published site.
+
+## Agents
+
+This project's specialists live in `.claude/agents/` and run on the tiers in the workspace [ROLES.md](../../ROLES.md); the department lead hands them work.
+
+- `hwms-researcher`: Researcher for the Household Waste Management System. Use to source or recheck a figure, rule or fee (Thai and German waste rules, Bangkok fees, recycling rates) and record it in the Sources and figures appendix.
