@@ -367,7 +367,7 @@
     ["น้ำแกง น้ำซุป", "soup, curry liquid", "organic", "Pour the liquid off through a strainer; solids go in the green bin."],
     ["ขวดพลาสติก ขวดน้ำ", "plastic bottles, water bottles, PET", "sell", "Empty and crush."],
     ["ขวดแก้ว โหลแก้ว", "glass bottles, jars", "sell", "Empty and rinse."],
-    ["กระป๋องอลูมิเนียม กระป๋องเหล็ก", "aluminium cans, tin cans, metal cans", "sell", "The best price: about 62 baht/kg at an aggregator (Nov 2026)."],
+    ["กระป๋องอลูมิเนียม กระป๋องเหล็ก", "aluminium cans, tin cans, metal cans", "sell", "The best price: about 58 baht/kg at an aggregator (16 Dec 2026, Sources row 49)."],
     ["กระดาษ หนังสือพิมพ์ กระดาษเขียน", "paper, newspaper, office paper", "sell", "Keep dry."],
     ["กล่องกระดาษ ลัง", "cardboard boxes, shipping boxes", "sell", "Flatten."],
     ["น้ำมันพืชใช้แล้ว", "used cooking oil", "sell", "Cool it, pour into a sealed bottle; buyers pay for it. Never down the sink."],
