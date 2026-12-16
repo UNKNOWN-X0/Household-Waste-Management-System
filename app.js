@@ -234,7 +234,7 @@
   function observeRevealTargets() {
     document
       .querySelectorAll(
-        ".card, .week-card, .maint-card",
+        ".card",
       )
       .forEach((el) => {
         el.classList.add("reveal");

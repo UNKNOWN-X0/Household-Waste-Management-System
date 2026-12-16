@@ -332,84 +332,6 @@ body {
   color: var(--faint);
 }
 
-/* ─── Roadmap ─── */
-.week-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px;
-}
-
-.week-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.2rem;
-  box-shadow: var(--shadow);
-}
-
-.week-label {
-  font-size: 13px;
-  font-family: "IBM Plex Mono", monospace;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--green);
-  margin-bottom: 4px;
-}
-
-.week-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--text);
-  margin-bottom: 10px;
-}
-
-.week-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.week-list li {
-  font-size: 13px;
-  color: var(--muted);
-  padding-left: 14px;
-  position: relative;
-  line-height: 1.45;
-}
-
-.week-list li::before {
-  content: "–";
-  position: absolute;
-  left: 0;
-  color: var(--faint);
-}
-
-.maint-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 14px;
-}
-
-.maint-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.2rem;
-  box-shadow: var(--shadow);
-}
-
-.maint-freq {
-  font-size: 13px;
-  font-weight: 600;
-  font-family: "IBM Plex Mono", monospace;
-  color: var(--amber-ink);
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  margin-bottom: 10px;
-}
-
 /* ─── Labels panel ─── */
 .label-poster {
   background: var(--white);
@@ -977,6 +899,14 @@ body {
   border-radius: 50%;
   background: var(--green);
 }
+.card .dot-list li {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.card .dot-list li::before {
+  top: 0.6em;
+}
 .panel a {
   color: var(--green);
   text-underline-offset: 2px;
@@ -1346,9 +1276,6 @@ body {
 .sources-table td:last-child {
   white-space: nowrap;
   color: var(--muted);
-}
-.est-row td {
-  background: var(--gray-lt);
 }
 
 /* bar chart (part 5): an HTML table drawn as bars, so it wraps, prints and reads as data */
