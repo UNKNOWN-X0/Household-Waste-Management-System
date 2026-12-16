@@ -49,11 +49,33 @@ jobs:
           done < <(grep -oE '(src|href)="[^"#:]+"' index.html | sed -E 's/^[a-z]+="//; s/"$//' | sort -u)
           exit "$missing"
 
+  # The browser suite (#20) in Playwright's own image, which already holds
+  # Chromium, WebKit and their system packages. Keep the tag in step with the
+  # pinned @playwright/test in tests/browser/package.json.
+  browser:
+    runs-on: ubuntu-latest
+    container:
+      image: mcr.microsoft.com/playwright:v1.65.0-noble
+      options: --ipc=host
+    defaults:
+      run:
+        working-directory: tests/browser
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm ci
+      - run: npx playwright test
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: tests/browser/playwright-report
+          retention-days: 7
+
   # Publishes the site with GitHub Pages' own workflow deploy (no Jekyll),
   # only after the checks pass on main.
   deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: checks
+    needs: [checks, browser]
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -66,11 +88,11 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v7
-      - name: Stage the site (tracked files minus tooling, docs, card source and agent data)
+      - name: Stage the site (tracked files minus tooling, tests, docs, card source and agent data)
         run: |
           mkdir -p _site
           git ls-files -z \
-            | grep -zvE '^(\.|graphify-out/|assets/og/)|^[^/]+\.md$' \
+            | grep -zvE '^(\.|graphify-out/|assets/og/|tests/)|^[^/]+\.md$' \
             | xargs -0 cp --parents -t _site
           find _site -type f | sort
       - uses: actions/configure-pages@v6

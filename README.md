@@ -83,11 +83,17 @@ The two checklists remember their ticks in the browser's local storage, under th
 
 ### Deploy
 
-`.github/workflows/checks.yml` checks every pull request (workflow lint, script syntax, every local file the page links to exists). On `main` it then publishes the site to GitHub Pages straight from the workflow, with no Jekyll build. Only the page and its assets ship; docs, `graphify-out/`, `assets/og/`, and dot-folders stay out.
+`.github/workflows/checks.yml` checks every pull request (workflow lint, script syntax, every local file the page links to exists). The `browser` job runs the suite below; on `main`, once both pass, it publishes the site to GitHub Pages straight from the workflow, with no Jekyll build. Only the page and its assets ship; docs, `tests/`, `graphify-out/`, `assets/og/`, and dot-folders stay out.
 
 ## Tests
 
-No automated tests yet. The workspace BrowserTests smoke suite checks that the page loads, Thai text is marked `lang="th"`, and the share-card tags and icons point at files that load.
+The browser suite in `tests/browser` runs the page in Chromium and WebKit (the owner browses in Safari) at desktop width, plus a 390 px phone project in both engines for the tests tagged `@layout`. It serves the repository root with a small Node server (`serve.mjs`, 127.0.0.1 only), so it needs no dependency but Playwright.
+
+```sh
+cd tests/browser && npm ci && npx playwright install chromium webkit && npx playwright test
+```
+
+It covers Phase 1 (finder, contents bar and deep links, questions, starter checklist, print, PDF link, the language switch), Phase 2 (every hash and the old links, Back/Forward, the onboarding checklist and its `check_N` migration), the Phase tabs' ARIA roles, no sideways scroll at 390 px in both languages, and, in every test, no script or console errors and no request outside the site. Tests use ids, roles and attributes rather than wording, so content edits do not break them. The `browser` job in `checks.yml` runs the same suite in Playwright's container image, and `deploy` waits for it. The workspace BrowserTests smoke suite still checks that the page loads, Thai text is marked `lang="th"`, and the share-card tags and icons point at files that load.
 
 ## Project structure
 
@@ -102,6 +108,7 @@ assets/og-image.png Share preview card (1200 × 630) for og:image
 assets/icon.svg     Site icon; favicon-32.png and apple-touch-icon.png are rendered from it
 assets/og/          Card source (card.html) and render.mjs, which re-renders the PNGs
 assets/print/       waste-sorting-guide.pdf, the printable sign people download (A4, Thai and English)
+tests/browser/      Playwright suite (specs/, serve.mjs, playwright.config.js); its own package.json and lock file
 ```
 
 After changing the card or icon, run `node assets/og/render.mjs` (it uses the workspace BrowserTests Playwright install). The `og:url` and `og:image` tags hold absolute GitHub Pages URLs; update them if the site moves.
