@@ -1081,123 +1081,166 @@
       <!-- ══════════════════ LABELS ══════════════════ -->
       <section class="subpanel" id="sub-labels" role="tabpanel" aria-labelledby="subtab-labels" tabindex="-1" hidden>
         <div class="part">
-          <h2 class="part-h">Printable Thai labels</h2>
+          <h2 class="part-h"><span lang="th">บ้านนี้แยกขยะ</span> · Five labels for the bins</h2>
           <p class="section-sub">
-            Print, laminate, and attach above each bin. Bilingual — Thai
-            household members and helpers can both read them.
+            Print, laminate and tape one above each bin. The colours are the
+            ones Phase 1 uses, and the names match the Streams tab. The lists
+            are in Thai for family members and helpers.
           </p>
           <button class="print-btn" type="button" data-print>Print the labels and bag tags</button>
         </div>
 
-        <div class="label-poster">
-          <div class="poster-title">
-            <span lang="th">บ้านนี้แยกขยะ</span> — This house separates waste
-          </div>
-
-          <div class="label-row-item" style="--accent: #3b6d11">
-            <div class="lr-swatch" data-bin="organic"></div>
-            <div class="lr-body">
-              <div class="lr-title">
-                <span lang="th">ถังสีเขียว</span> — <span lang="th">ขยะเปียก</span> / <span lang="th">เศษอาหาร</span>
-                <span class="lr-en">Green bin · Organic</span>
+        <div class="bin-grid">
+          <article class="bin-card bin-organic">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12 22c0-5 3-8 8-8 0 5-3 8-8 8zm0 0l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div>
+                <h3><span lang="th">ขยะอินทรีย์</span><span class="bin-en">1 Food</span></h3>
               </div>
-              <div class="lr-yes">
-                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">เศษอาหาร ข้าว กับข้าว เปลือกผลไม้ เศษผัก กากกาแฟ เปลือกไข่ กระดูก ใบไม้</span>
-              </div>
-              <div class="lr-no">
-                <span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">น้ำแกง น้ำมัน ถุงพลาสติก</span> (<span lang="th">เทน้ำออกก่อน</span>)
-              </div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="dot-list bin-plain">
+                <li lang="th">เศษอาหาร ข้าว กับข้าว</li>
+                <li lang="th">เปลือกผลไม้ เศษผัก</li>
+                <li lang="th">กากกาแฟ ใบชา</li>
+                <li lang="th">เปลือกไข่ กระดูก</li>
+                <li lang="th">ใบไม้ กิ่งไม้เล็ก</li>
+              </ul>
+              <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+              <ul class="bin-not-list">
+                <li lang="th">ถุงพลาสติก ซองซอส</li>
+                <li lang="th">ทิชชู่ ตะเกียบ ไม้เสียบ</li>
+                <li lang="th">น้ำแกง น้ำซุป (เทออกก่อน)</li>
+              </ul>
             </div>
-          </div>
-
-          <div class="label-row-item" style="--accent: #ba7517">
-            <div class="lr-swatch" data-bin="recycle"></div>
-            <div class="lr-body">
-              <div class="lr-title">
-                <span lang="th">ถาดกระดาษ</span> — <span lang="th">กระดาษ</span> / <span lang="th">กล่องกระดาษ</span>
-                <span class="lr-en">Paper basket · Paper &amp; cardboard</span>
+          </article>
+          <article class="bin-card bin-recycle">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 20a3.5 3.5 0 1 1 6 0M19 20l-1.5-1.5M19 20l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div>
+                <h3><span lang="th">ขยะขายได้</span><span class="bin-en">2 Sell</span></h3>
               </div>
-              <div class="lr-yes">
-                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">หนังสือพิมพ์ กล่องกระดาษ ลัง กระดาษเขียน กระดาษห่อ</span>
-              </div>
-              <div class="lr-no"><span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">กระดาษเปียก กระดาษเคลือบ กล่องนม</span></div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="dot-list bin-plain">
+                <li lang="th">ขวดพลาสติก ขวดแก้ว</li>
+                <li lang="th">กระป๋องอลูมิเนียม กระป๋องเหล็ก</li>
+                <li lang="th">กระดาษ กล่องกระดาษ (พับแบน)</li>
+                <li lang="th">น้ำมันพืชใช้แล้ว (ขวดปิดฝา)</li>
+              </ul>
+              <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+              <ul class="bin-not-list">
+                <li lang="th">ของเปื้อนอาหาร เปียก มัน</li>
+                <li lang="th">กล่องโฟม</li>
+                <li lang="th">กล่องนม ถุงพลาสติก (ส่งต่อ)</li>
+              </ul>
+              <p class="bin-where" lang="th">ล้างแล้ว ตากแห้ง</p>
             </div>
-          </div>
-
-          <div class="label-row-item" style="--accent: #ef9f27">
-            <div class="lr-swatch" data-bin="recycle"></div>
-            <div class="lr-body">
-              <div class="lr-title">
-                <span lang="th">ถังสีเหลือง</span> — <span lang="th">ขยะรีไซเคิล</span>
-                <span class="lr-en">Yellow bin · Recyclables</span>
+          </article>
+          <article class="bin-card bin-recycle bin-dropoff">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 20a3.5 3.5 0 1 1 6 0M19 20l-1.5-1.5M19 20l1.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div>
+                <h3><span lang="th">ขยะส่งต่อ</span><span class="bin-en">3 Drop-off</span></h3>
               </div>
-              <div class="lr-yes">
-                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">ขวดพลาสติก กระป๋อง ขวดแก้ว กล่องนม ล้างแล้ว ตากแห้ง</span>
-              </div>
-              <div class="lr-no">
-                <span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">โฟม หลอด ถุงขนม บรรจุภัณฑ์หลายชั้น</span>
-              </div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="dot-list bin-plain">
+                <li lang="th">กล่องนม กล่องเครื่องดื่ม</li>
+                <li lang="th">ถุงพลาสติกสะอาด</li>
+                <li lang="th">แก้วพลาสติก</li>
+                <li lang="th">กล่องเดลิเวอรี่</li>
+              </ul>
+              <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+              <ul class="bin-not-list">
+                <li lang="th">เศษอาหารติดอยู่</li>
+                <li lang="th">โฟม ซองขนม</li>
+                <li lang="th">ขวด กระป๋อง (ขายได้)</li>
+              </ul>
+              <p class="bin-where" lang="th">ล้างแล้ว</p>
             </div>
-          </div>
-
-          <div class="label-row-item" style="--accent: #185fa5">
-            <div class="lr-swatch" data-bin="general"></div>
-            <div class="lr-body">
-              <div class="lr-title">
-                <span lang="th">ถังสีน้ำเงิน</span> — <span lang="th">ขยะทั่วไป</span>
-                <span class="lr-en">Blue bin · Residual waste</span>
+          </article>
+          <article class="bin-card bin-general">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M13 15l6 8M19 15l-6 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <div>
+                <h3><span lang="th">ขยะทั่วไป</span><span class="bin-en">4 General</span></h3>
               </div>
-              <div class="lr-yes">
-                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">ทิชชู่ ผ้าอ้อม ถุงขนม โฟม ซากเซรามิก ฝุ่น ขี้แมว</span>
-              </div>
-              <div class="lr-no"><span aria-hidden="true">❌</span> <span lang="th">ห้าม</span>: <span lang="th">ขยะอันตราย ขยะรีไซเคิล</span></div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="dot-list bin-plain">
+                <li lang="th">ซองขนม ซองบะหมี่กึ่งสำเร็จรูป</li>
+                <li lang="th">กล่องโฟม</li>
+                <li lang="th">ทิชชู่ ผ้าเปียก ผ้าอ้อม</li>
+                <li lang="th">ถุงพลาสติกเปื้อนอาหาร</li>
+                <li lang="th">หลอดดูด ช้อนส้อมพลาสติก แก้วกระดาษเคลือบ</li>
+              </ul>
+              <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+              <ul class="bin-not-list">
+                <li lang="th">เศษอาหาร</li>
+                <li lang="th">ถ่านไฟฉาย หลอดไฟ กระป๋องสเปรย์</li>
+                <li lang="th">ขวด กระป๋องที่สะอาด</li>
+              </ul>
+              <p class="bin-where" lang="th">ไม่แน่ใจ? ทิ้งที่นี่</p>
             </div>
-          </div>
-
-          <div class="label-row-item" style="--accent: #b4520e">
-            <div class="lr-swatch" data-bin="hazard"></div>
-            <div class="lr-body">
-              <div class="lr-title">
-                <span lang="th">กล่องสีส้ม</span> — <span lang="th">ขยะอันตราย</span>
-                <span class="lr-en">Orange box · Hazardous</span>
+          </article>
+          <article class="bin-card bin-hazard">
+            <header class="bin-head">
+              <svg class="bin-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 9h18M13 9V6h6v3M9 9l1.5 18h11L23 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 13l4 8h-8z M16 16v2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <div>
+                <h3><span lang="th">ขยะอันตราย</span><span class="bin-en">5 Hazardous</span></h3>
               </div>
-              <div class="lr-yes">
-                <span aria-hidden="true">✅</span><span class="sr-only">Yes: </span> <span lang="th">ถ่านไฟฉาย หลอดไฟ กระป๋องสเปรย์ ยาหมดอายุ สีทา สารเคมี</span>
-              </div>
-              <div class="lr-no">
-                → <span lang="th">นำไปทิ้งที่จุดรับขยะอันตราย</span> (Big C / HomePro / <span lang="th">อบต</span>.)
-                <span lang="th">เดือนละครั้ง</span>
-              </div>
+            </header>
+            <div class="bin-body">
+              <div class="bin-put"><span lang="th">ทิ้งได้</span> · Put in</div>
+              <ul class="dot-list bin-plain">
+                <li lang="th">ถ่านไฟฉาย แบตเตอรี่ (พันเทปที่ขั้ว)</li>
+                <li lang="th">หลอดไฟ หลอดฟลูออเรสเซนต์</li>
+                <li lang="th">กระป๋องสเปรย์</li>
+                <li lang="th">สี ทินเนอร์ ภาชนะสารเคมี</li>
+                <li lang="th">ยาหมดอายุ สายชาร์จ อุปกรณ์ไฟฟ้าชิ้นเล็ก</li>
+              </ul>
+              <div class="bin-not"><span lang="th">ห้ามทิ้ง</span> · Not this</div>
+              <ul class="bin-not-list">
+                <li lang="th">หน้ากากอนามัย เข็มฉีดยา ผ้าพันแผล (ขยะติดเชื้อ ใส่ถุงปิดและติดป้าย)</li>
+              </ul>
+              <p class="bin-where" lang="th">วางบนที่สูง ห่างเด็ก</p>
             </div>
-          </div>
-
-          <div class="poster-footer">
-            <span lang="th">กรุณาแยกก่อนทิ้ง</span> — Please sort before throwing away &nbsp;·&nbsp;
-            <span lang="th">ขอบคุณค่ะ</span> / <span lang="th">ครับ</span>
-          </div>
+          </article>
         </div>
+        <p class="note"><span lang="th">กรุณาแยกก่อนทิ้ง ขอบคุณค่ะ / ครับ</span> · Please sort before you throw away.</p>
 
         <div class="part">
-          <h2 class="part-h">Bag tags for collection day</h2>
+          <h2 class="part-h">Bag tags for the day a bag leaves</h2>
           <p class="section-sub">
-            Print on cardstock, laminate or wrap in tape, punch a hole, tie to
-            bag handle with string. Makes stream intent unambiguous to any
-            collector.
+            Print on cardstock, laminate or wrap in tape, punch a hole and tie
+            one to the handle of each bag that leaves the house, so anyone who
+            handles it knows what is inside.
           </p>
           <div class="tag-grid">
-            <div class="bag-tag" style="border-color: #3b6d11; color: #3b6d11">
-              <div class="tag-th"><span lang="th">ขยะเปียก</span> – <span lang="th">สำหรับทำปุ๋ย</span></div>
-              <div class="tag-en">Organic waste — for composting</div>
+            <div class="bag-tag bin-organic">
+              <div class="tag-th"><span lang="th">ขยะอินทรีย์</span> – <span lang="th">เฉพาะเศษอาหาร</span></div>
+              <div class="tag-en">Food waste, food only</div>
             </div>
-            <div class="bag-tag" style="border-color: #ef9f27; color: #854f0b">
-              <div class="tag-th"><span lang="th">ขยะรีไซเคิล</span> – <span lang="th">แยกแล้ว กรุณาอย่าเทรวม</span></div>
-              <div class="tag-en">
-                Recyclable waste — already sorted, please do not mix
-              </div>
+            <div class="bag-tag bin-recycle">
+              <div class="tag-th"><span lang="th">ขยะขายได้</span> – <span lang="th">ล้างแล้ว แห้งแล้ว</span></div>
+              <div class="tag-en">Sell: clean and dry</div>
             </div>
-            <div class="bag-tag" style="border-color: #185fa5; color: #185fa5">
-              <div class="tag-th"><span lang="th">ขยะทั่วไป</span> – <span lang="th">ถุงสีน้ำเงิน</span></div>
-              <div class="tag-en">General waste — blue bag</div>
+            <div class="bag-tag bin-recycle bin-dropoff">
+              <div class="tag-th"><span lang="th">ขยะส่งต่อ</span> – <span lang="th">ล้างแล้ว</span></div>
+              <div class="tag-en">Drop-off: rinsed</div>
+            </div>
+            <div class="bag-tag bin-general">
+              <div class="tag-th"><span lang="th">ขยะทั่วไป</span></div>
+              <div class="tag-en">General waste</div>
+            </div>
+            <div class="bag-tag bin-hazard">
+              <div class="tag-th"><span lang="th">ขยะอันตราย</span> – <span lang="th">ปิดผนึกแล้ว</span></div>
+              <div class="tag-en">Hazardous: sealed</div>
             </div>
           </div>
         </div>
