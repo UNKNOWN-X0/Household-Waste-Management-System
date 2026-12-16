@@ -20,6 +20,7 @@ The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its fiv
 - **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (eleven sourced answers to the usual reasons Thai households don't sort, from "the truck mixes it again" to "it isn't worth the money" and condos); and why four bins work, with a chart of recycling rates against how many bins households sort into (Germany, Taiwan, Seoul, Japan). A contents bar stays at the top, marks the part you are reading, and jumps to each; phones get a "Top" button.
 - **Sources and figures:** an appendix listing every changing figure on both phases with where it appears, its source, and when it was checked; unsourced figures in the older Phase 2 tabs are labelled estimates.
 - **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour.
+- **Printable sign (PDF):** `assets/print/waste-sorting-guide.pdf`, the owner's tested guide (A4, four pages, Thai and English), one copy per bin or one on the fridge. A "Download the printable sign (PDF)" link sits in the Phase 1 intro, in part 2 under "Label every bin", and in the starter checklist.
 
 **Phase 2 · 5 Streams**, as sub-tabs:
 
@@ -96,6 +97,7 @@ fonts/              Self-hosted Sarabun and IBM Plex Mono (woff2), fonts.css, an
 assets/og-image.png Share preview card (1200 × 630) for og:image
 assets/icon.svg     Site icon; favicon-32.png and apple-touch-icon.png are rendered from it
 assets/og/          Card source (card.html) and render.mjs, which re-renders the PNGs
+assets/print/       waste-sorting-guide.pdf, the printable sign people download (A4, Thai and English)
 ```
 
 After changing the card or icon, run `node assets/og/render.mjs` (it uses the workspace BrowserTests Playwright install). The `og:url` and `og:image` tags hold absolute GitHub Pages URLs; update them if the site moves.
