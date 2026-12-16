@@ -297,88 +297,6 @@ body {
 
 
 
-/* ─── Outbound ─── */
-.rule-box {
-  background: var(--green-lt);
-  border: 1px solid rgba(59, 109, 17, 0.3);
-  border-radius: var(--radius);
-  padding: 14px 18px;
-  font-size: 15px;
-  color: var(--green);
-  margin-top: 1rem;
-  line-height: 1.5;
-}
-
-.rule-label {
-  display: block;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 4px;
-  font-family: "IBM Plex Mono", monospace;
-}
-
-.route-list {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-}
-
-.route-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 11px 16px;
-  border-bottom: 1px solid var(--border);
-  font-size: 14px;
-  flex-wrap: wrap;
-}
-.route-row:last-child {
-  border-bottom: none;
-}
-
-.route-stream {
-  font-weight: 500;
-  min-width: 90px;
-}
-.route-arrow {
-  color: var(--faint);
-}
-.route-dest {
-  flex: 1;
-  color: var(--muted);
-}
-
-.app-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 12px;
-}
-
-.app-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1rem 1.1rem;
-  box-shadow: var(--shadow);
-}
-
-.app-name {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text);
-  margin-bottom: 4px;
-}
-
-.app-desc {
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 1.55;
-}
-
 /* ─── Penalty ─── */
 .penalty-table {
   background: var(--white);
@@ -795,15 +713,6 @@ body {
   }
   .data-table td:first-child::before {
     content: none;
-  }
-
-
-  .route-row {
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .route-dest {
-    width: 100%;
   }
 }
 
