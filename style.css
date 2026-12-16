@@ -112,9 +112,8 @@ body {
   padding: 0 1.5rem 4rem;
 }
 
-/* panels and sub-panels are shown and hidden with the hidden attribute */
-.panel:focus,
-.subpanel:focus {
+/* panels are shown and hidden with the hidden attribute */
+.panel:focus {
   outline: none;
 }
 
@@ -385,10 +384,18 @@ body {
   .subnav {
     display: none !important;
   }
-  /* a [data-print] button prints only the panel and sub-panel that hold it */
-  body.print-only .panel:not(.print-target),
-  body.print-only .subpanel:not(.print-target) {
+  /* a [data-print] button prints only the panel that holds it, or, inside a
+     part (Phase 2 Labels), only that part */
+  body.print-only .panel:not(.print-target) {
     display: none !important;
+  }
+  .print-part > .page-intro,
+  .print-part > .part:not(.print-target),
+  .print-part > .to-top {
+    display: none !important;
+  }
+  .print-part .print-target > .part-h .part-num {
+    display: none;
   }
   .reveal {
     opacity: 1 !important;
@@ -404,12 +411,10 @@ body {
   .data-table tr {
     break-inside: avoid;
   }
-  .panel[hidden],
-  .subpanel[hidden] {
+  .panel[hidden] {
     display: block !important;
   }
-  #panel-bins,
-  .subpanel {
+  #panel-bins {
     page-break-after: always;
   }
   body.print-only .print-target {
@@ -495,7 +500,7 @@ body {
   line-height: 1.7;
 }
 
-/* ─── Phase tabs (top) and Phase 2 sub-tabs ─── */
+/* ─── Phase tabs (top) ─── */
 .nav-tab {
   font-size: 15px;
   padding: 7px 14px;
@@ -522,10 +527,6 @@ body {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
 }
-.subpanel {
-  padding-top: 1.5rem;
-}
-
 @media (max-width: 700px) {
   .nav-inner {
     gap: 0.75rem;
@@ -588,6 +589,9 @@ body {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
+}
+.part-sub + .bin-grid {
+  margin-top: 1.5rem; /* Phase 2 Labels: the print button sits above the grid */
 }
 
 .bin-card {
@@ -974,11 +978,7 @@ body {
   letter-spacing: 0;
   color: var(--muted);
 }
-#panel-plan > .page-intro {
-  padding-bottom: 1rem;
-}
-
-/* parts: the first one in a sub-panel needs no rule above it */
+/* parts */
 .part-h {
   font-size: 1.5rem;
   font-weight: 600;
@@ -986,18 +986,11 @@ body {
   text-wrap: balance;
   margin-bottom: 0.5rem;
 }
-.subpanel > .part:first-child {
-  border-top: none;
-  margin-top: 2rem;
-  padding-top: 0;
-}
-
-/* the rail: Phase 1 contents links and Phase 2 sub-tabs are one control */
+/* the rail: one control on both phases, with scroll-spy */
 .rail ol {
   list-style: none;
 }
-.rail ol,
-.sub-tabs {
+.rail ol {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -1032,11 +1025,11 @@ body {
 .rail-item:hover {
   border-color: var(--green);
 }
-.rail-item[aria-selected="true"],
-.rail-item[aria-current="true"] {
+.rail-item[aria-current="true"],
+.panel a.rail-item[aria-current="true"] {
   background: var(--green);
   border-color: var(--green);
-  color: var(--white);
+  color: var(--white); /* white on green, as DESIGN.md says; .panel a.rail-item would win otherwise */
   font-weight: 600;
 }
 .rail .part-num {
@@ -1045,8 +1038,7 @@ body {
 }
 @media (max-width: 700px) {
   /* one row that scrolls sideways; the current pill is kept in view */
-  .rail ol,
-  .sub-tabs {
+  .rail ol {
     gap: 6px;
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -1054,8 +1046,7 @@ body {
     padding: 2px;
     margin: -2px;
   }
-  .rail ol::-webkit-scrollbar,
-  .sub-tabs::-webkit-scrollbar {
+  .rail ol::-webkit-scrollbar {
     display: none;
   }
   .rail ol > li {
@@ -1102,11 +1093,11 @@ body {
   max-width: 60ch;
 }
 
-/* Phase 1's rail bar sits under the intro, sticky like Phase 2's */
-#panel-bins > .subnav {
+/* each phase's rail bar sits under its intro, sticky */
+.panel > .subnav {
   margin-top: 1.5rem;
 }
-#panel-bins > .subnav .rail {
+.panel > .subnav .rail {
   margin-top: 0;
 }
 

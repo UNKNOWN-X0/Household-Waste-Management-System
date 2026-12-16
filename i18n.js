@@ -48,6 +48,13 @@
     "panel-bins.why-it-works": "ทำไมได้ผล",
     "panel-bins.sources": "แหล่งที่มา",
     "panel-bins.top": "ขึ้นบน",
+    "panel-plan.overview": "ภาพรวม",
+    "panel-plan.streams": "ห้าประเภท",
+    "panel-plan.food": "อาหาร",
+    "panel-plan.outlets": "ปลายทาง",
+    "panel-plan.household": "ครัวเรือน",
+    "panel-plan.roadmap": "แผนงาน",
+    "panel-plan.labels": "ป้าย",
     "panel-bins.bin-colours-follow-thailand":
       "สีถังตามแนวทางกรมควบคุมมลพิษ: เขียว อินทรีย์ · เหลือง รีไซเคิล · ส้ม อันตราย · น้ำเงิน ทั่วไป",
     "intro.sort-before-you-throw": "แยกก่อนทิ้ง",

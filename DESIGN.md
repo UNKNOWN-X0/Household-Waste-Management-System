@@ -112,7 +112,7 @@ components:
 
 The site should feel like a well-made sign taped above the bins: plain, warm and practical. The four bin colours from Thailand's Pollution Control Department do the talking, because at the bin the colour is the instruction. Everything else stays quiet: off-white paper, near-black ink, one green for actions, hairline borders and no decoration that a printed sheet could not carry.
 
-Both phases are one site. Phase 1 (the owner's four bins) set the look and Phase 2 (five Thai streams) follows it: a page intro with a Thai title over its English line, a rail of pill links under it, numbered parts separated by hairlines, and bin cards whose coloured head names the bin in Thai first. Pages are read on a phone in a kitchen and printed for the wall, so every pattern has to survive 390 px and paper.
+Both phases are one site. Phase 1 (the owner's four bins) set the look and Phase 2 (five Thai streams) follows it: one scrolling page with a page intro (a Thai title over its English line), a rail of numbered pill links under it, numbered parts separated by hairlines, and bin cards whose coloured head names the bin in Thai first. Pages are read on a phone in a kitchen and printed for the wall, so every pattern has to survive 390 px and paper.
 
 Content carries its evidence. Short claims sit in the text with their source linked inline; longer reasoning folds away in a `details` panel. Numbers that change carry a date.
 
@@ -178,11 +178,11 @@ A quiet paper-and-ink base with four loud, official bin colours and one working 
 
 ## Layout
 
-A single centred column (max 1100 px, 1.5 rem side padding). Each phase opens with a page intro, then the rail, then its parts. Parts are separated by a hairline and 3.5 rem of space, with 2.25 rem of padding above the heading; the first part in a Phase 2 sub-panel drops the rule. In-page targets keep `scroll-margin-top` clear of the sticky headers.
+A single centred column (max 1100 px, 1.5 rem side padding). Each phase opens with a page intro, then the rail, then its parts. Parts are separated by a hairline and 3.5 rem of space, with 2.25 rem of padding above the heading. Both phases use the same skeleton: `section.part` with an `h2.part-h` (number badge, Thai, then the English name), an optional `.section-sub`, then `.part-sub` blocks headed by an `h3.part-sh`, cards, bin cards and data tables. Phase 1 has five parts and an unnumbered Sources appendix; Phase 2 has seven (Overview, Streams, Food, Outlets, Household, Roadmap, Labels). In-page targets keep `scroll-margin-top` clear of the sticky headers.
 
 Grids collapse by available width, not by breakpoint lists: bin cards in two columns (one under 700 px), information cards with a 360 px minimum. Tables become one labelled card per row at 700 px and below. Nothing scrolls sideways at 390 px.
 
-Both rails sit in a sticky bar under the 52 px top nav; in-page targets keep `scroll-margin-top` (128 px) clear of both. On phones a "Top" button appears once part 2 is in view. Print hides the nav, rail, finder, questions and anything marked `no-print`.
+Each phase's rail sits in a sticky bar under the 52 px top nav; in-page targets keep `scroll-margin-top` (128 px) clear of both. On phones a "Top" button appears once part 2 is in view. Print hides the nav, rail, finder, questions and anything marked `no-print`. A `[data-print]` button prints its panel, or, when it sits inside a part (Phase 2 Labels), only that part.
 
 ## Elevation & Depth
 
@@ -203,11 +203,14 @@ Gently rounded cards (14 px) for bin cards, information cards, questions, the fi
 - **Hover / Focus:** Deep Working Green on hover; a 2 px Working Green outline offset 2 px on keyboard focus.
 
 ### Rail
-The one in-page navigation pattern. Phase 1's contents links and Phase 2's sub-tabs are the same control.
+The one in-page navigation pattern, on both phases: a list of links to parts, with scroll-spy. There are no sub-tabs; a phase never shows one part at a time.
 - **Style:** white pills, Hairline border, 40 px tall (36 px on phones), Sarabun 15 px. On desktop the pills wrap; on phones (700 px and below) they stay in one row that scrolls sideways, and the current pill is scrolled into view.
-- **States:** hover turns the border Working Green; the current item (`aria-selected` or `aria-current`) is filled Working Green with white 600 text.
-- **Sequence:** when the targets are ordered parts, each pill leads with the part's number badge; an appendix (Sources) follows without a number.
+- **States:** hover turns the border Working Green; the current item (`aria-current`) is filled Working Green with white 600 text.
+- **Sequence:** when the targets are ordered parts, each pill leads with the part's number badge (Phase 2 has seven, all numbered); an appendix (Phase 1's Sources) follows without a number.
 - **Scroll-spy:** for in-page parts, the part under the bar is marked `aria-current` as you scroll; the URL changes only when a pill is clicked.
+
+### Phase 2-only components
+Phase 1 has no equivalent for these, so Phase 2 keeps its own: the **printable label** (a bin card whose list is Thai only, with a "where" line, in Labels), the **bag tag** (`.bag-tag` in a `.tag-grid`, Labels), the plain **stream card** (a bin card with bin-coloured dots instead of Thai-over-English items, in Streams) and the **compare table** (In Germany / In Thailand / In this plan, in Overview). Everything else on Phase 2 uses the Phase 1 parts, cards, tables, notes and checklists.
 
 ### Cards / Containers
 - **Corner Style:** 14 px.

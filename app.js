@@ -73,15 +73,14 @@
 
   document.querySelectorAll(".lang-btn").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
-  // ── Phase tabs and Phase 2 sub-tabs (WAI-ARIA tabs pattern) ──
-  // Every view has its own URL: #bins for Phase 1, #overview … #labels for
-  // the Phase 2 sections, so links, reload, and Back/Forward all work.
+  // ── Phase tabs (WAI-ARIA tabs pattern) and the parts inside each phase ──
+  // Each phase is one scrolling page of numbered parts with its own rail.
+  // Every view has its own URL: #bins and #plan open a phase at the top, and a
+  // part id (#sort … #sources, #overview … #labels) opens its phase and scrolls
+  // to the part, so links, reload, and Back/Forward all work.
   const topTabs = Array.from(document.querySelectorAll("#navTabs [role=tab]"));
-  const subTabs = Array.from(document.querySelectorAll("#subTabs [role=tab]"));
-  const subIds = subTabs.map((t) => t.dataset.sub);
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const motion = () => (reduceMotion.matches ? "auto" : "smooth");
-  let lastSub = "overview";
 
   function select(tabs, current) {
     tabs.forEach((tab) => {
@@ -92,8 +91,12 @@
     });
   }
 
-  // Old Phase 2 links keep working: these hashes open the renamed tabs.
+  // Old Phase 2 links keep working: these hashes open the renamed parts.
   const oldRoutes = { organic: "food", outbound: "outlets", rules: "household" };
+  const partOf = (id) => {
+    const el = id && document.getElementById(id);
+    return el && el.matches(".panel .part") ? el : null;
+  };
 
   function show(route, { push = true, scroll = true } = {}) {
     if (oldRoutes[route]) {
@@ -101,84 +104,67 @@
       history.replaceState(null, "", "#" + route);
       push = false;
     }
-    // A Phase 1 part (#sort, #setup …) opens Phase 1 and scrolls to that part.
-    const part = route && !subIds.includes(route) && document.getElementById(route);
-    const inBins = part && part.matches("#panel-bins .part");
-    if (inBins) {
-      select(topTabs, topTabs.find((t) => t.dataset.panel === "bins"));
-      if (push && location.hash.slice(1) !== route) history.pushState(null, "", "#" + route);
+    const part = partOf(route);
+    if (!part && route !== "plan") route = "bins";
+    const phase = part ? part.closest(".panel").id.replace("panel-", "") : route;
+    select(topTabs, topTabs.find((t) => t.dataset.panel === phase));
+    if (push && location.hash.slice(1) !== route) history.pushState(null, "", "#" + route);
+    if (part) {
       requestAnimationFrame(() => part.scrollIntoView({ behavior: motion(), block: "start" }));
+      spy();
       markPart(route);
-      return;
+    } else {
+      if (scroll) window.scrollTo({ top: 0, behavior: motion() });
+      spy();
     }
-    if (route !== "bins" && !subIds.includes(route)) route = "bins";
-    const top = topTabs.find(
-      (t) => t.dataset.panel === (route === "bins" ? "bins" : "plan"),
-    );
-    select(topTabs, top);
-    if (route !== "bins") {
-      lastSub = route;
-      const sub = subTabs.find((t) => t.dataset.sub === route);
-      select(subTabs, sub);
-      sub.scrollIntoView({ behavior: motion(), inline: "nearest", block: "nearest" });
-    }
-    if (push && location.hash.slice(1) !== route) {
-      history.pushState(null, "", "#" + route);
-    }
-    if (scroll) window.scrollTo({ top: 0, behavior: motion() });
   }
 
-  topTabs.forEach((tab) =>
-    tab.addEventListener("click", () =>
-      show(tab.dataset.panel === "bins" ? "bins" : lastSub),
-    ),
-  );
-  subTabs.forEach((tab) =>
-    tab.addEventListener("click", () => show(tab.dataset.sub)),
-  );
+  topTabs.forEach((tab) => tab.addEventListener("click", () => show(tab.dataset.panel)));
 
-  // Arrow keys, Home and End move between tabs in the focused tab list only,
-  // and never with a modifier held (Alt/Cmd + arrows are browser Back/Forward).
-  function arrowKeys(tabs, routeOf) {
-    tabs.forEach((tab, i) => {
-      tab.addEventListener("keydown", (e) => {
-        if (e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
-        const next = {
-          ArrowRight: (i + 1) % tabs.length,
-          ArrowLeft: (i - 1 + tabs.length) % tabs.length,
-          Home: 0,
-          End: tabs.length - 1,
-        }[e.key];
-        if (next === undefined) return;
-        e.preventDefault();
-        show(routeOf(tabs[next]), { scroll: false });
-        tabs[next].focus();
-      });
+  // Arrow keys, Home and End move between the phase tabs, and never with a
+  // modifier held (Alt/Cmd + arrows are browser Back/Forward).
+  topTabs.forEach((tab, i) => {
+    tab.addEventListener("keydown", (e) => {
+      if (e.altKey || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      const next = {
+        ArrowRight: (i + 1) % topTabs.length,
+        ArrowLeft: (i - 1 + topTabs.length) % topTabs.length,
+        Home: 0,
+        End: topTabs.length - 1,
+      }[e.key];
+      if (next === undefined) return;
+      e.preventDefault();
+      show(topTabs[next].dataset.panel, { scroll: false });
+      topTabs[next].focus();
     });
-  }
-  arrowKeys(topTabs, (t) => (t.dataset.panel === "bins" ? "bins" : lastSub));
-  arrowKeys(subTabs, (t) => t.dataset.sub);
+  });
 
-  // Links to a Phase 1 part (the rail, "back to top", Phase 2's link to
-  // #sources) route through show() so every browser lands on the part.
+  // Links to a part or a phase (the rail, "back to top", the links between
+  // parts) route through show() so every browser lands on the part.
   document.addEventListener("click", (e) => {
     const a = e.target.closest('a[href^="#"]');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const id = a.getAttribute("href").slice(1);
-    const target = id && document.getElementById(id);
-    if (id !== "bins" && !(target && target.matches("#panel-bins .part"))) return;
+    if (id !== "bins" && id !== "plan" && !partOf(id)) return;
     e.preventDefault();
     show(id);
   });
 
-  // ── Phase 1 rail: mark the part you are reading, keep its pill in view ──
-  const railList = document.querySelector("#panel-bins .rail ol");
-  const railLinks = Array.from(document.querySelectorAll("#panel-bins .rail a"));
-  const railParts = railLinks.map((a) => document.getElementById(a.hash.slice(1)));
-  const railBar = document.querySelector("#panel-bins .subnav");
-  const toTop = document.querySelector(".to-top");
+  // ── The rails: mark the part you are reading, keep its pill in view ──
+  const rails = Array.from(document.querySelectorAll(".panel .rail")).map((nav) => {
+    const panel = nav.closest(".panel");
+    const links = Array.from(nav.querySelectorAll("a"));
+    return {
+      panel,
+      bar: nav.closest(".subnav"),
+      list: nav.querySelector("ol"),
+      links,
+      parts: links.map((a) => document.getElementById(a.hash.slice(1))),
+      toTop: panel.querySelector(".to-top"),
+      current: null,
+    };
+  });
   const phoneWidth = window.matchMedia("(max-width: 700px)");
-  let currentPart = null;
 
   function keepInView(scroller, el) {
     const box = scroller.getBoundingClientRect();
@@ -188,31 +174,35 @@
     }
   }
 
-  function markPart(id) {
-    if (id === currentPart) return;
-    currentPart = id;
-    railLinks.forEach((a) => {
-      const on = a.hash.slice(1) === id;
-      if (on) {
+  function markIn(rail, id) {
+    if (id === rail.current) return;
+    rail.current = id;
+    rail.links.forEach((a) => {
+      if (a.hash.slice(1) === id) {
         a.setAttribute("aria-current", "true");
-        keepInView(railList, a);
+        keepInView(rail.list, a);
       } else a.removeAttribute("aria-current");
     });
   }
+  const markPart = (id) => {
+    const rail = rails.find((r) => r.parts.some((p) => p.id === id));
+    if (rail) markIn(rail, id);
+  };
 
   let spyQueued = false;
   function spy() {
     spyQueued = false;
-    if (document.getElementById("panel-bins").hidden) return;
-    const line = 52 + railBar.offsetHeight + 24;
+    const rail = rails.find((r) => !r.panel.hidden);
+    if (!rail) return;
+    const line = 52 + rail.bar.offsetHeight + 24;
     let id = null;
-    railParts.forEach((part) => {
+    rail.parts.forEach((part) => {
       if (part.getBoundingClientRect().top <= line) id = part.id;
     });
     const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
-    if (atEnd) id = railParts[railParts.length - 1].id;
-    markPart(id);
-    toTop.hidden = !(phoneWidth.matches && railParts[1].getBoundingClientRect().top < window.innerHeight);
+    if (atEnd) id = rail.parts[rail.parts.length - 1].id;
+    markIn(rail, id);
+    rail.toTop.hidden = !(phoneWidth.matches && rail.parts[1].getBoundingClientRect().top < window.innerHeight);
   }
   window.addEventListener("scroll", () => {
     if (!spyQueued) { spyQueued = true; requestAnimationFrame(spy); }
@@ -330,16 +320,20 @@
   window.addEventListener("afterprint", () => {
     document.body.classList.remove("print-only");
     document
-      .querySelectorAll(".print-target")
-      .forEach((p) => p.classList.remove("print-target"));
+      .querySelectorAll(".print-target, .print-part")
+      .forEach((p) => p.classList.remove("print-target", "print-part"));
   });
 
-  // A [data-print] button prints only the panel it sits in.
+  // A [data-print] button prints only the panel it sits in (or only its part).
   document.querySelectorAll("[data-print]").forEach((btn) => {
     btn.addEventListener("click", () => {
       btn.closest(".panel").classList.add("print-target");
-      const sub = btn.closest(".subpanel");
-      if (sub) sub.classList.add("print-target");
+      // inside a part (Phase 2 Labels): print that part alone, without the intro
+      const part = btn.closest(".part");
+      if (part) {
+        part.classList.add("print-target");
+        part.closest(".panel").classList.add("print-part");
+      }
       document.body.classList.add("print-only");
       window.print();
     });
