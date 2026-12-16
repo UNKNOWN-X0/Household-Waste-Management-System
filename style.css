@@ -10,15 +10,6 @@
 :root {
   --green: #3b6d11;
   --green-lt: #eaf3de;
-  --amber: #ba7517;
-  --amber-lt: #faeeda;
-  --amber-ink: #8a560f; /* amber for text: 4.5:1 on white */
-  --yellow: #ef9f27;
-  --yellow-lt: #faf3e0;
-  --blue: #185fa5;
-  --blue-lt: #e6f1fb;
-  --red: #a32d2d;
-  --red-lt: #fcebeb;
   --gray: #5f5e5a;
   --gray-lt: #f1efe8;
 
@@ -156,9 +147,6 @@ body {
   display: grid;
   gap: 14px;
 }
-.card-grid.cols-3 {
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-}
 .card-grid.cols-2 {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
 }
@@ -183,28 +171,10 @@ body {
   color: var(--muted);
   line-height: 1.65;
 }
-
-.card-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 18px;
-  margin-bottom: 0.75rem;
-}
-.icon-green {
-  background: var(--green-lt);
-}
-.icon-amber {
-  background: var(--amber-lt);
-}
-.icon-blue {
-  background: var(--blue-lt);
+.card p + p {
+  margin-top: 0.6rem;
 }
 
-/* ─── Mapping Table ─── */
 /* ─── Data tables (mapping, comparison) ─── */
 .data-table {
   width: 100%;
@@ -236,10 +206,6 @@ body {
   margin-right: 6px;
   vertical-align: middle;
 }
-.mapping-table th:first-child,
-.mapping-table td:first-child {
-  width: 22%;
-}
 .compare-table th:first-child,
 .compare-table td:first-child {
   width: 40%;
@@ -266,14 +232,6 @@ body {
   flex-shrink: 0;
 }
 
-.dot-sm {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-
 /* ─── Mono ─── */
 .mono {
   font-family: "IBM Plex Mono", monospace;
@@ -293,314 +251,6 @@ body {
 
 
 
-
-/* ─── Organic / Bokashi ─── */
-.featured-card {
-  background: var(--white);
-  border: 2px solid var(--green);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  box-shadow: var(--shadow);
-  margin-bottom: 1.5rem;
-}
-
-.featured-tag {
-  display: inline-block;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--green);
-  background: var(--green-lt);
-  padding: 3px 10px;
-  border-radius: 20px;
-  margin-bottom: 0.75rem;
-  font-family: "IBM Plex Mono", monospace;
-}
-
-.featured-card h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 0.6rem;
-  color: var(--text);
-}
-
-.featured-card p {
-  font-size: 14px;
-  color: var(--muted);
-  margin-bottom: 1.25rem;
-  line-height: 1.65;
-}
-
-.bokashi-steps {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.bstep {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  font-size: 14px;
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-.bstep-num {
-  flex-shrink: 0;
-  width: 24px;
-  height: 24px;
-  background: var(--green);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 1px;
-}
-
-/* ─── Compare table ─── */
-.yes-cell {
-  color: var(--green);
-  font-weight: 500;
-  font-size: 13px;
-}
-.no-cell {
-  color: var(--red);
-  font-weight: 500;
-  font-size: 13px;
-}
-.warn-cell {
-  color: var(--amber-ink);
-  font-weight: 500;
-  font-size: 13px;
-}
-
-
-/* ─── Outbound ─── */
-.rule-box {
-  background: var(--green-lt);
-  border: 1px solid rgba(59, 109, 17, 0.3);
-  border-radius: var(--radius);
-  padding: 14px 18px;
-  font-size: 15px;
-  color: var(--green);
-  margin-top: 1rem;
-  line-height: 1.5;
-}
-
-.rule-label {
-  display: block;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 4px;
-  font-family: "IBM Plex Mono", monospace;
-}
-
-.route-list {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-}
-
-.route-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 11px 16px;
-  border-bottom: 1px solid var(--border);
-  font-size: 14px;
-  flex-wrap: wrap;
-}
-.route-row:last-child {
-  border-bottom: none;
-}
-
-.route-stream {
-  font-weight: 500;
-  min-width: 90px;
-}
-.route-arrow {
-  color: var(--faint);
-}
-.route-dest {
-  flex: 1;
-  color: var(--muted);
-}
-
-.app-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 12px;
-}
-
-.app-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1rem 1.1rem;
-  box-shadow: var(--shadow);
-}
-
-.app-name {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text);
-  margin-bottom: 4px;
-}
-
-.app-desc {
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-/* ─── Penalty ─── */
-.penalty-table {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow);
-}
-
-.pen-row {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--border);
-}
-.pen-row:last-child {
-  border-bottom: none;
-}
-
-.pen-icon {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 13px;
-  font-weight: 700;
-  flex-shrink: 0;
-  font-family: "IBM Plex Mono", monospace;
-}
-.pen-icon.warn {
-  background: #faeeda;
-  color: #854f0b;
-}
-.pen-icon.danger {
-  background: #fcebeb;
-  color: #791f1f;
-}
-
-.pen-info {
-  flex: 1;
-}
-.pen-name {
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--text);
-}
-.pen-eg {
-  font-size: 13px;
-  color: var(--faint);
-  margin-top: 1px;
-}
-
-.note-box {
-  background: var(--gray-lt);
-  border-radius: var(--radius-sm);
-  padding: 12px 16px;
-  font-size: 13px;
-  color: var(--muted);
-  margin-top: 10px;
-  line-height: 1.6;
-}
-
-.note-box strong {
-  color: var(--text);
-}
-
-/* ─── Badges ─── */
-.badge-success {
-  background: #eaf3de;
-  color: #3b6d11;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 20px;
-  white-space: nowrap;
-}
-.badge-warn {
-  background: #faeeda;
-  color: #854f0b;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 20px;
-  white-space: nowrap;
-}
-.badge-danger {
-  background: #fcebeb;
-  color: #791f1f;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 20px;
-  white-space: nowrap;
-}
-.badge-neutral {
-  background: #f1efe8;
-  color: #5f5e5a;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 20px;
-  white-space: nowrap;
-}
-
-/* ─── Rewards ─── */
-.reward-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 12px;
-}
-
-.reward-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.1rem;
-  text-align: center;
-  box-shadow: var(--shadow);
-}
-
-.reward-star {
-  font-size: 1.8rem;
-  margin-bottom: 8px;
-  color: var(--amber-ink);
-}
-
-.reward-cond {
-  font-size: 13px;
-  color: var(--muted);
-  margin-bottom: 6px;
-}
-.reward-prize {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text);
-}
 
 /* ─── Checklist ─── */
 .checklist {
@@ -637,163 +287,7 @@ body {
   color: var(--faint);
 }
 
-/* ─── Roadmap ─── */
-.week-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px;
-}
-
-.week-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.2rem;
-  box-shadow: var(--shadow);
-}
-
-.week-label {
-  font-size: 13px;
-  font-family: "IBM Plex Mono", monospace;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--green);
-  margin-bottom: 4px;
-}
-
-.week-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--text);
-  margin-bottom: 10px;
-}
-
-.week-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.week-list li {
-  font-size: 13px;
-  color: var(--muted);
-  padding-left: 14px;
-  position: relative;
-  line-height: 1.45;
-}
-
-.week-list li::before {
-  content: "–";
-  position: absolute;
-  left: 0;
-  color: var(--faint);
-}
-
-.maint-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 14px;
-}
-
-.maint-card {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.2rem;
-  box-shadow: var(--shadow);
-}
-
-.maint-freq {
-  font-size: 13px;
-  font-weight: 600;
-  font-family: "IBM Plex Mono", monospace;
-  color: var(--amber-ink);
-  text-transform: uppercase;
-  letter-spacing: 0.07em;
-  margin-bottom: 10px;
-}
-
 /* ─── Labels panel ─── */
-.label-poster {
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  box-shadow: var(--shadow);
-}
-
-.poster-title {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--text);
-  border-bottom: 2px solid var(--green);
-  padding-bottom: 10px;
-  margin-bottom: 14px;
-}
-
-.label-row-item {
-  display: flex;
-  gap: 14px;
-  align-items: flex-start;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border);
-}
-.label-row-item:last-of-type {
-  border-bottom: none;
-}
-
-.lr-swatch {
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  flex-shrink: 0;
-  margin-top: 3px;
-}
-
-.lr-body {
-  flex: 1;
-}
-
-.lr-title {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--text);
-  margin-bottom: 3px;
-}
-
-.lr-en {
-  font-size: 13px;
-  font-weight: 400;
-  color: var(--faint);
-  font-family: "IBM Plex Mono", monospace;
-  margin-left: 6px;
-}
-
-.lr-yes {
-  font-size: 13px;
-  color: #3b6d11;
-  margin-bottom: 2px;
-  line-height: 1.55;
-}
-
-.lr-no {
-  font-size: 13px;
-  color: #a32d2d;
-  line-height: 1.55;
-}
-
-.poster-footer {
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid var(--border);
-  font-size: 13px;
-  color: var(--faint);
-  font-family: "IBM Plex Mono", monospace;
-  text-align: center;
-}
-
 .tag-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -802,11 +296,12 @@ body {
 
 .bag-tag {
   background: var(--white);
-  border: 2px solid;
+  border: 2px solid var(--c);
   border-radius: var(--radius);
   padding: 1rem 1.2rem;
   text-align: center;
-  box-shadow: var(--shadow);
+  color: var(--ink);
+  break-inside: avoid;
 }
 
 .tag-th {
@@ -879,15 +374,6 @@ body {
   .data-table td:first-child::before {
     content: none;
   }
-
-
-  .route-row {
-    flex-wrap: wrap;
-    gap: 6px;
-  }
-  .route-dest {
-    width: 100%;
-  }
 }
 
 @media print {
@@ -913,7 +399,6 @@ body {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-  .label-row-item,
   .bag-tag,
   .card,
   .data-table tr {
@@ -1004,7 +489,8 @@ body {
 }
 
 /* Thai has stacked vowel and tone marks: give it a touch more size and leading */
-[lang="th"] {
+/* (not the <html> element: in Thai mode that carries lang="th" and would scale every rem) */
+[lang="th"]:where(:not(html)) {
   font-size: 1.06em;
   line-height: 1.7;
 }
@@ -1290,6 +776,14 @@ body {
   height: 7px;
   border-radius: 50%;
   background: var(--green);
+}
+.card .dot-list li {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.card .dot-list li::before {
+  top: 0.6em;
 }
 .panel a {
   color: var(--green);
@@ -1661,9 +1155,6 @@ body {
   white-space: nowrap;
   color: var(--muted);
 }
-.est-row td {
-  background: var(--gray-lt);
-}
 
 /* bar chart (part 5): an HTML table drawn as bars, so it wraps, prints and reads as data */
 .bar-chart {
@@ -1745,4 +1236,76 @@ body {
   .bar-chart td {
     margin-top: 4px;
   }
+}
+
+/* ─── Language switch (header): ไทย / EN ─── */
+.lang-switch {
+  display: flex;
+  flex-shrink: 0;
+  gap: 2px;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--border);
+}
+.lang-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 10px;
+  font: 400 15px "Sarabun", sans-serif;
+  color: var(--muted);
+  background: none;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.lang-btn:hover {
+  background: var(--gray-lt);
+  color: var(--text);
+}
+.lang-btn[aria-pressed="true"] {
+  background: var(--green-lt);
+  color: var(--green);
+  font-weight: 600;
+}
+.lang-btn:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  /* make room: two 44px targets plus both phase tabs must fit in 390px */
+  .nav-inner {
+    gap: 0.5rem;
+  }
+  .nav-tab {
+    padding: 7px 6px;
+  }
+  .tab-phase {
+    font-size: 11px;
+    letter-spacing: 0.02em;
+    margin-right: 3px;
+  }
+  .lang-switch {
+    padding-left: 0;
+    border-left: none;
+  }
+  .lang-btn {
+    padding: 0;
+  }
+}
+
+/* Thai mode: the saved choice is known before the body paints, so keep the
+   page hidden until app.js has swapped the text in (no flash of English). */
+html.lang-pending body {
+  visibility: hidden;
+}
+/* the phase prefix is mono for Latin; Sarabun carries the Thai */
+.tab-phase[lang="th"] {
+  font: 500 13px "Sarabun", sans-serif;
+  letter-spacing: 0;
+}
+.progress-label[lang="th"] {
+  font-family: "Sarabun", sans-serif;
+  font-size: 14px;
 }

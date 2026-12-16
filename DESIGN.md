@@ -242,6 +242,11 @@ For a comparison of a few values (part 5's recycling rates).
 ### Navigation
 The top nav is a solid, sticky white bar (no blur) with the Thai site name and two phase tabs ("PHASE 1 4 Bins", "PHASE 2 5 Streams"); the selected tab gets a Sprout Tint background and Working Green text.
 
+### Language switch
+At the right end of the top nav, after a hairline: two text buttons, "ไทย" and "EN", each at least 44 px square, styled like the phase tabs (Muted text; the pressed one has the Sprout Tint background and Working Green 600 text; `aria-pressed` carries the state). The choice is saved and sets `<html lang>`. On phones the phase tabs tighten (6 px padding, 11 px prefix) so both phases and both buttons fit at 390 px.
+
+**Thai mode.** Where English mode shows a Thai line with its English gloss (headings, bin names, bin card labels, the bag names), Thai mode shows the Thai once and drops the gloss. Body text is plain Thai at the same sizes; the Thai size and leading bump applies to the element that carries `lang="th"`, never to `<html>`. The owner's bilingual item lists keep their English glosses in both modes.
+
 ## Do's and Don'ts
 
 ### Do:

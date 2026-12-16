@@ -3,7 +3,7 @@
 [![Live site](https://img.shields.io/badge/live%20site-GitHub%20Pages-2ea44f?logo=github)](https://unknown-x0.github.io/Household-Waste-Management-System/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is four bins (hazardous, organic, recyclables, general) in the Pollution Control Department colours: the part shown to work at home within weeks. **Phase 2** takes those four bins to five Thai streams (food, sell, drop-off, general, hazardous), each with an outlet you can see. It is being reworked from an earlier German-based plan ([#27](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/27)); the Food, Outlets, Household, Roadmap, and Labels tabs still show the older plan.
+A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is four bins (hazardous, organic, recyclables, general) in the Pollution Control Department colours: the part shown to work at home within weeks. **Phase 2** takes those four bins to five Thai streams (food, sell, drop-off, general, hazardous), each with an outlet you can see. It was reworked from an earlier German-based plan ([#27](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/27)).
 
 **[Open Household Waste Management System →](https://unknown-x0.github.io/Household-Waste-Management-System/)**
 
@@ -11,26 +11,29 @@ A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is fo
 
 ## Features
 
-The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`, plus the `#sources` appendix), `#overview` … `#labels` for the Phase 2 sections.
+The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`, plus the `#sources` appendix), `#overview`, `#streams`, `#food`, `#outlets`, `#household`, `#roadmap` and `#labels` for the Phase 2 sections.
 
 **Phase 1 · 4 Bins** (`#bins`, the landing page), a working guide built from the owner's four-bin system and the research in `research/reports/German and Thai waste sorting culture.md` (workspace):
 
-- **Item finder:** type an item in Thai or English to find its bin.
+- **Thai version:** a `ไทย / EN` switch in the header shows all of Phase 1 in Thai: the intro, the five parts, the finder, the bin cards, the checklist, the tables and the sources appendix. The choice is remembered and the page opens in English the first time. Source titles and links, and the owner's bilingual item lists, stay as they are. Phase 2 is still English; it gets its own Thai issue once its rework is checked.
+- **Item finder:** type an item in Thai or English to find its bin; it searches both in either language and shows its answers in the language you chose.
 - **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
 - **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (eleven sourced answers to the usual reasons Thai households don't sort, from "the truck mixes it again" to "it isn't worth the money" and condos); and why four bins work, with a chart of recycling rates against how many bins households sort into (Germany, Taiwan, Seoul, Japan). A contents bar stays at the top, marks the part you are reading, and jumps to each; phones get a "Top" button.
-- **Sources and figures:** an appendix listing every changing figure on both phases with where it appears, its source, and when it was checked; unsourced figures in the older Phase 2 tabs are labelled estimates.
-- **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour.
+- **Sources and figures:** an appendix listing every changing figure on both phases with where it appears, its source, and when it was checked. Phase 2 carries no unsourced estimates.
+- **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour, in the language you are reading.
 - **Printable sign (PDF):** `assets/print/waste-sorting-guide.pdf`, the owner's tested guide (A4, four pages, Thai and English), one copy per bin or one on the fridge. A "Download the printable sign (PDF)" link sits in the Phase 1 intro, in part 2 under "Label every bin", and in the starter checklist.
 
 **Phase 2 · 5 Streams**, as sub-tabs:
 
 - **Overview:** what changes from Phase 1, and what the plan takes from Germany and what it leaves.
 - **Streams:** the five streams with what goes in, what does not, bin size and place, and where each one goes.
-- **Organic / Bokashi:** a four-step Bokashi guide, compared with a compost pile and a worm farm.
-- **Outbound Flow:** the anti-mixing strategy and the saleng, GEPP, and WONGPANit routes.
-- **Rules & Penalties:** violation fines, a reward system, and an onboarding checklist.
-- **4-Week Roadmap:** the setup plan, weekly and monthly maintenance, and pest control.
-- **Thai Labels:** printable bilingual bin labels and bag tags.
+- **Food** (`#food`): where food goes, ranked by evidence: Bangkok's food-waste route (six pilot districts, 2–3 times a week), a shared building food bin, home compost and a black soldier fly box (both with a yard, with the thin evidence said plainly), and Bokashi as an optional extra. The caddy and its emptying rhythm.
+- **Outlets** (`#outlets`): where each stream goes: the dated Wongpanit price board, drop-off points for low-value plastic (Nong Khaem, Magic Hands, WON), hazardous points (Bangkok's 52 district E-WASTE bins and what they refuse), the truck's cages, and waste banks.
+- **Household** (`#household`): a house agreement without fines, small roles, feedback (the blue bin shrinking, a sales jar), the condo and shared-building variant, and an onboarding checklist.
+- **Roadmap** (`#roadmap`): about two months (on average about 66 days to form a habit, Lally et al. 2010), by weeks, with missed days allowed, and short upkeep.
+- **Labels** (`#labels`): five printable bilingual labels (food, sell, drop-off, general, hazardous) in the Phase 1 colours, and bag tags. Its print button prints only that tab.
+
+The old links `#organic`, `#outbound` and `#rules` still open Food, Outlets and Household.
 
 ## Getting started
 
@@ -64,7 +67,7 @@ open Household-Waste-Management-System/index.html
 
 ## Privacy
 
-The two checklists remember their ticks in the browser's local storage, under the keys `hwms.phase1.v1` and `hwms.checklist.v1`. Nothing else is stored, and the page sends nothing anywhere: the fonts are served from the site itself (`fonts/`, SIL Open Font License), and CI fails if the page loads anything from outside the site. Source links open other sites only when you click them, without a referrer.
+The two checklists remember their ticks in the browser's local storage, under the keys `hwms.phase1.v1` and `hwms.checklist.v1`, and the language switch remembers `th` or `en` under `hwms.lang.v1`. Nothing else is stored, and the page sends nothing anywhere: the fonts are served from the site itself (`fonts/`, SIL Open Font License), and CI fails if the page loads anything from outside the site. Source links open other sites only when you click them, without a referrer.
 
 ## Development
 
@@ -91,7 +94,8 @@ No automated tests yet. The workspace BrowserTests smoke suite checks that the p
 ```text
 index.html          Content and structure (the page is mostly content)
 style.css           Design system and responsive layout
-app.js              Tab navigation, animations, checklist persistence (a small script)
+app.js              Tab navigation (with the old-hash redirects), animations, checklist persistence, the item finder, the language switch
+i18n.js             Thai text for Phase 1 (one entry per `data-i18n` key in index.html) and the language boot step; loaded in <head>
 assets/preview.png  Screenshot for this README
 fonts/              Self-hosted Sarabun and IBM Plex Mono (woff2), fonts.css, and their OFL licences
 assets/og-image.png Share preview card (1200 × 630) for og:image
@@ -103,6 +107,10 @@ assets/print/       waste-sorting-guide.pdf, the printable sign people download 
 After changing the card or icon, run `node assets/og/render.mjs` (it uses the workspace BrowserTests Playwright install). The `og:url` and `og:image` tags hold absolute GitHub Pages URLs; update them if the site moves.
 
 Keep content, behaviour, and styles separate; add script modules only when the interactive code grows.
+
+### Thai translations
+
+English is the markup in `index.html`. Every Phase 1 element that has Thai carries `data-i18n="key"`, and `i18n.js` holds the Thai for that key (HTML allowed; an `<a>` with no `href` takes the attributes of the English page's link at the same position, so each URL is written once). `app.js` captures the English once at start-up, swaps in the Thai when the reader picks ไทย, and restores the original markup for EN. The finder's Thai notes and bin labels, the table cell labels and the progress label are in the same file. A key with no Thai entry simply stays English. To translate more of the page, add `data-i18n="key"` to the element and the key to `i18n.js`; Phase 2 has none yet.
 
 ## Project documents
 
