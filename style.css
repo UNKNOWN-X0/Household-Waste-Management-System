@@ -1004,7 +1004,8 @@ body {
 }
 
 /* Thai has stacked vowel and tone marks: give it a touch more size and leading */
-[lang="th"] {
+/* (not the <html> element: in Thai mode that carries lang="th" and would scale every rem) */
+[lang="th"]:where(:not(html)) {
   font-size: 1.06em;
   line-height: 1.7;
 }
@@ -1745,4 +1746,76 @@ body {
   .bar-chart td {
     margin-top: 4px;
   }
+}
+
+/* ─── Language switch (header): ไทย / EN ─── */
+.lang-switch {
+  display: flex;
+  flex-shrink: 0;
+  gap: 2px;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--border);
+}
+.lang-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 10px;
+  font: 400 15px "Sarabun", sans-serif;
+  color: var(--muted);
+  background: none;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.lang-btn:hover {
+  background: var(--gray-lt);
+  color: var(--text);
+}
+.lang-btn[aria-pressed="true"] {
+  background: var(--green-lt);
+  color: var(--green);
+  font-weight: 600;
+}
+.lang-btn:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  /* make room: two 44px targets plus both phase tabs must fit in 390px */
+  .nav-inner {
+    gap: 0.5rem;
+  }
+  .nav-tab {
+    padding: 7px 6px;
+  }
+  .tab-phase {
+    font-size: 11px;
+    letter-spacing: 0.02em;
+    margin-right: 3px;
+  }
+  .lang-switch {
+    padding-left: 0;
+    border-left: none;
+  }
+  .lang-btn {
+    padding: 0;
+  }
+}
+
+/* Thai mode: the saved choice is known before the body paints, so keep the
+   page hidden until app.js has swapped the text in (no flash of English). */
+html.lang-pending body {
+  visibility: hidden;
+}
+/* the phase prefix is mono for Latin; Sarabun carries the Thai */
+.tab-phase[lang="th"] {
+  font: 500 13px "Sarabun", sans-serif;
+  letter-spacing: 0;
+}
+.progress-label[lang="th"] {
+  font-family: "Sarabun", sans-serif;
+  font-size: 14px;
 }

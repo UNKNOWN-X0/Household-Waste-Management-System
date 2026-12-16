@@ -3,6 +3,76 @@
 (function () {
   "use strict";
 
+  // ── Language: ไทย / EN ──
+  // English is the markup in index.html. Elements marked data-i18n="key" get
+  // their Thai text from i18n.js (loaded first, in <head>), and the English is
+  // put back from a copy taken here, before anything else touches the page.
+  // The choice is saved under hwms.lang.v1 and also sets <html lang>.
+  const I18N = window.HWMS_I18N || { key: "hwms.lang.v1", initial: "en", th: {}, labels: {}, bins: {}, notes: {}, ui: {} };
+  let lang = "en"; // the language the page is showing right now
+  const isTh = () => lang === "th";
+  const thMark = (el) => (isTh() ? (el.lang = "th") : el.removeAttribute("lang")); // Thai gets a little more size and leading
+  const onLangChange = []; // things built by script that redraw on a switch
+
+  const units = Array.from(document.querySelectorAll("[data-i18n]")).map((el) => ({
+    el,
+    key: el.dataset.i18n,
+    html: el.innerHTML,
+    anchors: Array.from(el.querySelectorAll("a")).map((a) => Array.from(a.attributes).map((at) => [at.name, at.value])),
+  }));
+  const attrUnits = [];
+  document.querySelectorAll("[data-i18n-attr]").forEach((el) =>
+    el.dataset.i18nAttr.split(/\s+/).filter(Boolean).forEach((pair) => {
+      const [attr, key] = pair.split(":");
+      attrUnits.push({ el, attr, key, en: el.getAttribute(attr) });
+    }),
+  );
+  const cellUnits = Array.from(document.querySelectorAll("td[data-label]")).map((el) => ({ el, en: el.dataset.label }));
+  const titleEn = document.title;
+
+  function showThai(u, th) {
+    // Links: an <a> without href takes the attributes of the English page's link at the same position.
+    const tpl = document.createElement("template");
+    tpl.innerHTML = th;
+    tpl.content.querySelectorAll("a").forEach((a, i) => {
+      if (!a.hasAttribute("href") && u.anchors[i]) u.anchors[i].forEach(([n, v]) => a.setAttribute(n, v));
+    });
+    const keep = Array.from(u.el.children).filter((c) => c.hasAttribute("data-i18n-keep"));
+    u.el.replaceChildren(...keep, tpl.content);
+    u.el.lang = "th";
+  }
+
+  function setLang(next, { save = true } = {}) {
+    next = next === "th" ? "th" : "en";
+    if (next !== lang) {
+      lang = next;
+      units.forEach((u) => {
+        const th = isTh() && I18N.th[u.key];
+        if (th) showThai(u, th);
+        else {
+          u.el.innerHTML = u.html;
+          u.el.removeAttribute("lang");
+        }
+      });
+      attrUnits.forEach(({ el, attr, key, en }) => el.setAttribute(attr, (isTh() && I18N.th[key]) || en));
+      cellUnits.forEach(({ el, en }) => (el.dataset.label = (isTh() && I18N.labels[en]) || en));
+      document.title = (isTh() && I18N.th["meta.title"]) || titleEn;
+      document.documentElement.lang = lang;
+      onLangChange.forEach((fn) => fn());
+    }
+    document.querySelectorAll(".lang-btn").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    document.documentElement.classList.remove("lang-pending");
+    if (save) {
+      try {
+        localStorage.setItem(I18N.key, lang);
+      } catch {
+        /* storage blocked: the choice lasts until the page closes */
+      }
+    }
+  }
+
+  document.querySelectorAll(".lang-btn").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
+
   // ── Phase tabs and Phase 2 sub-tabs (WAI-ARIA tabs pattern) ──
   // Every view has its own URL: #bins for Phase 1, #overview … #labels for
   // the Phase 2 sections, so links, reload, and Back/Forward all work.
@@ -192,8 +262,14 @@
       const pct = Math.round((done / boxes.length) * 100);
       bar.querySelector(".progress-fill").style.width = pct + "%";
       track.setAttribute("aria-valuenow", pct);
-      label.textContent = `${list.dataset.label}: ${done} / ${boxes.length} steps done`;
+      const thLabel = isTh() && I18N.ui.progressLabels && I18N.ui.progressLabels[list.dataset.label];
+      label.textContent = thLabel
+        ? I18N.ui.progress.replace("{label}", thLabel).replace("{done}", done).replace("{total}", boxes.length)
+        : `${list.dataset.label}: ${done} / ${boxes.length} steps done`;
+      if (thLabel) label.lang = "th";
+      else label.removeAttribute("lang");
     }
+    onLangChange.push(update);
 
     boxes.forEach((cb) => {
       if (saved[cb.dataset.key]) cb.checked = true;
@@ -271,7 +347,7 @@
     hazard: ["Orange · hazardous", "hazard"],
     infectious: ["Not these bins · infectious", "infectious"],
   };
-  // [Thai, English, bin, note]
+  // [Thai, English, bin, note]; the Thai notes and bin labels are in i18n.js
   const ITEMS = [
     ["เศษอาหาร ข้าว กับข้าว", "food scraps, rice, leftovers", "organic", "Drain liquids first."],
     ["เปลือกผลไม้ เศษผัก", "fruit peels, vegetable scraps", "organic"],
@@ -333,7 +409,8 @@
       if (!hits.length) {
         const li = document.createElement("li");
         li.className = "finder-none";
-        li.textContent = "Not listed. Unsure? Blue general bin.";
+        li.textContent = (isTh() && I18N.ui.none) || "Not listed. Unsure? Blue general bin.";
+        thMark(li);
         finderResults.append(li);
         return;
       }
@@ -345,23 +422,29 @@
         const thai = document.createElement("span");
         thai.lang = "th";
         thai.textContent = th;
-        name.append(thai, " · " + en);
+        name.append(thai);
+        if (!isTh()) name.append(" · " + en);
         const where = document.createElement("strong");
         where.className = "finder-bin";
-        where.textContent = BINS[bin][0];
+        where.textContent = (isTh() && I18N.bins[bin]) || BINS[bin][0];
+        thMark(where);
         li.append(name, where);
         if (note) {
           const small = document.createElement("small");
-          small.textContent = note;
+          small.textContent = (isTh() && I18N.notes[note]) || note;
+          thMark(small);
           li.append(small);
         }
         finderResults.append(li);
       });
     };
     finderInput.addEventListener("input", render);
+    onLangChange.push(render);
   }
 
   // ── Init ────────────────────────────────────────────────────
+  // Language first, so the page has its final height before it scrolls to a part.
+  setLang(I18N.initial, { save: false });
   show(location.hash.slice(1), { push: false, scroll: false });
   spy();
 })();
