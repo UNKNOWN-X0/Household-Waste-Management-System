@@ -16,11 +16,9 @@ It runs in two phases (owner, 2026-12-02). **Phase 1** is the four-bin guide (ha
 
 **A project test suite that gates the deploy** (stated 2026-12-02, [#20](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/20)). *Done when* the suite passes in Chromium and WebKit and a failure blocks the deploy.
 
-**Phase 2 rework** (stated 2026-12-07, [#27](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/27)). *Done when* Food, Outlets, Household, Roadmap and Labels follow the five Thai streams.
-
 ## Later
 
-**Phase 2 in Thai** (stated 2026-12-07, [#2](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/2)). Follows once the Phase 2 rework settles.
+**Phase 2 in Thai** (stated 2026-12-07, [#2](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/2)). The rework (#27) has shipped; this follows once the owner has checked it.
 
 ## Not planned
 

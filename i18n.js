@@ -308,8 +308,6 @@
     "sources.source": "แหล่งที่มา",
     "sources.checked": "ตรวจสอบเมื่อ",
     "sources.2-dec-2026": "2 ธ.ค. 2026",
-    "sources.rows-e1-e5-are":
-      "แถว E1–E5 เป็นตัวเลขในแท็บระยะที่ 2 รุ่นเก่าที่ไม่มีแหล่งที่มา จึงติดป้ายว่าเป็นประมาณการจนกว่าจะปรับปรุงแท็บเหล่านั้น (#27)",
   });
   // "Where" column
   Object.assign(TH, {
@@ -317,26 +315,17 @@
     "sources.part-3": "ส่วนที่ 3",
     "sources.part-4": "ส่วนที่ 4",
     "sources.part-5": "ส่วนที่ 5",
-    "sources.phase-2": "ระยะที่ 2",
-    "sources.phase-2-rules": "ระยะที่ 2: Rules",
-    "sources.phase-2-outbound": "ระยะที่ 2: Outbound",
-    "sources.phase-2-rules-roadmap": "ระยะที่ 2: Rules, Roadmap",
-    "sources.phase-2-organic-roadmap": "ระยะที่ 2: Organic, Roadmap",
     "sources.part-3-general-bin": "ส่วนที่ 3; ถังทั่วไป; ระยะที่ 2",
     "sources.food-bin-phase-2": "ถังเศษอาหาร; ระยะที่ 2",
     "sources.food-bin-part-4": "ถังเศษอาหาร; ส่วนที่ 4",
-    "sources.hazardous-bin-part-4": "ถังขยะอันตราย; ส่วนที่ 4; ระยะที่ 2",
     "sources.hazardous-bin-colour-note": "ถังขยะอันตราย; หมายเหตุเรื่องสี",
-    "sources.recyclables-bin-phase-2": "ถังขยะรีไซเคิล; ระยะที่ 2",
     "sources.recyclables-bin": "ถังขยะรีไซเคิล",
     "sources.food-bin": "ถังเศษอาหาร",
-    "sources.food-bin-part-3": "ถังเศษอาหาร; ส่วนที่ 3",
     "sources.part-2-general-bin": "ส่วนที่ 2; ถังทั่วไป",
     "sources.part-5-chart-phase": "แผนภูมิส่วนที่ 5; ระยะที่ 2",
     "sources.part-5-phase-2": "ส่วนที่ 5; ระยะที่ 2",
     "sources.part-5-general-bin": "ส่วนที่ 5; ถังทั่วไป",
     "sources.part-5-chart": "แผนภูมิส่วนที่ 5",
-    "sources.part-4-condo-question": "ส่วนที่ 4; คำถามเรื่องคอนโด",
   });
   // "Figure" and "Value" columns
   Object.assign(TH, {
@@ -361,7 +350,6 @@
     "sources.sorting-with-a-buyer": "การแยกขยะเมื่อมีผู้รับซื้ออยู่ใกล้",
     "sources.70-of-ban-don": "ครัวเรือนบ้านดอนโข่ง 70% แยกขยะถูกต้องเมื่อมีจุดซื้อขายเปิดขึ้น",
     "sources.low-value-plastic": "พลาสติกมูลค่าต่ำ",
-    "sources.nong-khaems-community-centre": "ศูนย์ชุมชนหนองแขมส่งไปทำเชื้อเพลิงจากขยะ",
     "sources.food-bin-contamination": "การปนเปื้อนในถังเศษอาหาร",
     "sources.41-5-by-weight": "41.5% โดยน้ำหนักในฮานอย เมื่อไม่มีรายการ “ห้ามทิ้ง” ที่ชัดเจน",
     "sources.flies-in-food-waste": "แมลงวันในเศษอาหาร",
@@ -374,7 +362,6 @@
     "sources.neighbours-vs-leaflets": "เพื่อนบ้านกับใบปลิว",
     "sources.block-leaders-talking-to": "ผู้นำกลุ่มที่ไปคุยกับประมาณสิบครัวเรือนทำให้การรีไซเคิลเพิ่มขึ้นมากกว่าใบปลิว",
     "sources.habit-formation": "การสร้างนิสัย",
-    "sources.median-66-days-range": "ค่ามัธยฐาน 66 วัน (ช่วง 18–254); การพลาดไปหนึ่งวันไม่ได้ทำให้ต้องเริ่มใหม่",
     "sources.the-truck-mixes-it": "“รถขยะเอาไปเทรวมกัน”",
     "sources.the-most-common-reason": "เหตุผลที่ครัวเรือนไทยให้บ่อยที่สุดเมื่อไม่แยกขยะ",
     "sources.shared-recycling-chutes": "ช่องทิ้งรีไซเคิลรวม",
@@ -416,22 +403,100 @@
     "sources.maids-cleaners-and-salengs": "แม่บ้าน พนักงานทำความสะอาด และซาเล้งรับซื้อของที่ขายได้",
     "sources.wat-chak-daeng": "วัดจากแดง",
     "sources.pet-bottles-become-fibre": "ขวด PET กลายเป็นเส้นใยสำหรับจีวรพระ; พลาสติกประมาณ 10 ตันต่อเดือน",
-    "sources.paper-price": "ราคากระดาษ",
-    "sources.3-8-baht-kg": "3–8 บาท/กก.",
-    "sources.estimate-the-dated-board":
-      "ประมาณการ ป้ายราคาที่ระบุวันที่ข้างต้นให้ 4.50 สำหรับหนังสือพิมพ์ และ 5.90 สำหรับกระดาษขาว",
-    "sources.aluminium-price": "ราคาอะลูมิเนียม",
-    "sources.30-50-baht-kg": "30–50 บาท/กก.",
-    "sources.estimate-out-of-date": "ประมาณการ ล้าสมัยแล้ว: ป้ายราคาข้างต้นให้ประมาณ 62",
-    "sources.saleng-income": "รายได้ของซาเล้ง",
-    "sources.50-200-baht-a": "50–200 บาทต่อเดือน",
-    "sources.estimate-no-source": "ประมาณการ ไม่มีแหล่งที่มา",
-    "sources.household-fines": "ค่าปรับครัวเรือน",
-    "sources.20-baht-per-mistake": "20 บาทต่อการแยกผิดหนึ่งครั้ง",
-    "sources.a-house-rule-suggestion": "ข้อเสนอเป็นกติกาบ้าน ไม่ใช่ข้อเท็จจริง; กำลังจะตัดออก (#27)",
-    "sources.bokashi-fermenting-time": "ระยะเวลาหมักโบกาชิ",
-    "sources.2-weeks": "2 สัปดาห์",
-    "sources.product-guidance-no-study": "คำแนะนำจากผู้ผลิต ไม่มีงานศึกษารองรับ; โบกาชิจะกลายเป็นทางเลือก (#27)",
+  });
+
+  // Rows 37–59 and the cells whose English changed in the Phase 2 rework
+  Object.assign(TH, {
+    "sources.hazardous-bin-part-4-phase": "ถังขยะอันตราย; ส่วนที่ 4; ระยะที่ 2 ปลายทาง (Outlets)",
+    "sources.recyclables-bin-phase-2-outlets": "ถังขยะรีไซเคิล; ระยะที่ 2 ปลายทาง (Outlets) เปรียบเทียบ",
+    "sources.nong-khaems-community-centre-sends":
+      "ศูนย์ชุมชนหนองแขมส่งส่วนที่รีไซเคิลไม่ได้ไปทำเชื้อเพลิงจากขยะ",
+    "sources.recyclables-bin-phase-2-outlets-2": "ถังขยะรีไซเคิล; ระยะที่ 2 ปลายทาง (Outlets)",
+    "sources.food-bin-part-3-phase": "ถังเศษอาหาร; ส่วนที่ 3; ระยะที่ 2 อาหาร (Food)",
+    "sources.part-2-phase-2-household": "ส่วนที่ 2; ระยะที่ 2 ครัวเรือน (Household)",
+    "sources.about-66-days-on-average":
+      "โดยเฉลี่ยประมาณ 66 วัน (ช่วง 18–254); การพลาดไปหนึ่งวันไม่ได้ส่งผลต่อกระบวนการอย่างมีนัยสำคัญ",
+    "sources.part-2-phase-2-roadmap": "ส่วนที่ 2; ระยะที่ 2 แผนงาน (Roadmap)",
+    "sources.16-dec-2026": "16 ธ.ค. 2026",
+    "sources.part-4-phase-2-household": "ส่วนที่ 4; ระยะที่ 2 ครัวเรือน (Household)",
+    "sources.part-5-phase-2-overview": "ส่วนที่ 5; ระยะที่ 2 ภาพรวม (Overview), ครัวเรือน (Household)",
+    "sources.part-5-chart-phase-2": "แผนภูมิส่วนที่ 5; ระยะที่ 2 ครัวเรือน (Household)",
+    "sources.part-5-phase-2-household": "ส่วนที่ 5; ระยะที่ 2 ครัวเรือน (Household)",
+    "sources.phase-2-overview-household": "ระยะที่ 2 ภาพรวม (Overview), ครัวเรือน (Household)",
+    "sources.phase-2-household": "ระยะที่ 2 ครัวเรือน (Household)",
+    "sources.part-4-condo-question-phase": "ส่วนที่ 4; คำถามเรื่องคอนโด; ระยะที่ 2 ครัวเรือน (Household)",
+    "sources.food-waste-pilot-districts": "เขตนำร่องเก็บเศษอาหาร",
+    "sources.six-pilot-districts-bang-phlat":
+      "หกเขตนำร่อง (บางพลัด บางคอแหลม ลาดพร้าว พญาไท ธนบุรี ลาดกระบัง) ตั้งแต่ 21 เม.ย. 2025 แต่ละเขตเก็บตามเส้นทางสัปดาห์ละ 2–3 ครั้ง",
+    "sources.phase-2-food": "ระยะที่ 2 อาหาร (Food)",
+    "sources.how-to-put-food-out": "วิธีนำเศษอาหารไปวางทิ้ง",
+    "sources.food-only-in-a-green":
+      "ใส่เฉพาะเศษอาหารในถุงสีเขียวหรือถุงใส มัดปากถุงให้แน่น แขวนไว้หรือวางที่จุดที่เขตกำหนด บ้านที่ลงทะเบียนได้รับถุงสีเขียวในปีแรก เส้นทางในเขตลาดพร้าววิ่ง 08:00–16:00",
+    "sources.what-registering-for-20-baht": "สิ่งที่ต้องใช้เพื่อลงทะเบียนจ่าย 20 บาท",
+    "sources.an-11-digit-house-id":
+      "เลขรหัสประจำบ้าน 11 หลัก และภาพถ่าย (ไม่ใช่วิดีโอ) ของขยะสี่กลุ่มที่แยกแล้ว; มีการสุ่มตรวจ; อาจเสียส่วนลดเป็นเวลาหกเดือน",
+    "sources.phase-2-food-household": "ระยะที่ 2 อาหาร (Food), ครัวเรือน (Household)",
+    "sources.building-food-bin-rule": "กฎเรื่องถังเศษอาหารของอาคาร",
+    "sources.a-condo-registers-as-a":
+      "คอนโดลงทะเบียนเป็นกลุ่มผ่านนิติบุคคลได้ก็ต่อเมื่อมีจุดพักขยะกลางที่แยกสี่กลุ่ม รวมถึงเศษอาหาร; เปิดลงทะเบียนแบบกลุ่มเมื่อ 1 ส.ค. 2025",
+    "sources.condo-pilot": "โครงการนำร่องในคอนโด",
+    "sources.10-condominiums-in-khlong-toei":
+      "คอนโด 10 แห่งในคลองเตยและวัฒนา ตั้งแต่ 12 ก.พ. 2026; ขยะของคอนโดเหล่านี้เป็นขยะทั่วไป 41% เศษอาหาร 35% รีไซเคิล 21% อันตราย 3%",
+    "sources.food-share-of-bangkoks-waste": "สัดส่วนเศษอาหารในขยะของกรุงเทพฯ",
+    "sources.49-10-in-the-2023-fiscal": "49.10% ในปีงบประมาณ 2023",
+    "sources.home-composting-by-thai-households": "การทำปุ๋ยหมักที่บ้านของครัวเรือนไทย",
+    "sources.of-2-500-households-2021":
+      "จาก 2,500 ครัวเรือน (แบบสำรวจปี 2021) 38.6% ไม่เคยทำปุ๋ยหมักจากเศษอาหารเลย และ 20% ทำเป็นประจำ",
+    "sources.how-much-is-composted": "ปริมาณที่ทำเป็นปุ๋ยหมัก",
+    "sources.3-98-of-36-01-kg-of":
+      "ใน 2 เขตของกรุงเทพฯ แต่ละครัวเรือนทำปุ๋ยหมัก 3.98 กก. จากขยะอินทรีย์ 36.01 กก. ต่อเดือน; 43% บอกว่ารู้วิธีทำ",
+    "sources.ministry-of-interior-wet-waste": "ถังขยะเปียกของกระทรวงมหาดไทย",
+    "sources.pilot-in-four-provinces-lamphun":
+      "นำร่องใน 4 จังหวัด (ลำพูน สมุทรสงคราม เลย อำนาจเจริญ) วางแผนไว้ 26 จังหวัด (ปี 2023); ไม่พบรายละเอียดการออกแบบถัง",
+    "sources.black-soldier-fly-school-pilot": "หนอนแมลงวันลาย โครงการนำร่องของโรงเรียน",
+    "sources.21-days-in-chiang-rai":
+      "21 วันที่เชียงราย: ลดขยะเฉลี่ย 68.1%; ผู้เขียนขอให้ทดลองซ้ำและตรวจความปลอดภัยก่อนนำไปใช้ในครัวเรือน",
+    "sources.black-soldier-fly-lab-study": "หนอนแมลงวันลาย งานในห้องปฏิบัติการ",
+    "sources.best-reduction-67-52-on-a":
+      "ลดได้มากที่สุด 67.52% กับขยะผสมกากโรงเบียร์และเศษอาหารอย่างละครึ่ง (ไม่ใช่เศษอาหารล้วน)",
+    "sources.black-soldier-fly-home-bin": "หนอนแมลงวันลาย ถังที่บ้าน",
+    "sources.75-3-moisture-on-food-waste": "ความชื้น 75.3% เมื่อใช้เศษอาหารล้วน (มาเลเซีย) ทำให้ดูแลยาก",
+    "sources.buyer-prices-16-dec-2026": "ราคารับซื้อ ป้ายราคาวันที่ 16 ธ.ค. 2026",
+    "sources.aluminium-cans-58-00-used-cooking":
+      "กระป๋องอะลูมิเนียม 58.00 น้ำมันพืชใช้แล้ว 22.00 ขวด PET ใส 12.00 กระดาษขาว 5.90 พลาสติกรวมสะอาด 5.00 หนังสือพิมพ์ 4.50 กระดาษลัง 4.30 เศษแก้วใส 1.20 (ป้ายไม่ระบุหน่วย อ่านว่าบาท/กก.); ขวดเบียร์ลีโอ 9.00 และช้างใหญ่ 11.00 ต่อลัง 12 ขวด ป้ายราคาวันที่ 21 พ.ย. (แถว 8) ให้กระป๋อง 62 และ PET 11",
+    "sources.phase-2-outlets-overview": "ระยะที่ 2 ปลายทาง (Outlets); ภาพรวม (Overview)",
+    "sources.used-cooking-oil-buy-back": "รับซื้อน้ำมันพืชใช้แล้ว",
+    "sources.bangchak-bought-it-at-20":
+      "บางจากรับซื้อที่ 20 บาท/กก. ที่ 162 สถานี ตั้งแต่ 16 เม.ย. 2024; ยังไม่ยืนยันว่าโครงการยังดำเนินอยู่ในเดือน ธ.ค. 2026",
+    "sources.phase-2-outlets": "ระยะที่ 2 ปลายทาง (Outlets)",
+    "sources.nong-khaem-centre-and-magic": "ศูนย์หนองแขมและ Magic Hands",
+    "sources.3-3-5-tonnes-of-plastic":
+      "พลาสติก 3–3.5 ตันต่อเดือน จากจุดรับ Magic Hands 50 จุด; ครัวเรือนแยก ล้าง และส่งพลาสติกที่สำนักงานเขต; ฟิล์มที่รีไซเคิลไม่ได้ไปทำเชื้อเพลิง",
+    "sources.won-film-points": "จุดรับฟิล์ม WON",
+    "sources.takes-clean-dry-pe-bags":
+      "รับถุงและฟิล์ม PE ที่สะอาดและแห้ง ไม่รับกล่องกระดาษหรือแก้ว; บริษัทบอกว่ามีจุดรับมากกว่า 400 จุด แต่รายชื่อของบริษัทเองรวมได้ 128 (บางจาก 97 เซ็นทรัล 16 เทสโก้ โลตัส 10 เดอะมอลล์ 5); หน้าเว็บไม่ระบุวันที่",
+    "sources.bma-district-e-waste-bins": "ถัง E-WASTE ของ กทม. ที่สำนักงานเขต",
+    "sources.52-bins-50-district-offices":
+      "52 ถัง (สำนักงานเขต 50 แห่งและศาลาว่าการ กทม.) เปิดเมื่อ 17 ก.ค. 2023; รับเครื่องใช้ไฟฟ้า แบตเตอรี่ลิเธียม ตลับหมึกพิมพ์; ไม่รับจอ CRT แบตเตอรี่อัลคาไลน์ และหลอดไฟ",
+    "sources.shop-drop-points-for-hazardous": "จุดทิ้งขยะอันตรายตามร้านค้า",
+    "sources.3-815-drop-points-in":
+      "3,815 จุดในกรุงเทพฯ ในปี 2018 (โทรศัพท์ แบตเตอรี่ หลอดฟลูออเรสเซนต์ สเปรย์ที่ใช้หมดแล้ว); ไม่ระบุชื่อเครือร้าน; ยังไม่ยืนยันสถานะปัจจุบัน",
+    "sources.waste-bank-drive": "โครงการธนาคารขยะ",
+    "sources.ministry-of-interior-campaign-from":
+      "แคมเปญของกระทรวงมหาดไทยตั้งแต่ 3 ม.ค. 2024 ให้มีธนาคารขยะหนึ่งแห่งต่อหนึ่งองค์กรปกครองส่วนท้องถิ่น (7,773 แห่ง); ประกาศว่าจัดตั้งเสร็จ 100% เมื่อ 11 มี.ค. 2024; รายได้เข้าสวัสดิการในท้องถิ่น; ไม่พบตัวเลขธนาคารที่ดำเนินงานอยู่จริง",
+    "sources.waste-bank-weak-points": "จุดอ่อนของธนาคารขยะ",
+    "sources.un-habitat-lists-income-that":
+      "UN-Habitat ระบุว่ารายได้ที่พึ่งการขายวัสดุรีไซเคิลเป็นหลัก และการมีส่วนร่วมของประชาชนที่จำกัด เป็นช่องว่าง",
+    "sources.why-bangkok-households-do-not": "เหตุผลที่ครัวเรือนกรุงเทพฯ ไม่แยกขยะ",
+    "sources.two-districts-counts-of-respondents":
+      "สองเขต นับจำนวนผู้ตอบ: ไม่มีเวลา 16; “รถเก็บขยะเอาไปเทรวมกันอยู่ดี” 3; ราคารับซื้อต่ำเกินไป 2; ไม่มีที่เก็บ 2; ไม่รู้วิธี 2; สมาชิกคนอื่นในบ้าน 1",
+    "sources.shared-food-container-in-korean": "ถังเศษอาหารรวมในอพาร์ตเมนต์เกาหลี",
+    "sources.fee-split-equally-for-a":
+      "แบ่งค่าธรรมเนียมเท่ากันสำหรับถังรวม; การคิดเงินตามน้ำหนักของแต่ละครัวเรือน (12 อาคารเทียบกับ 61 อาคารที่ใช้ค่าธรรมเนียมรวม ปี 2013–2016 ติดตามผล 7 เดือน) ลดเศษอาหารได้มากกว่า; ผู้จัดการบางรายรายงานว่ามีการแอบทิ้งผิดที่เพิ่มขึ้น; การชั่งน้ำหนักมีต้นทุนสูงและต้องใช้พื้นที่",
+    "sources.habit-timing-is-not-one": "ระยะเวลาสร้างนิสัยไม่ใช่ตัวเลขเดียว",
+    "sources.the-studys-habits-were-simple":
+      "นิสัยในงานศึกษานี้เป็นกิจวัตรรายวันที่ง่าย และระยะเวลาขึ้นกับแต่ละคน; การพลาดหลายวันซ้ำ ๆ ทำให้ความคืบหน้าลดลง และคนที่ทำไม่สม่ำเสมอมากไม่เกิดนิสัย",
+    "sources.phase-2-roadmap": "ระยะที่ 2 แผนงาน (Roadmap)",
   });
 
   // ── Table cell labels (the small headings shown on phones, one per row) ──
