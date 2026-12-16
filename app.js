@@ -23,7 +23,7 @@
   }
 
   // Old Phase 2 links keep working: these hashes open the renamed tabs.
-  const oldRoutes = { organic: "food" };
+  const oldRoutes = { organic: "food", outbound: "outlets" };
 
   function show(route, { push = true, scroll = true } = {}) {
     if (oldRoutes[route]) {
@@ -234,7 +234,7 @@
   function observeRevealTargets() {
     document
       .querySelectorAll(
-        ".card, .week-card, .maint-card, .reward-card, .app-card, .pen-row, .route-row, .mapping-row",
+        ".card, .week-card, .maint-card, .reward-card, .pen-row, .mapping-row",
       )
       .forEach((el) => {
         el.classList.add("reveal");
