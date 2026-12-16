@@ -10,10 +10,6 @@ It runs in two phases (owner, 2026-12-02). **Phase 1** is the four-bin guide (ha
 
 ## Now
 
-**Phase 1: the owner's printable sign as a PDF** (stated 2026-12-07, [#32](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/32)). *Done when* the PDF downloads from the live site.
-
-**Phase 1 in Thai** (stated 2026-11-19, scope set 2026-12-07, [#2](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/2)). *Done when* Phase 1 reads fully in Thai with a remembered language switch.
-
 **A project test suite that gates the deploy** (stated 2026-12-02, [#20](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/20)). *Done when* the suite passes in Chromium and WebKit and a failure blocks the deploy.
 
 ## Later
