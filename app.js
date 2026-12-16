@@ -22,7 +22,15 @@
     });
   }
 
+  // Old Phase 2 links keep working: these hashes open the renamed tabs.
+  const oldRoutes = { organic: "food" };
+
   function show(route, { push = true, scroll = true } = {}) {
+    if (oldRoutes[route]) {
+      route = oldRoutes[route];
+      history.replaceState(null, "", "#" + route);
+      push = false;
+    }
     // A Phase 1 part (#sort, #setup …) opens Phase 1 and scrolls to that part.
     const part = route && !subIds.includes(route) && document.getElementById(route);
     const inBins = part && part.matches("#panel-bins .part");
@@ -226,7 +234,7 @@
   function observeRevealTargets() {
     document
       .querySelectorAll(
-        ".card, .week-card, .maint-card, .reward-card, .app-card, .pen-row, .route-row, .mapping-row, .bstep",
+        ".card, .week-card, .maint-card, .reward-card, .app-card, .pen-row, .route-row, .mapping-row",
       )
       .forEach((el) => {
         el.classList.add("reveal");

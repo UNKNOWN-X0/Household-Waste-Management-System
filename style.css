@@ -183,6 +183,9 @@ body {
   color: var(--muted);
   line-height: 1.65;
 }
+.card p + p {
+  margin-top: 0.6rem;
+}
 
 .card-icon {
   width: 36px;
@@ -292,92 +295,6 @@ body {
 
 
 
-
-
-/* ─── Organic / Bokashi ─── */
-.featured-card {
-  background: var(--white);
-  border: 2px solid var(--green);
-  border-radius: var(--radius);
-  padding: 1.5rem;
-  box-shadow: var(--shadow);
-  margin-bottom: 1.5rem;
-}
-
-.featured-tag {
-  display: inline-block;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--green);
-  background: var(--green-lt);
-  padding: 3px 10px;
-  border-radius: 20px;
-  margin-bottom: 0.75rem;
-  font-family: "IBM Plex Mono", monospace;
-}
-
-.featured-card h3 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin-bottom: 0.6rem;
-  color: var(--text);
-}
-
-.featured-card p {
-  font-size: 14px;
-  color: var(--muted);
-  margin-bottom: 1.25rem;
-  line-height: 1.65;
-}
-
-.bokashi-steps {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.bstep {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  font-size: 14px;
-  color: var(--muted);
-  line-height: 1.55;
-}
-
-.bstep-num {
-  flex-shrink: 0;
-  width: 24px;
-  height: 24px;
-  background: var(--green);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 1px;
-}
-
-/* ─── Compare table ─── */
-.yes-cell {
-  color: var(--green);
-  font-weight: 500;
-  font-size: 13px;
-}
-.no-cell {
-  color: var(--red);
-  font-weight: 500;
-  font-size: 13px;
-}
-.warn-cell {
-  color: var(--amber-ink);
-  font-weight: 500;
-  font-size: 13px;
-}
 
 
 /* ─── Outbound ─── */
