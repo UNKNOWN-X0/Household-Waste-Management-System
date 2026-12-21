@@ -36,7 +36,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at the maintainer, [UNKNOWN-X0](https://github.com/UNKNOWN-X0). Open an [issue](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/new) titled "Conduct report" that says only that you need to report something privately, with no details, and the maintainer will arrange a private way to hear it. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at the maintainer, [UNKNOWN-X0](https://github.com/UNKNOWN-X0), through a [private report](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/security/advisories/new) on this repository (mark it as a conduct report). All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

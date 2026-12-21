@@ -119,6 +119,7 @@ English is the markup in `index.html`. Every element that has Thai, in both phas
 | [ROADMAP.md](ROADMAP.md) | What is planned next, with an issue per item |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to report a wrong fact or a translation problem, run the site and the tests, and send a change |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | How we treat each other in issues and pull requests |
+| [SECURITY.md](SECURITY.md) | What counts as a vulnerability here and how to report one privately |
 
 ## Contributing
 
