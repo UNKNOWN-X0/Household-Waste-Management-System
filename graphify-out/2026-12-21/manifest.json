@@ -1,0 +1,230 @@
+{
+  "app.js": {
+    "mtime": 1797866600.9571745,
+    "seen": 1797871446.460843,
+    "ast_hash": "0a08aa518fc06c29886df6d6d91a9f6f",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797870902.834298,
+    "seen": 1797871446.460865,
+    "ast_hash": "155b7bfc1b9c326cd5437cbf4c741232",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1797868555.6829684,
+    "seen": 1797871446.460873,
+    "ast_hash": "c60b2a0d3a976404fbf4679370abbbb9",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796739990.3024137,
+    "seen": 1797871446.4608588,
+    "ast_hash": "7c583bdafde1c921262da75c7634b42a",
+    "semantic_hash": ""
+  },
+  "ROADMAP.md": {
+    "mtime": 1797867820.09029,
+    "seen": 1797871446.460866,
+    "ast_hash": "e009f8a4a138a87fed634bd9b8b6937e",
+    "semantic_hash": ""
+  },
+  "assets/preview.png": {
+    "mtime": 1797869668.6970277,
+    "seen": 1797871446.460882,
+    "ast_hash": "faf36dfc6f2dcea11a73d851cf2e5cab",
+    "semantic_hash": ""
+  },
+  ".impeccable/config.json": {
+    "mtime": 1796231769.380227,
+    "seen": 1796236878.990026,
+    "ast_hash": "51c830cd96d9aac97c6897700823ec4d",
+    "semantic_hash": ""
+  },
+  "assets/og/render.mjs": {
+    "mtime": 1796202434.0858357,
+    "seen": 1796230511.209913,
+    "ast_hash": "8fdab5c4ee0706b3b0adc6afb2b3614f",
+    "semantic_hash": ""
+  },
+  "assets/og/card.html": {
+    "mtime": 1796231627.9847648,
+    "seen": 1796236878.9900339,
+    "ast_hash": "c77819a4ed2a0cc6ffd5d61db38453ea",
+    "semantic_hash": ""
+  },
+  "assets/apple-touch-icon.png": {
+    "mtime": 1796231396.861474,
+    "seen": 1796231489.3006139,
+    "ast_hash": "c31458585f150a3369b6fc99b33a1aa3",
+    "semantic_hash": ""
+  },
+  "assets/favicon-32.png": {
+    "mtime": 1796231396.8940973,
+    "seen": 1796231489.3006139,
+    "ast_hash": "c0b9be83be7b0c2b0227d61374f045a3",
+    "semantic_hash": ""
+  },
+  "assets/icon.svg": {
+    "mtime": 1796202434.0825596,
+    "seen": 1796230511.2099252,
+    "ast_hash": "51b8b0eaaee892c43bfeb86c1606bc3a",
+    "semantic_hash": ""
+  },
+  "assets/og-image.png": {
+    "mtime": 1796231627.9844093,
+    "seen": 1796236878.990041,
+    "ast_hash": "2d79fc5761cb05dcd34762e94ae50195",
+    "semantic_hash": ""
+  },
+  ".github/workflows/checks.yml": {
+    "mtime": 1797869668.6902173,
+    "seen": 1797871446.460835,
+    "ast_hash": "6a3fb958f76c78306cb5f0c7a3273af4",
+    "semantic_hash": ""
+  },
+  "fonts/OFL-IBMPlexMono.txt": {
+    "mtime": 1796231263.4415002,
+    "seen": 1796231489.300611,
+    "ast_hash": "4d4949dda4b23922e334f0cbf6179065",
+    "semantic_hash": ""
+  },
+  "fonts/OFL-Sarabun.txt": {
+    "mtime": 1796231263.4416876,
+    "seen": 1796231489.3006122,
+    "ast_hash": "dee21579d90f99ee57327286bdc3dcd3",
+    "semantic_hash": ""
+  },
+  ".impeccable/design.json": {
+    "mtime": 1796647707.8047824,
+    "seen": 1796648715.206238,
+    "ast_hash": "388e292b3110850e64ce7593bcba465d",
+    "semantic_hash": ""
+  },
+  "DESIGN.md": {
+    "mtime": 1797866600.9558377,
+    "seen": 1797871446.4608629,
+    "ast_hash": "e84cc7f1a073b0846f2c97da0a462b3a",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/bug-report.yml": {
+    "mtime": 1797869668.6867344,
+    "seen": 1797871446.460819,
+    "ast_hash": "f7c3d4872241f0941cb86a8facb5078d",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1797870902.83208,
+    "seen": 1797871446.4608262,
+    "ast_hash": "5f1b75c1bdec9b82ee49e3594f13c798",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/translation.yml": {
+    "mtime": 1797869668.687851,
+    "seen": 1797871446.46083,
+    "ast_hash": "cf310583180a9ecbf801f0bb44cbce08",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/wrong-fact.yml": {
+    "mtime": 1797869668.6885614,
+    "seen": 1797871446.460832,
+    "ast_hash": "6dc689e8d22c00d9f01843d5b1ea54d3",
+    "semantic_hash": ""
+  },
+  "i18n.js": {
+    "mtime": 1797867820.091202,
+    "seen": 1797871446.4608471,
+    "ast_hash": "9d5fdd5cc89e4f750c05d79f42cc745b",
+    "semantic_hash": ""
+  },
+  "tests/browser/package.json": {
+    "mtime": 1797866600.9614992,
+    "seen": 1797871446.460848,
+    "ast_hash": "e579aa5469bf4275013f0371711ff9a7",
+    "semantic_hash": ""
+  },
+  "tests/browser/playwright.config.js": {
+    "mtime": 1797866600.962478,
+    "seen": 1797871446.4608488,
+    "ast_hash": "4fcf9a6d467783432f34fd0d08796cda",
+    "semantic_hash": ""
+  },
+  "tests/browser/serve.mjs": {
+    "mtime": 1797866600.9629314,
+    "seen": 1797871446.46085,
+    "ast_hash": "26814daac74be20bc0210cab21ac7fd6",
+    "semantic_hash": ""
+  },
+  "tests/browser/specs/aria-and-site.spec.js": {
+    "mtime": 1797866600.963723,
+    "seen": 1797871446.460852,
+    "ast_hash": "600762232aaa9f8c5449d8d0b646bdc3",
+    "semantic_hash": ""
+  },
+  "tests/browser/specs/helpers.js": {
+    "mtime": 1797866600.9640145,
+    "seen": 1797871446.460853,
+    "ast_hash": "50c3a12c809c34e905fcea7c58668020",
+    "semantic_hash": ""
+  },
+  "tests/browser/specs/language.spec.js": {
+    "mtime": 1797867820.0927691,
+    "seen": 1797871446.460854,
+    "ast_hash": "6fcc92e218bc060756c8e3add575c7a3",
+    "semantic_hash": ""
+  },
+  "tests/browser/specs/phase1.spec.js": {
+    "mtime": 1797866600.9646304,
+    "seen": 1797871446.460855,
+    "ast_hash": "a28be5f713feb72e3affe44b48f20780",
+    "semantic_hash": ""
+  },
+  "tests/browser/specs/phase2.spec.js": {
+    "mtime": 1797866600.9649377,
+    "seen": 1797871446.4608572,
+    "ast_hash": "564a8625dd0c5a469008fe779869f717",
+    "semantic_hash": ""
+  },
+  ".github/pull_request_template.md": {
+    "mtime": 1797869668.6889958,
+    "seen": 1797871446.460858,
+    "ast_hash": "1c05737c1ac1431cc62e6179707706df",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1797870902.8324215,
+    "seen": 1797871446.46086,
+    "ast_hash": "c66452bb4c0cde39474786449efd236d",
+    "semantic_hash": ""
+  },
+  "CODE_OF_CONDUCT.md": {
+    "mtime": 1797870902.833325,
+    "seen": 1797871446.460861,
+    "ast_hash": "4544e3038610f2b64cf22514bfe23cca",
+    "semantic_hash": ""
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1797869668.691584,
+    "seen": 1797871446.460862,
+    "ast_hash": "dd18f564fc48040273af3deee847e6bd",
+    "semantic_hash": ""
+  },
+  "SECURITY.md": {
+    "mtime": 1797870902.8346782,
+    "seen": 1797871446.4608672,
+    "ast_hash": "25024b59e80a600b57e7584f62347433",
+    "semantic_hash": ""
+  },
+  "assets/print/waste-sorting-guide.pdf": {
+    "mtime": 1797865426.4408727,
+    "seen": 1797871446.460874,
+    "ast_hash": "195707ba0b87d25998747eb787ffecf5",
+    "semantic_hash": ""
+  },
+  "tests/browser/package-lock.json": {
+    "mtime": 1797866600.9611323,
+    "seen": 1797871446.460883,
+    "ast_hash": "bfee3321d9a3fda6939620d09c066ac0",
+    "semantic_hash": ""
+  }
+}
