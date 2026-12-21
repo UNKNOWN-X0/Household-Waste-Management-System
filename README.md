@@ -11,7 +11,7 @@ A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is fo
 
 ## Features
 
-The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`, plus the `#sources` appendix), `#overview`, `#streams`, `#food`, `#outlets`, `#household`, `#roadmap` and `#labels` for the Phase 2 sections.
+The page has two tabs, Phase 1 and Phase 2. Each phase is one scrolling page of numbered parts under a rail of numbered chips that marks the part you are reading (and, on phones, a "Top" button). Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`, plus the `#sources` appendix), and `#plan` for Phase 2 (its seven parts are `#overview`, `#streams`, `#food`, `#outlets`, `#household`, `#roadmap` and `#labels`). A part link opens its phase and scrolls to the part; Back and Forward follow.
 
 **Phase 1 · 4 Bins** (`#bins`, the landing page), a working guide built from the owner's four-bin system and the research in `research/reports/German and Thai waste sorting culture.md` (workspace):
 
@@ -23,23 +23,23 @@ The page has two tabs. Every view has its own link: `#bins` for Phase 1 (its fiv
 - **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour, in the language you are reading.
 - **Printable sign (PDF):** `assets/print/waste-sorting-guide.pdf`, the owner's tested guide (A4, four pages, Thai and English), one copy per bin or one on the fridge. A "Download the printable sign (PDF)" link sits in the Phase 1 intro, in part 2 under "Label every bin", and in the starter checklist.
 
-**Phase 2 · 5 Streams**, as sub-tabs:
+**Phase 2 · 5 Streams** (`#plan`), seven numbered parts:
 
-- **Overview:** what changes from Phase 1, and what the plan takes from Germany and what it leaves.
-- **Streams:** the five streams with what goes in, what does not, bin size and place, and where each one goes.
-- **Food** (`#food`): where food goes, ranked by evidence: Bangkok's food-waste route (six pilot districts, 2–3 times a week), a shared building food bin, home compost and a black soldier fly box (both with a yard, with the thin evidence said plainly), and Bokashi as an optional extra. The caddy and its emptying rhythm.
-- **Outlets** (`#outlets`): where each stream goes: the dated Wongpanit price board, drop-off points for low-value plastic (Nong Khaem, Magic Hands, WON), hazardous points (Bangkok's 52 district E-WASTE bins and what they refuse), the truck's cages, and waste banks.
-- **Household** (`#household`): a house agreement without fines, small roles, feedback (the blue bin shrinking, a sales jar), the condo and shared-building variant, and an onboarding checklist.
-- **Roadmap** (`#roadmap`): about two months (on average about 66 days to form a habit, Lally et al. 2010), by weeks, with missed days allowed, and short upkeep.
-- **Labels** (`#labels`): five printable bilingual labels (food, sell, drop-off, general, hazardous) in the Phase 1 colours, and bag tags. Its print button prints only that tab.
+- **1 Overview** (`#overview`): what changes from Phase 1, and what the plan takes from Germany and what it leaves.
+- **2 Streams** (`#streams`): the five streams with what goes in, what does not, bin size and place, and where each one goes.
+- **3 Food** (`#food`): where food goes, ranked by evidence: Bangkok's food-waste route (six pilot districts, 2–3 times a week), a shared building food bin, home compost and a black soldier fly box (both with a yard, with the thin evidence said plainly), and Bokashi as an optional extra. The caddy and its emptying rhythm.
+- **4 Outlets** (`#outlets`): where each stream goes: the dated Wongpanit price board, drop-off points for low-value plastic (Nong Khaem, Magic Hands, WON), hazardous points (Bangkok's 52 district E-WASTE bins and what they refuse), the truck's cages, and waste banks.
+- **5 Household** (`#household`): a house agreement without fines, small roles, feedback (the blue bin shrinking, a sales jar), the condo and shared-building variant, and an onboarding checklist.
+- **6 Roadmap** (`#roadmap`): about two months (on average about 66 days to form a habit, Lally et al. 2010), by weeks, with missed days allowed, and short upkeep.
+- **7 Labels** (`#labels`): five printable bilingual labels (food, sell, drop-off, general, hazardous) in the Phase 1 colours, and bag tags. Its print button prints only that part.
 
-The old links `#organic`, `#outbound` and `#rules` still open Food, Outlets and Household.
+The old links `#organic`, `#outbound` and `#rules` still open Food, Outlets and Household (the address becomes `#food`, `#outlets`, `#household`).
 
 ## Getting started
 
 ### Use it online
 
-Open the [live site](https://unknown-x0.github.io/Household-Waste-Management-System/) and move between the tabs.
+Open the [live site](https://unknown-x0.github.io/Household-Waste-Management-System/) and switch between the two phases and use the rail to jump between parts.
 
 ### Run it yourself
 
@@ -100,7 +100,7 @@ It covers Phase 1 (finder, contents bar and deep links, questions, starter check
 ```text
 index.html          Content and structure (the page is mostly content)
 style.css           Design system and responsive layout
-app.js              Tab navigation (with the old-hash redirects), animations, checklist persistence, the item finder, the language switch
+app.js              Phase tabs, part routing, the rail with scroll-spy (one code path for both phases, with the old-hash redirects), animations, checklist persistence, the item finder, the language switch
 i18n.js             Thai text for Phase 1 (one entry per `data-i18n` key in index.html) and the language boot step; loaded in <head>
 assets/preview.png  Screenshot for this README
 fonts/              Self-hosted Sarabun and IBM Plex Mono (woff2), fonts.css, and their OFL licences
