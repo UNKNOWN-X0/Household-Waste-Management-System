@@ -15,7 +15,7 @@ The page has two tabs, Phase 1 and Phase 2. Each phase is one scrolling page of 
 
 **Phase 1 · 4 Bins** (`#bins`, the landing page), a working guide built from the owner's four-bin system and the research in `research/reports/German and Thai waste sorting culture.md` (workspace):
 
-- **Thai version:** a `ไทย / EN` switch in the header shows all of Phase 1 in Thai: the intro, the five parts, the finder, the bin cards, the checklist, the tables and the sources appendix. The choice is remembered and the page opens in English the first time. Source titles and links, and the owner's bilingual item lists, stay as they are. Phase 2 is still English; it gets its own Thai issue once its rework is checked.
+- **Thai version:** a `ไทย / EN` switch in the header shows both phases in Thai: Phase 1's intro, five parts, finder, bin cards, checklist, tables and sources appendix, and all seven parts of Phase 2. The choice is remembered and the page opens in English the first time. Source titles and links, the owner's bilingual item lists, and Phase 2's printable bin labels and bag tags (bilingual signs) stay as they are.
 - **Item finder:** type an item in Thai or English to find its bin; it searches both in either language and shows its answers in the language you chose.
 - **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
 - **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (eleven sourced answers to the usual reasons Thai households don't sort, from "the truck mixes it again" to "it isn't worth the money" and condos); and why four bins work, with a chart of recycling rates against how many bins households sort into (Germany, Taiwan, Seoul, Japan). A contents bar stays at the top, marks the part you are reading, and jumps to each; phones get a "Top" button.
@@ -101,7 +101,7 @@ It covers Phase 1 (finder, contents bar and deep links, questions, starter check
 index.html          Content and structure (the page is mostly content)
 style.css           Design system and responsive layout
 app.js              Phase tabs, part routing, the rail with scroll-spy (one code path for both phases, with the old-hash redirects), animations, checklist persistence, the item finder, the language switch
-i18n.js             Thai text for Phase 1 (one entry per `data-i18n` key in index.html) and the language boot step; loaded in <head>
+i18n.js             Thai text for both phases (one entry per `data-i18n` key in index.html) and the language boot step; loaded in <head>
 assets/preview.png  Screenshot for this README
 fonts/              Self-hosted Sarabun and IBM Plex Mono (woff2), fonts.css, and their OFL licences
 assets/og-image.png Share preview card (1200 × 630) for og:image
@@ -117,7 +117,7 @@ Keep content, behaviour, and styles separate; add script modules only when the i
 
 ### Thai translations
 
-English is the markup in `index.html`. Every Phase 1 element that has Thai carries `data-i18n="key"`, and `i18n.js` holds the Thai for that key (HTML allowed; an `<a>` with no `href` takes the attributes of the English page's link at the same position, so each URL is written once). `app.js` captures the English once at start-up, swaps in the Thai when the reader picks ไทย, and restores the original markup for EN. The finder's Thai notes and bin labels, the table cell labels and the progress label are in the same file. A key with no Thai entry simply stays English. To translate more of the page, add `data-i18n="key"` to the element and the key to `i18n.js`; Phase 2 has none yet.
+English is the markup in `index.html`. Every element that has Thai, in both phases, carries `data-i18n="key"`, and `i18n.js` holds the Thai for that key (HTML allowed; an `<a>` with no `href` takes the attributes of the English page's link at the same position, so each URL is written once). `app.js` captures the English once at start-up, swaps in the Thai when the reader picks ไทย, and restores the original markup for EN. The finder's Thai notes and bin labels, the table cell labels and the progress label are in the same file. A key with no Thai entry simply stays English. To translate more of the page, add `data-i18n="key"` to the element and the key to `i18n.js`.
 
 ## Project documents
 

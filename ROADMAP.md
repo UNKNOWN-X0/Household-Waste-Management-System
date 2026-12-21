@@ -10,7 +10,7 @@ It runs in two phases (owner, 2026-12-02). **Phase 1** is the four-bin guide (ha
 
 ## Later
 
-**Phase 2 in Thai** (stated 2026-12-07, [#2](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/2)). The rework (#27) has shipped; this follows once the owner has checked it.
+Nothing queued.
 
 ## Not planned
 
