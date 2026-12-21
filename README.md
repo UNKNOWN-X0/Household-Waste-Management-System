@@ -116,6 +116,7 @@ English is the markup in `index.html`. Every element that has Thai, in both phas
 | File | What it covers |
 | --- | --- |
 | [DESIGN.md](DESIGN.md) | The visual system: colours, type, layout and components for both phases |
+| [CHANGELOG.md](CHANGELOG.md) | What changed in each release |
 | [ROADMAP.md](ROADMAP.md) | What is planned next, with an issue per item |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to report a wrong fact or a translation problem, run the site and the tests, and send a change |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | How we treat each other in issues and pull requests |
