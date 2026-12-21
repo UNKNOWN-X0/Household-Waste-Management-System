@@ -51,9 +51,8 @@ export const stubPrint = (page) => page.addInitScript(() => (window.print = () =
 
 export const noSideScroll = (page) => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 
-// A Phase 2 section by its hash. Today the section is #sub-<id>; a rebuilt
-// Phase 2 may put the id on the part itself, so either one counts.
-export const section = (page, id) => page.locator(`#${id}, #sub-${id}`).first();
+// A Phase 2 part by its hash: the numbered part carries the id itself.
+export const section = (page, id) => page.locator("#" + id);
 
 // Wait until an element's top edge is on screen (the page scrolls to it after start-up).
 export const expectInView = (page, locator) =>

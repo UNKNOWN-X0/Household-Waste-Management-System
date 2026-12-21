@@ -77,7 +77,7 @@ test("a tour of both phases in both languages loads only the site's own files, w
     await page.locator(`.lang-btn[data-lang="${lang}"]`).click();
     for (const id of SUB_IDS) {
       await page.evaluate((i) => (location.hash = i), id);
-      await expect(page.locator(`#${id}, #sub-${id}`).first()).toBeVisible();
+      await expect(page.locator("#" + id)).toBeVisible();
     }
     for (const id of PART_IDS) {
       await page.evaluate((i) => (location.hash = i), id);
