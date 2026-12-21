@@ -8,10 +8,6 @@ A clear, printable guide for every Thai family to sort household waste: four bin
 
 It runs in two phases (owner, 2026-12-02). **Phase 1** is the four-bin guide (hazardous, organic, recyclables, general), shown to work at home in a short period; it is the site's landing tab. **Phase 2** is the five-stream plan under the second tab, with its open work labelled `phase 2`. Both follow [DESIGN.md](DESIGN.md). Phase 1 issues ship two at a time, each pair checked by the owner before the next (2026-12-07).
 
-## Now
-
-**A project test suite that gates the deploy** (stated 2026-12-02, [#20](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/20)). *Done when* the suite passes in Chromium and WebKit and a failure blocks the deploy.
-
 ## Later
 
 **Phase 2 in Thai** (stated 2026-12-07, [#2](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/2)). The rework (#27) has shipped; this follows once the owner has checked it.
