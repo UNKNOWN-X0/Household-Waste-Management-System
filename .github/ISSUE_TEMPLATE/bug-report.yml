@@ -1,0 +1,35 @@
+name: Bug report
+description: Something on the page is broken or looks wrong.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A wrong fact or a wrong translation has its own form: **Wrong or outdated fact** or **Translation**.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Where
+      options: ["Phase 1 (4 bins)", "Phase 2 (5 streams)", "Item finder", "Checklist", "Language switch", "Printable sign or print button", "Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw. A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: ["Safari (Mac)", "Safari (iPhone or iPad)", "Chrome (desktop)", "Chrome (Android)", "Firefox", "Edge", "Other"]
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Page language
+      options: ["English", "ไทย"]

@@ -1,45 +1,33 @@
-# Household Waste Management System — Thailand
+# Household Waste Management System
 
 [![Live site](https://img.shields.io/badge/live%20site-GitHub%20Pages-2ea44f?logo=github)](https://unknown-x0.github.io/Household-Waste-Management-System/)
+[![Checks](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/actions/workflows/checks.yml/badge.svg)](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/actions/workflows/checks.yml)
 [![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-A household waste-sorting guide for Thai homes, in two phases. **Phase 1** is four bins (hazardous, organic, recyclables, general) in the Pollution Control Department colours: the part shown to work at home within weeks. **Phase 2** takes those four bins to five Thai streams (food, sell, drop-off, general, hazardous), each with an outlet you can see. It was reworked from an earlier German-based plan ([#27](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues/27)).
+A household waste-sorting guide for Thai homes, in English and Thai. Phase 1 is a four-bin guide with a printable sign; Phase 2 is a five-stream plan where every stream has an outlet you can see.
 
-**[Open Household Waste Management System →](https://unknown-x0.github.io/Household-Waste-Management-System/)**
+**[Open Household Waste Management System →](https://unknown-x0.github.io/Household-Waste-Management-System/)** · [Issues](https://github.com/UNKNOWN-X0/Household-Waste-Management-System/issues)
 
-![Household Waste Management System — Thailand](assets/preview.png)
+![Household Waste Management System](assets/preview.png)
 
 ## Features
 
-The page has two tabs, Phase 1 and Phase 2. Each phase is one scrolling page of numbered parts under a rail of numbered chips that marks the part you are reading (and, on phones, a "Top" button). Every view has its own link: `#bins` for Phase 1 (its five parts are `#sort`, `#setup`, `#routine`, `#faq`, `#why`, plus the `#sources` appendix), and `#plan` for Phase 2 (its seven parts are `#overview`, `#streams`, `#food`, `#outlets`, `#household`, `#roadmap` and `#labels`). A part link opens its phase and scrolls to the part; Back and Forward follow.
-
-**Phase 1 · 4 Bins** (`#bins`, the landing page), a working guide built from the owner's four-bin system and the research in `research/reports/German and Thai waste sorting culture.md` (workspace):
-
-- **Thai version:** a `ไทย / EN` switch in the header shows both phases in Thai: Phase 1's intro, five parts, finder, bin cards, checklist, tables and sources appendix, and all seven parts of Phase 2. The choice is remembered and the page opens in English the first time. Source titles and links, the owner's bilingual item lists, and Phase 2's printable bin labels and bag tags (bilingual signs) stay as they are.
-- **Item finder:** type an item in Thai or English to find its bin; it searches both in either language and shows its answers in the language you chose.
-- **The four bins:** what goes in (the owner's guide, item for item), what does not, where it goes and why, and the evidence with sources. The yellow bin holds two bags: one to sell, one to drop off.
-- **Five numbered parts:** which bin; set up and start (with a saved starter checklist); keep it going (emptying rhythm and the Bangkok fee, 20 baht for sorting households, not 60); questions (eleven sourced answers to the usual reasons Thai households don't sort, from "the truck mixes it again" to "it isn't worth the money" and condos); and why four bins work, with a chart of recycling rates against how many bins households sort into (Germany, Taiwan, Seoul, Japan). A contents bar stays at the top, marks the part you are reading, and jumps to each; phones get a "Top" button.
-- **Sources and figures:** an appendix listing every changing figure on both phases with where it appears, its source, and when it was checked. Phase 2 carries no unsourced estimates.
-- **Print this guide:** prints the bin cards, set-up, and rhythm only, in colour, in the language you are reading.
-- **Printable sign (PDF):** `assets/print/waste-sorting-guide.pdf`, the owner's tested guide (A4, four pages, Thai and English), one copy per bin or one on the fridge. A "Download the printable sign (PDF)" link sits in the Phase 1 intro, in part 2 under "Label every bin", and in the starter checklist.
-
-**Phase 2 · 5 Streams** (`#plan`), seven numbered parts:
-
-- **1 Overview** (`#overview`): what changes from Phase 1, and what the plan takes from Germany and what it leaves.
-- **2 Streams** (`#streams`): the five streams with what goes in, what does not, bin size and place, and where each one goes.
-- **3 Food** (`#food`): where food goes, ranked by evidence: Bangkok's food-waste route (six pilot districts, 2–3 times a week), a shared building food bin, home compost and a black soldier fly box (both with a yard, with the thin evidence said plainly), and Bokashi as an optional extra. The caddy and its emptying rhythm.
-- **4 Outlets** (`#outlets`): where each stream goes: the dated Wongpanit price board, drop-off points for low-value plastic (Nong Khaem, Magic Hands, WON), hazardous points (Bangkok's 52 district E-WASTE bins and what they refuse), the truck's cages, and waste banks.
-- **5 Household** (`#household`): a house agreement without fines, small roles, feedback (the blue bin shrinking, a sales jar), the condo and shared-building variant, and an onboarding checklist.
-- **6 Roadmap** (`#roadmap`): about two months (on average about 66 days to form a habit, Lally et al. 2010), by weeks, with missed days allowed, and short upkeep.
-- **7 Labels** (`#labels`): five printable bilingual labels (food, sell, drop-off, general, hazardous) in the Phase 1 colours, and bag tags. Its print button prints only that part.
-
-The old links `#organic`, `#outbound` and `#rules` still open Food, Outlets and Household (the address becomes `#food`, `#outlets`, `#household`).
+- **Two phases, one page each:** Phase 1 (`#bins`, the landing page) is four bins in the Pollution Control Department colours (hazardous, organic, recyclables, general). Phase 2 (`#plan`) takes them to five Thai streams (food, sell, drop-off, general, hazardous). Each phase is one scrolling page of numbered parts under a sticky rail that marks the part you are reading; on phones a Top button returns to the start.
+- **Item finder:** type an item in Thai or English to find its bin. It searches both languages in either and answers in the language you chose.
+- **Four bin cards:** what goes in, what does not, where it goes and why, with the evidence and its sources. The yellow bin holds two bags, one to sell and one to drop off.
+- **Phase 1 parts:** which bin (`#sort`), set up and start with a saved starter checklist (`#setup`), keep it going with the emptying rhythm and Bangkok's 20-baht rate (`#routine`), questions with sourced answers (`#faq`), and why four bins work (`#why`).
+- **Phase 2 parts:** seven numbered parts, namely overview, streams, food, outlets, household, roadmap and labels (`#overview`, `#streams`, `#food`, `#outlets`, `#household`, `#roadmap`, `#labels`). It covers where food goes ranked by evidence, the dated price board and drop-off points for each stream, a house agreement without fines, a plan by weeks that allows missed days, and printable bilingual bin labels and bag tags. The old links `#organic`, `#outbound` and `#rules` still open Food, Outlets and Household.
+- **Sources and figures:** an appendix (`#sources`) that lists every changing figure on both phases with where it appears, its source and when it was checked. Phase 2 carries no unsourced estimates.
+- **Thai version:** a `ไทย / EN` switch in the header shows both phases in Thai. The choice is remembered and the page opens in English the first time. Source titles and links, the owner's bilingual item lists and the printable labels stay as they are.
+- **Printable sign (PDF):** `assets/print/waste-sorting-guide.pdf`, an A4 sign in Thai and English, one copy per bin or one on the fridge. Print buttons print only the bin cards, set-up and rhythm in Phase 1 and only the labels in Phase 2, in colour and in the language you are reading.
+- **Browser tests:** a Playwright suite in Chromium and WebKit runs on every pull request and gates the deploy.
 
 ## Getting started
 
 ### Use it online
 
-Open the [live site](https://unknown-x0.github.io/Household-Waste-Management-System/) and switch between the two phases and use the rail to jump between parts.
+Open the [live site](https://unknown-x0.github.io/Household-Waste-Management-System/), switch between the two phases, and use the rail to jump between parts.
 
 ### Run it yourself
 
@@ -52,7 +40,9 @@ open Household-Waste-Management-System/index.html
 
 ## Usage
 
-### Thailand adaptations
+### From Germany to Thailand
+
+Phase 2 compares what Germany does with what works in Thai homes, and says what it takes and what it leaves.
 
 | In Germany | In this plan |
 | --- | --- |
@@ -83,7 +73,7 @@ The two checklists remember their ticks in the browser's local storage, under th
 
 ### Deploy
 
-`.github/workflows/checks.yml` checks every pull request (workflow lint, script syntax, every local file the page links to exists). The `browser` job runs the suite below; on `main`, once both pass, it publishes the site to GitHub Pages straight from the workflow, with no Jekyll build. Only the page and its assets ship; docs, `tests/`, `graphify-out/`, `assets/og/`, and dot-folders stay out.
+`main` is protected: changes go in only through a pull request that passes the `checks` and `browser` jobs of `.github/workflows/checks.yml`, merged by squash. `checks` lints the workflow, checks script syntax, confirms the page loads nothing from outside the site, and confirms every local file the page links to exists. `browser` runs the suite below. On `main`, once both pass, the workflow publishes the site to GitHub Pages with no Jekyll build. Only the page and its assets ship; docs, `LICENSE`, `tests/`, `graphify-out/`, `assets/og/`, and dot-folders stay out.
 
 ## Tests
 
@@ -102,13 +92,15 @@ index.html          Content and structure (the page is mostly content)
 style.css           Design system and responsive layout
 app.js              Phase tabs, part routing, the rail with scroll-spy (one code path for both phases, with the old-hash redirects), animations, checklist persistence, the item finder, the language switch
 i18n.js             Thai text for both phases (one entry per `data-i18n` key in index.html) and the language boot step; loaded in <head>
-assets/preview.png  Screenshot for this README
+assets/preview.png  Screenshot for this README (1440 × 900, light theme)
 fonts/              Self-hosted Sarabun and IBM Plex Mono (woff2), fonts.css, and their OFL licences
 assets/og-image.png Share preview card (1200 × 630) for og:image
 assets/icon.svg     Site icon; favicon-32.png and apple-touch-icon.png are rendered from it
 assets/og/          Card source (card.html) and render.mjs, which re-renders the PNGs
 assets/print/       waste-sorting-guide.pdf, the printable sign people download (A4, Thai and English)
 tests/browser/      Playwright suite (specs/, serve.mjs, playwright.config.js); its own package.json and lock file
+.github/            Checks workflow, issue forms (bug, wrong fact, translation), pull request template
+LICENSE             MIT licence
 ```
 
 After changing the card or icon, run `node assets/og/render.mjs` (it uses the workspace BrowserTests Playwright install). The `og:url` and `og:image` tags hold absolute GitHub Pages URLs; update them if the site moves.
@@ -125,3 +117,13 @@ English is the markup in `index.html`. Every element that has Thai, in both phas
 | --- | --- |
 | [DESIGN.md](DESIGN.md) | The visual system: colours, type, layout and components for both phases |
 | [ROADMAP.md](ROADMAP.md) | What is planned next, with an issue per item |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to report a wrong fact or a translation problem, run the site and the tests, and send a change |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | How we treat each other in issues and pull requests |
+
+## Contributing
+
+A wrong or outdated fact (with a source) or a translation problem is the most useful report; [CONTRIBUTING.md](CONTRIBUTING.md) says how to open one and how to send a change. Pull requests need the `checks` and `browser` jobs to pass.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The bundled fonts keep their own SIL Open Font License files in `fonts/`.
