@@ -1,0 +1,479 @@
+{
+  "communities": {
+    "0": [
+      "design_bar_chart",
+      "design_bin_card_signature",
+      "design_buttons",
+      "design_cards_containers",
+      "design_colors",
+      "design_components",
+      "design_design_system_household_waste_management_system",
+      "design_do",
+      "design_do_s_and_don_ts",
+      "design_don_t",
+      "design_elevation_depth",
+      "design_hierarchy",
+      "design_inputs_fields",
+      "design_language_switch",
+      "design_layout",
+      "design_named_rules",
+      "design_named_rules_174",
+      "design_named_rules_191",
+      "design_navigation",
+      "design_neutral",
+      "design_overview",
+      "design_phase_2_only_components",
+      "design_primary",
+      "design_questions",
+      "design_rail",
+      "design_secondary",
+      "design_shapes",
+      "design_typography"
+    ],
+    "1": [
+      "external_github_pages",
+      "index_html_bokashi_composting_guide",
+      "index_html_five_color_coded_waste_streams",
+      "index_html_germany_thailand_stream_mapping",
+      "index_html_home_waste_management_page",
+      "index_html_printable_thai_labels",
+      "readme_bilingual_sorting_labels",
+      "readme_bokashi_processing",
+      "readme_five_stream_sorting_plan",
+      "readme_household_waste_management_system",
+      "readme_keep_valuable_streams_out_of_municipal_truck",
+      "readme_thailand_adaptations",
+      "self_hosted_fonts",
+      "static_stylesheet"
+    ],
+    "2": [
+      "github_workflows_checks",
+      "github_workflows_checks_browser_container",
+      "github_workflows_checks_browser_defaults",
+      "github_workflows_checks_browser_runs_on",
+      "github_workflows_checks_checks_runs_on",
+      "github_workflows_checks_container_image",
+      "github_workflows_checks_container_options",
+      "github_workflows_checks_defaults_run",
+      "github_workflows_checks_jobs",
+      "github_workflows_checks_jobs_browser",
+      "github_workflows_checks_jobs_checks",
+      "github_workflows_checks_name",
+      "github_workflows_checks_on",
+      "github_workflows_checks_on_pull_request",
+      "github_workflows_checks_on_push",
+      "github_workflows_checks_on_workflow_dispatch",
+      "github_workflows_checks_permissions",
+      "github_workflows_checks_permissions_contents",
+      "github_workflows_checks_pull_request_branches",
+      "github_workflows_checks_push_branches",
+      "github_workflows_checks_run_working_directory"
+    ],
+    "3": [
+      "github_workflows_checks_concurrency_cancel_in_progress",
+      "github_workflows_checks_concurrency_group",
+      "github_workflows_checks_deploy_concurrency",
+      "github_workflows_checks_deploy_environment",
+      "github_workflows_checks_deploy_if",
+      "github_workflows_checks_deploy_needs",
+      "github_workflows_checks_deploy_permissions",
+      "github_workflows_checks_deploy_runs_on",
+      "github_workflows_checks_environment_name",
+      "github_workflows_checks_environment_url",
+      "github_workflows_checks_jobs_deploy",
+      "github_workflows_checks_permissions_id_token",
+      "github_workflows_checks_permissions_pages"
+    ],
+    "4": [
+      "agents",
+      "agents_project_agents_standard",
+      "agents_project_data",
+      "agents_project_instructions",
+      "agents_workspace_addons_inventory"
+    ],
+    "5": [
+      "agents_archify_diagrams",
+      "agents_workspace_archify_guidance"
+    ],
+    "6": [
+      "agents_graphify_persistent_index",
+      "agents_workspace_graphify_guidance"
+    ],
+    "7": [
+      "assets_og_render",
+      "assets_og_render_assets",
+      "assets_og_render_chromium",
+      "assets_og_render_here",
+      "assets_og_render_require",
+      "ref_node_fs",
+      "ref_node_http",
+      "ref_node_module",
+      "ref_node_path",
+      "ref_node_url",
+      "tests_browser_serve",
+      "tests_browser_serve_port",
+      "tests_browser_serve_root",
+      "tests_browser_serve_types"
+    ],
+    "8": [
+      "code_of_conduct",
+      "code_of_conduct_1_correction",
+      "code_of_conduct_2_warning",
+      "code_of_conduct_3_temporary_ban",
+      "code_of_conduct_4_permanent_ban",
+      "code_of_conduct_attribution",
+      "code_of_conduct_contributor_covenant_code_of_conduct",
+      "code_of_conduct_enforcement",
+      "code_of_conduct_enforcement_guidelines",
+      "code_of_conduct_enforcement_responsibilities",
+      "code_of_conduct_our_pledge",
+      "code_of_conduct_our_standards",
+      "code_of_conduct_scope",
+      "contributing",
+      "contributing_contributing",
+      "contributing_report_a_problem",
+      "contributing_run_the_site",
+      "contributing_send_a_change",
+      "design",
+      "roadmap",
+      "roadmap_direction",
+      "roadmap_later",
+      "roadmap_not_planned",
+      "roadmap_roadmap"
+    ],
+    "9": [
+      "github_workflows_checks_browser_steps",
+      "github_workflows_checks_checks_steps",
+      "github_workflows_checks_deploy_steps",
+      "github_workflows_checks_env_actionlint",
+      "github_workflows_checks_steps_env",
+      "github_workflows_checks_steps_id",
+      "github_workflows_checks_steps_if",
+      "github_workflows_checks_steps_name",
+      "github_workflows_checks_steps_run",
+      "github_workflows_checks_steps_uses",
+      "github_workflows_checks_steps_with",
+      "github_workflows_checks_with_name",
+      "github_workflows_checks_with_node_version",
+      "github_workflows_checks_with_path",
+      "github_workflows_checks_with_retention_days"
+    ],
+    "10": [
+      "app",
+      "app_keepinview",
+      "app_markin",
+      "app_observerevealtargets",
+      "app_readstore",
+      "app_select",
+      "app_setlang",
+      "app_setupchecklist",
+      "app_setupchecklist_update",
+      "app_show",
+      "app_showthai",
+      "app_spy",
+      "browser_localstorage_checklist_state"
+    ],
+    "11": [
+      "tests_browser_specs_aria_and_site_spec",
+      "tests_browser_specs_helpers",
+      "tests_browser_specs_helpers_box",
+      "tests_browser_specs_helpers_expect",
+      "tests_browser_specs_helpers_expectinview",
+      "tests_browser_specs_helpers_lang_key",
+      "tests_browser_specs_helpers_latin",
+      "tests_browser_specs_helpers_nosidescroll",
+      "tests_browser_specs_helpers_onboarding_store",
+      "tests_browser_specs_helpers_open",
+      "tests_browser_specs_helpers_part_ids",
+      "tests_browser_specs_helpers_phase1_store",
+      "tests_browser_specs_helpers_savedlang",
+      "tests_browser_specs_helpers_section",
+      "tests_browser_specs_helpers_stubprint",
+      "tests_browser_specs_helpers_sub_ids",
+      "tests_browser_specs_helpers_test",
+      "tests_browser_specs_helpers_thai",
+      "tests_browser_specs_language_spec",
+      "tests_browser_specs_language_spec_en",
+      "tests_browser_specs_language_spec_english_allowed",
+      "tests_browser_specs_language_spec_names_allowed",
+      "tests_browser_specs_language_spec_plantext",
+      "tests_browser_specs_language_spec_th",
+      "tests_browser_specs_phase1_spec",
+      "tests_browser_specs_phase2_spec",
+      "tests_browser_specs_phase2_spec_old"
+    ],
+    "12": [
+      "github_issue_template_translation",
+      "github_issue_template_translation_attributes_description",
+      "github_issue_template_translation_attributes_label",
+      "github_issue_template_translation_attributes_options",
+      "github_issue_template_translation_attributes_placeholder",
+      "github_issue_template_translation_attributes_value",
+      "github_issue_template_translation_body",
+      "github_issue_template_translation_body_attributes",
+      "github_issue_template_translation_body_id",
+      "github_issue_template_translation_body_type",
+      "github_issue_template_translation_body_validations",
+      "github_issue_template_translation_description",
+      "github_issue_template_translation_labels",
+      "github_issue_template_translation_name",
+      "github_issue_template_translation_title",
+      "github_issue_template_translation_validations_required"
+    ],
+    "13": [
+      "github_issue_template_bug_report",
+      "github_issue_template_bug_report_attributes_description",
+      "github_issue_template_bug_report_attributes_label",
+      "github_issue_template_bug_report_attributes_options",
+      "github_issue_template_bug_report_attributes_value",
+      "github_issue_template_bug_report_body",
+      "github_issue_template_bug_report_body_attributes",
+      "github_issue_template_bug_report_body_id",
+      "github_issue_template_bug_report_body_type",
+      "github_issue_template_bug_report_body_validations",
+      "github_issue_template_bug_report_description",
+      "github_issue_template_bug_report_labels",
+      "github_issue_template_bug_report_name",
+      "github_issue_template_bug_report_title",
+      "github_issue_template_bug_report_validations_required"
+    ],
+    "14": [
+      "github_issue_template_wrong_fact",
+      "github_issue_template_wrong_fact_attributes_description",
+      "github_issue_template_wrong_fact_attributes_label",
+      "github_issue_template_wrong_fact_attributes_placeholder",
+      "github_issue_template_wrong_fact_attributes_value",
+      "github_issue_template_wrong_fact_body",
+      "github_issue_template_wrong_fact_body_attributes",
+      "github_issue_template_wrong_fact_body_id",
+      "github_issue_template_wrong_fact_body_type",
+      "github_issue_template_wrong_fact_body_validations",
+      "github_issue_template_wrong_fact_description",
+      "github_issue_template_wrong_fact_labels",
+      "github_issue_template_wrong_fact_name",
+      "github_issue_template_wrong_fact_title",
+      "github_issue_template_wrong_fact_validations_required"
+    ],
+    "15": [
+      "ref_playwright_test",
+      "tests_browser_package",
+      "tests_browser_package_description",
+      "tests_browser_package_devdependencies",
+      "tests_browser_package_devdependencies_playwright_test",
+      "tests_browser_package_name",
+      "tests_browser_package_private",
+      "tests_browser_package_scripts",
+      "tests_browser_package_scripts_install_browsers",
+      "tests_browser_package_scripts_test",
+      "tests_browser_package_type",
+      "tests_browser_playwright_config",
+      "tests_browser_playwright_config_engines"
+    ],
+    "16": [
+      "changelog",
+      "changelog_1_0_0_2026_10_23",
+      "changelog_1_0_1_2026_11_18",
+      "changelog_2_0_0_2026_12_21",
+      "changelog_added",
+      "changelog_added_45",
+      "changelog_changed",
+      "changelog_changed_37",
+      "changelog_changelog",
+      "changelog_fixed",
+      "changelog_removed",
+      "changelog_unreleased"
+    ],
+    "17": [
+      "github_issue_template_config",
+      "github_issue_template_config_blank_issues_enabled",
+      "github_issue_template_config_contact_links",
+      "github_issue_template_config_contact_links_about",
+      "github_issue_template_config_contact_links_name",
+      "github_issue_template_config_contact_links_url"
+    ],
+    "18": [
+      "security",
+      "security_how_the_code_is_checked",
+      "security_reporting_a_vulnerability",
+      "security_security_policy",
+      "security_supported_versions"
+    ],
+    "19": [
+      "github_pull_request_template",
+      "github_pull_request_template_checks",
+      "github_pull_request_template_what_changes"
+    ],
+    "20": [
+      "i18n"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07142857142857142,
+    "1": 0.17582417582417584,
+    "2": 0.09523809523809523,
+    "3": 0.15384615384615385,
+    "4": 0.4,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 0.15384615384615385,
+    "8": 0.08695652173913043,
+    "9": 0.18095238095238095,
+    "10": 0.23076923076923078,
+    "11": 0.1623931623931624,
+    "12": 0.125,
+    "13": 0.13333333333333333,
+    "14": 0.13333333333333333,
+    "15": 0.16666666666666666,
+    "16": 0.16666666666666666,
+    "17": 0.3333333333333333,
+    "18": 0.4,
+    "19": 0.6666666666666666,
+    "20": 1.0
+  },
+  "gods": [
+    {
+      "id": "design_components",
+      "label": "Components",
+      "degree": 11
+    },
+    {
+      "id": "design_design_system_household_waste_management_system",
+      "label": "Design System: Household Waste Management System",
+      "degree": 9
+    },
+    {
+      "id": "github_workflows_checks_jobs_deploy",
+      "label": "deploy",
+      "degree": 8
+    },
+    {
+      "id": "code_of_conduct_contributor_covenant_code_of_conduct",
+      "label": "Contributor Covenant Code of Conduct",
+      "degree": 8
+    },
+    {
+      "id": "github_workflows_checks_steps_with",
+      "label": "with",
+      "degree": 7
+    },
+    {
+      "id": "index_html_home_waste_management_page",
+      "label": "Home waste management presentation page",
+      "degree": 7
+    },
+    {
+      "id": "github_issue_template_translation_body_attributes",
+      "label": "attributes",
+      "degree": 6
+    },
+    {
+      "id": "github_workflows_checks_checks_steps",
+      "label": "steps",
+      "degree": 6
+    },
+    {
+      "id": "github_workflows_checks_deploy_steps",
+      "label": "steps",
+      "degree": 6
+    },
+    {
+      "id": "tests_browser_specs_helpers_open",
+      "label": "open()",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Home waste management presentation page",
+      "target": "Local stylesheet (style.css)",
+      "source_files": [
+        "index.html",
+        "style.css"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "loads",
+      "why": "peripheral node `Local stylesheet (style.css)` unexpectedly reaches hub `Home waste management presentation page`"
+    },
+    {
+      "source": "Bokashi composting guide and comparison with alternatives",
+      "target": "Bokashi processing for household organic waste",
+      "source_files": [
+        "index.html",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "Five color-coded waste streams and accepted items",
+      "target": "Five-stream household sorting plan",
+      "source_files": [
+        "index.html",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "German-to-Thai waste stream mapping",
+      "target": "Adapt German waste streams to Thai infrastructure and climate",
+      "source_files": [
+        "index.html",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "Printable Thai bin labels and collection-day bag tags",
+      "target": "Printable bilingual Thai waste labels and bag tags",
+      "source_files": [
+        "index.html",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "implements",
+      "why": "cross-file semantic connection"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Design System: Household Waste Management System` connect `Design System: Household Waste Management System` to `Code of conduct`?",
+      "why": "High betweenness centrality (0.027) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `Local stylesheet (style.css)`, `GitHub Pages live site`, `Self-hosted fonts (fonts/fonts.css)` to the rest of the system?",
+      "why": "10 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Design System: Household Waste Management System` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `@playwright/test` connect `Browser test package` to `Browser test helpers`, `Share card rendering`?",
+      "why": "High betweenness centrality (0.026) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `GitHub Actions Triggers` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `jobs` connect `GitHub Actions Triggers` to `Jekyll Build Steps`?",
+      "why": "High betweenness centrality (0.016) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Code of conduct` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
