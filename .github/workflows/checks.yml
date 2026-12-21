@@ -88,11 +88,11 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v7
-      - name: Stage the site (tracked files minus tooling, tests, docs, card source and agent data)
+      - name: Stage the site (tracked files minus tooling, tests, docs, licence, card source and agent data)
         run: |
           mkdir -p _site
           git ls-files -z \
-            | grep -zvE '^(\.|graphify-out/|assets/og/|tests/)|^[^/]+\.md$' \
+            | grep -zvE '^(\.|graphify-out/|assets/og/|tests/)|^[^/]+\.md$|^LICENSE$' \
             | xargs -0 cp --parents -t _site
           find _site -type f | sort
       - uses: actions/configure-pages@v6

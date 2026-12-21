@@ -1,0 +1,38 @@
+name: Wrong or outdated fact
+description: A figure, fee, rule, place or claim on the page is wrong or out of date.
+title: "[Fact] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every changing figure on the page has a source and a date in the Sources and figures appendix. A source link for the right answer is what makes a fix possible.
+  - type: input
+    id: where
+    attributes:
+      label: Where it appears
+      description: The part or link, such as `#outlets` or the item name in the finder.
+      placeholder: "#routine, Bangkok fee"
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What the page says
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What is right, and since when
+      description: The correct figure, rule or place, and the date it applies from if you know it.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: A regulation, an official page, a study or a dated notice.
+      placeholder: "https://"
+    validations:
+      required: true

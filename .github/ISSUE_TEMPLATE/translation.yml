@@ -1,0 +1,37 @@
+name: Translation
+description: Thai on the page reads badly or wrongly, or something has no Thai.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English is the markup in `index.html`; the Thai for each element is in `i18n.js`. Source titles, source links and the owner's bilingual item lists stay as they are.
+  - type: input
+    id: where
+    attributes:
+      label: Where it appears
+      description: The part, bin or item.
+      placeholder: "Phase 2, part 3 Food"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Quote the Thai (or the English with no Thai) as it appears.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong
+      options: ["Wrong meaning", "Awkward or unnatural", "Spelling", "Missing Thai", "Different from the English"]
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording
+    validations:
+      required: true
