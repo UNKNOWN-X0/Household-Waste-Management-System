@@ -28,26 +28,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 24
-      - name: Script syntax
-        run: |
-          node --check app.js
-          node --check i18n.js
-      - name: No requests outside the site
-        # Privacy (README): the page loads only its own files, fonts included.
-        # Checks what a browser fetches by itself (src, stylesheets, icons, CSS url(), @import);
-        # plain <a href> links to sources only open when the reader clicks them.
-        run: |
-          if grep -nE "(src|srcset|poster)=[\"']?(https?:)?//|<link[^>]*href=[\"'](https?:)?//|url\\([\"']?(https?:)?//|@import" index.html style.css app.js i18n.js fonts/fonts.css; then
-            echo "::error::The page must not load anything from outside the site (README, Privacy)."
-            exit 1
-          fi
-      - name: Local files the page links to exist
-        run: |
-          missing=0
-          while read -r ref; do
-            [ -e "$ref" ] || { echo "::error file=index.html::missing $ref"; missing=1; }
-          done < <(grep -oE '(src|href)="[^"#:]+"' index.html | sed -E 's/^[a-z]+="//; s/"$//' | sort -u)
-          exit "$missing"
+      - name: Quick checks (syntax, no outside requests, linked files exist)
+        run: tests/quick.sh
 
   # The browser suite (#20) in Playwright's own image, which already holds
   # Chromium, WebKit and their system packages. Keep the tag in step with the

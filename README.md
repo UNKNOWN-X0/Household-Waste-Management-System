@@ -73,11 +73,19 @@ The two checklists remember their ticks in the browser's local storage, under th
 
 ### Deploy
 
-`main` is protected: changes go in only through a pull request that passes the `checks` and `browser` jobs of `.github/workflows/checks.yml`, merged by squash. `checks` lints the workflow, checks script syntax, confirms the page loads nothing from outside the site, and confirms every local file the page links to exists. `browser` runs the suite below. On `main`, once both pass, the workflow publishes the site to GitHub Pages with no Jekyll build. Only the page and its assets ship; docs, `LICENSE`, `tests/`, `graphify-out/`, `assets/og/`, and dot-folders stay out.
+`main` is protected: changes go in only through a pull request that passes the `checks` and `browser` jobs of `.github/workflows/checks.yml`, merged by squash. `checks` lints the workflow and runs the quick check, `tests/quick.sh`. `browser` runs the full check, the browser suite below. On `main`, once both pass, the workflow publishes the site to GitHub Pages with no Jekyll build. Only the page and its assets ship; docs, `LICENSE`, `tests/`, `graphify-out/`, `assets/og/`, and dot-folders stay out.
 
 ## Tests
 
-The browser suite in `tests/browser` runs the page in Chromium and WebKit (the owner browses in Safari) at desktop width, plus a 390 px phone project in both engines for the tests tagged `@layout`. It serves the repository root with a small Node server (`serve.mjs`, 127.0.0.1 only), so it needs no dependency but Playwright.
+There are two levels. The quick check is one script:
+
+```sh
+tests/quick.sh
+```
+
+It needs [Node.js](https://nodejs.org/) and runs three checks: the syntax of `app.js` and `i18n.js`, that the page loads nothing from outside the site, and that every local file `index.html` links to exists. Each check prints PASS or FAIL with its time. The `checks` job runs the same script on every pull request and push to `main`.
+
+The full check is the browser suite in `tests/browser`. It runs the page in Chromium and WebKit (the owner browses in Safari) at desktop width, plus a 390 px phone project in both engines for the tests tagged `@layout`. It serves the repository root with a small Node server (`serve.mjs`, 127.0.0.1 only), so it needs no dependency but Playwright.
 
 ```sh
 cd tests/browser && npm ci && npx playwright install chromium webkit && npx playwright test
@@ -98,6 +106,7 @@ assets/og-image.png Share preview card (1200 × 630) for og:image
 assets/icon.svg     Site icon; favicon-32.png and apple-touch-icon.png are rendered from it
 assets/og/          Card source (card.html) and render.mjs, which re-renders the PNGs
 assets/print/       waste-sorting-guide.pdf, the printable sign people download (A4, Thai and English)
+tests/quick.sh      Quick check: script syntax, no outside requests, linked files exist
 tests/browser/      Playwright suite (specs/, serve.mjs, playwright.config.js); its own package.json and lock file
 .github/            Checks workflow, issue forms (bug, wrong fact, translation), pull request template
 LICENSE             MIT licence

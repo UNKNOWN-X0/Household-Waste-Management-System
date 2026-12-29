@@ -4,6 +4,7 @@
 
 ## Checks
 
+- [ ] `tests/quick.sh` passes
 - [ ] `cd tests/browser && npx playwright test` passes (Chromium and WebKit)
 - [ ] Anything visible checked in both phases, in English and Thai, at phone and desktop widths
 - [ ] A new or changed fact has a source and a date in the Sources and figures appendix
