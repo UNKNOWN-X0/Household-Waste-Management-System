@@ -29,7 +29,13 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 1. Read [DESIGN.md](DESIGN.md) before changing anything visible. Content lives in `index.html`; Thai for each `data-i18n` key lives in `i18n.js` (the README explains how).
 2. Make the change on a branch.
-3. Run the browser tests. They need Node and Playwright, which `npm ci` installs:
+3. Run the quick check (script syntax, nothing loaded from outside the site, linked files exist). It needs Node:
+
+   ```sh
+   tests/quick.sh
+   ```
+
+   Then run the full check, the browser tests. They need Playwright, which `npm ci` installs:
 
    ```sh
    cd tests/browser
